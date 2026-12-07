@@ -295,7 +295,7 @@ def reference_compare(results):
 
 
 def main():
-    global FULL, BUDGET, PROFILE, SEED
+    global FULL, BUDGET, PROFILE
     argv = [a for a in sys.argv[1:]]
     json_out = None
     if "--json" in argv:
@@ -315,7 +315,15 @@ def main():
         i = argv.index("--budget")
         BUDGET = float(argv[i + 1])
         del argv[i:i + 2]
+    global SEED
+    if "--seed" in argv:
+        i = argv.index("--seed")
+        SEED = argv[i + 1]
+        del argv[i:i + 2]
     flt = argv[0] if argv else ""
+    if flt.startswith("-"):
+        print(f"unknown option {flt!r}; refusing to treat it as a bundle filter", file=sys.stderr)
+        return 2
     if flt:
         FULL = True
 

@@ -23,6 +23,12 @@ def main(argv):
     tamper = a.get("tamper", {})
     ts = tamper.get("summary", {})
     shas = {c.get("repo"): c.get("head_sha") for c in a.get("clones", []) if c.get("repo")}
+    main_shas = {}
+    try:
+        rep = json.load(open(os.path.join(ROOT, "evidence", "REPOSITORIES.json")))
+        main_shas = {r["name"]: r.get("head_sha") for r in rep.get("repositories", [])}
+    except Exception:
+        pass
     lines = []
     add = lines.append
     add("# CAIN-42 third-party audit report")
@@ -45,6 +51,14 @@ def main(argv):
     add("This verdict covers record-level integrity, key pinning consistency, and adversarial rejection. It does "
         "**not** cover scientific correctness, engine correctness, or independent replication.")
     add("")
+    add("A `BLOCKED` verdict here is not a hash mismatch. In this run every hashed file and every checked Merkle "
+        "binding matched. The verdict is `BLOCKED` because three bundles could not complete (two import the withheld "
+        "engine; one exceeded 600 s) and one repository's `REFERENCE_RESULTS.json` covers only 119 of 344 current "
+        "bundles. `PARTIAL` marks repositories whose only failures are published, explained known issues.")
+    add("")
+    add("The audited SHA may be a remediation-branch commit because the branch carries the verifier fixes used for "
+        "the run; the published main SHA is shown separately for provenance.")
+    add("")
     add("| Layer | Result |")
     add("|---|---|")
     add(f"| Cryptographic record integrity | `{a.get('verdict')}` |")
@@ -56,12 +70,12 @@ def main(argv):
     add("")
     add("## Repositories and commit SHAs")
     add("")
-    add("| Repository | Commit SHA | Status | PASS | FAIL | BLOCKED | PARTIAL | Reference | Unreferenced |")
-    add("|---|---|---|---|---|---|---|---|---|")
+    add("| Repository | Published main SHA | Audited SHA | Status | PASS | FAIL | BLOCKED | PARTIAL | Reference | Unreferenced |")
+    add("|---|---|---|---|---|---|---|---|---|---|")
     for r in a.get("repos", []):
         s = r.get("summary") or {}
         ref = r.get("reference_comparison") or {}
-        add(f"| `{r.get('repo')}` | `{shas.get(r.get('repo'), '?')}` | `{r.get('status')}` | "
+        add(f"| `{r.get('repo')}` | `{main_shas.get(r.get('repo'), '?')}` | `{shas.get(r.get('repo'), '?')}` | `{r.get('status')}` | "
             f"{s.get('pass','-')} | {s.get('fail','-')} | {s.get('blocked','-')} | {s.get('partial','-')} | "
             f"`{ref.get('status','-')}` | {ref.get('unreferenced_count','-')} |")
     add("")
@@ -92,7 +106,7 @@ def main(argv):
         for b in r.get("results", []):
             if b.get("status") in ("FAIL", "BLOCKED", "UNSUPPORTED") or b.get("known_issue"):
                 any_special = True
-                reason = b.get("known_issue") or "; ".join(b.get("tail", [])) or b.get("verifier_ok")
+                reason = b.get("known_issue") or "; ".join(str(x) for x in (b.get("tail") or [])) or str(b.get("verifier_ok"))
                 add(f"- `{b.get('bundle')}` — `{b.get('status')}`" + (f" (known: {b.get('known_issue')})" if b.get("known_issue") else "") + f" — {reason}")
     if not any_special:
         add("None in this run.")

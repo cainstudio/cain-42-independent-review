@@ -70,6 +70,37 @@ A reviewer who runs a vendor-written verifier on their own machine has performed
 an independent **replication**. Independence requires independent task selection, scoring, and analysis. The
 review kit makes that possible; it does not make it have happened.
 
+## 8a. A fully self-consistent forgery is accepted by the record-level verifier
+
+The tamper suite rejects partial tampering: a flipped byte, a changed manifest hash, a rewritten Merkle root, a
+deleted file, a substituted record, an unknown key. It does **not** reject a party who controls the entire record and
+recomputes raw data, statistics, manifest, and Merkle root consistently. The independent deep-audit addendum
+(`ksr-deep-audit/adversarial/TAMPER_TEST_RESULTS.json`, test T6) demonstrates this: a self-consistent forgery passes
+the vendor verifier 22/22.
+
+The OMEGA seal is the intended defence, because the forgery would also need the issuer's private key. That defence is
+only as strong as the key's custody, and the key is vendor-controlled. Therefore:
+
+- record integrity is relative to a trusted key and a trusted first publication;
+- it is not proof that the underlying science is true;
+- it is not independent replication.
+
+A reviewer should record whether they verified against a pinned key obtained out of band, and whether the first
+publication time is independently attested. In this audit it is not.
+
+## 8b. Evaluator calibration
+
+The deep-audit addendum also runs a known-ground-truth calibration of the analysis pipeline
+(`ksr-deep-audit/benchmarks/evaluator_calibration/RESULTS.json`):
+
+- a single preregistered test holds its nominal 5% rate (observed 4.875%);
+- an uncorrected family of seven tests has a 30.75% family-wise error rate;
+- Holm correction brings it to 4.7%;
+- optional stopping inflates the false-positive rate to 24.8%.
+
+Any claim selected after peeking, or reported without a family-wide correction, is downgraded in the claim register.
+This is a statistical fact about the analysis, not a statement about the engine.
+
 ## 9. What the 2026-12-07 run does and does not show
 
 Shown:

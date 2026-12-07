@@ -130,6 +130,8 @@ procedure.
 | `tools/` | Verifier, key-trust, tamper suite, statistics |
 | `keys/` | Pinned trust metadata and revocation list |
 | `results/` | Actual generated audit output |
+| `AUDIT_ACCEPTANCE.md` | Literal pass/partial/fail/blocked table for the audit criteria |
+| `ksr-deep-audit/` | Companion deep re-analysis of KSR-83/KSR-92, calibration, and the self-consistent-forgery limit |
 
 ## Honest bottom line
 

@@ -77,7 +77,12 @@ def main() -> int:
     ap.add_argument("--seed", default="audit-fast")
     args = ap.parse_args()
 
-    bundles = [ROOT / "evidence" / "ksr83", ROOT / "evidence" / "ksr92"]
+    # Prefer the review-time attested copies (same manifest + INDEX/SIGNATURES).
+    # Fall back to the pristine copies so the kit still runs on a bare clone.
+    bundles = []
+    for name in ("ksr83", "ksr92"):
+        attested = ROOT / "evidence" / f"{name}-attested"
+        bundles.append(attested if attested.exists() else ROOT / "evidence" / name)
     bundle_results = [verify_bundle(b) for b in bundles if b.exists()]
 
     runs = [

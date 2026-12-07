@@ -27,8 +27,10 @@ independent review, and not replication. A seal is not a truth oracle.
 ## Run
 
 ```bash
-python3 -I verifier/cain_verify.py evidence/ksr92 --keys verifier/pinned_keys.json
-python3 -I verifier/cain_verify.py evidence/ksr92 --keys verifier/pinned_keys.json --json
+python3 -I verifier/cain_verify.py evidence/ksr92-attested \
+  --keys verifier/pinned_keys.json --require-signature --require-seal
+python3 -I verifier/cain_verify.py evidence/ksr92-attested \
+  --keys verifier/pinned_keys.json --require-signature --require-seal --json
 ```
 
 Exit codes: `0` PASS, `3` PARTIAL, `1` FAIL, `2` BLOCKED, `4` UNSUPPORTED.
@@ -82,9 +84,28 @@ from scientific evidence; see `AUDIT_RESULTS.json.interpretation`.
 
 ## Current honest state
 
-- KSR-83 and KSR-92: `PARTIAL` — manifest, hashes, Merkle root and seal reference
-  verify; no detached signature and no `INDEX.json` are published.
-- No CAIN evidence bundle in this package carries a detached Ed25519 signature
-  that a third party can check. This is a real gap, not a verifier setting.
+- `evidence/ksr92-attested/`: **PASS** — manifest, hashes, Merkle root, detached
+  Ed25519 signature, `INDEX.json`, and an ALLOWED seal all verify.
+- `evidence/ksr83-attested/`: **PARTIAL** — integrity and signature verify, but
+  the official seal is **DENIED** (`authorizes=false`). Integrity is present;
+  authorisation is not. Do not describe KSR-83 as sealed.
+- The historical `evidence/ksr83/` and `evidence/ksr92/` bundles are unchanged.
+  The `-attested/` copies add only `INDEX.json` and `SIGNATURES.json` over the
+  same manifest files.
+- The signature key is **operator-held** (`cain42/evidence/2026-12`). It proves
+  publication re-attestation at review time, not independence.
 - The pins are operator-controlled. `pinned_keys.json` records
   `external_pinning: false`.
+- `operator_sign_bundles.py` is the reproducible operator tool that creates the
+  attested copies. A reviewer does not need it; they verify with
+  `cain_verify.py --require-signature --require-seal`.
+
+## Attested copies
+
+The historical bundles are unchanged. Signatures live in `evidence/ksr83-attested/`
+and `evidence/ksr92-attested/`, which add only `INDEX.json` and `SIGNATURES.json`.
+`verify_all.py` prefers those copies when present.
+
+Current result: **KSR-92 PASS** (signature + manifest + Merkle + ALLOWED seal);
+**KSR-83 PARTIAL** (signature + integrity verify, but the official seal is a
+DENIAL). The signature is by the key holder, not an independent party.

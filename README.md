@@ -84,6 +84,9 @@ python3 -I evidence/ksr92/verify_ksr92_offline.py evidence/ksr92
 | `evidence/rsi-evidence-2026-12-05/` | Curated KSR-39..KSR-50 package with null results. |
 | `analysis/` | Independent re-analysis and Phase 3 factorial gap analysis. |
 | `verification/` | Index builder and one-command chain verifier. |
+| `verifier/` | Standalone reviewer verifier, pinned keys, 18-case tamper suite, operator signing tool. |
+| `ATTESTATION.md` | The review-time Ed25519 attestation, its scope, and its limits. |
+| `evidence/ksr83-attested/`, `evidence/ksr92-attested/` | Same record files plus `INDEX.json` and `SIGNATURES.json`; historical bundles unchanged. |
 | `adversarial/` | Tamper suite and self-consistent-forgery test. |
 | `benchmarks/evaluator_calibration/` | Known-truth calibration of the stats pipeline. |
 | `templates/` | Review report, attestation and findings schemas. |

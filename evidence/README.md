@@ -11,3 +11,18 @@ Vendored published records. No scientific record file was modified.
 
 Each bundle has its own `MANIFEST.sha256` and `MERKLE_ROOT.txt`. See
 `SCIENTIFIC_EVIDENCE_INDEX.json` for the full chain.
+
+## Attested copies (`*-attested`)
+
+`ksr83-attested/` and `ksr92-attested/` are byte-identical copies of the
+historical bundles plus two non-destructive envelope files:
+
+- `INDEX.json` — experiment id and the manifest's own file hashes.
+- `SIGNATURES.json` — detached Ed25519 signature over
+  `{"domain":"cain42.evidence.bundle.v1","experiment_id","merkle_root","index_sha256"}`
+  made by the key holder's pinned key `cain42/evidence/2026-12`.
+
+The originals are **not modified**: their `MANIFEST.sha256`, `MERKLE_ROOT.txt`
+and historical seal still verify. The signature proves publication integrity by
+the key holder. It is not an independent signature and it does not make the
+scientific claim true. KSR-83's seal is still a DENIAL.

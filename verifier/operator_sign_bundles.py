@@ -75,17 +75,17 @@ def main() -> int:
 
     if args.out.exists():
         shutil.rmtree(args.out)
-    shutil.copytree(args.bundle, args.out,
-                    ignore=shutil.ignore_patterns("__pycache__", "*.pyc",
-                                                  "INDEX.json", "SIGNATURES.json"))
+    args.out.mkdir(parents=True)
 
-    # Copy only the manifest-listed record files plus the seal.  Presentation
-    # and verifier-protocol files are not part of the historical record.
-    for p in list(args.out.rglob("*")):
-        if p.is_file():
-            rel = str(p.relative_to(args.out))
-            if rel not in {n for _, n in entries} and not rel.endswith("OMEGA_SEAL.json"):
-                p.unlink()
+    # Copy only the manifest-listed record files plus the control/seal files.
+    # Presentation and verifier-protocol files are not part of the record.
+    keep = {n for _, n in entries} | {"MANIFEST.sha256", "MERKLE_ROOT.txt"}
+    keep |= {str(p.relative_to(args.bundle)) for p in args.bundle.glob("*OMEGA_SEAL.json")}
+    for rel in sorted(keep):
+        src = args.bundle / rel
+        dst = args.out / rel
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, dst)
 
     root = merkle([h for h, _ in entries])
     claimed = (args.out / "MERKLE_ROOT.txt").read_text().strip()

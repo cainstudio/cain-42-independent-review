@@ -315,7 +315,9 @@ def verify(bundle: Path, keys_path: Path, require_signature: bool = False,
                 "index_sha256": sha256_hex((bundle / "INDEX.json").read_bytes()),
             }
             meta = keys.get(key_id)
-            res.add("signature_key_pinned", meta is not None, f"key_id={key_id!r} not in pinned set")
+            res.add("signature_key_pinned", meta is not None,
+                    f"key_id={key_id!r} is pinned" if meta is not None
+                    else f"key_id={key_id!r} not in pinned set")
             if meta is None:
                 raise ValueError("unknown signing key")
             usable, why = key_usable(meta)
@@ -353,7 +355,7 @@ def verify(bundle: Path, keys_path: Path, require_signature: bool = False,
             # presented as an authorising/sealed result.
             res.add("omega_seal_authorizing", bool(authorizes),
                     f"verdict={verdict}; authorizes={authorizes}",
-                    required=False, level="PARTIAL")
+                    required=True, level="PARTIAL")
         except Exception as e:  # noqa: BLE001
             res.add("omega_seal_parse", False, f"{type(e).__name__}: {e}")
 

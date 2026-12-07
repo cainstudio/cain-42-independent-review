@@ -65,6 +65,10 @@ echo "== 12/12 KSR-22 second-order RSI verifier =="
 "$PY" -I experiments/ksr22/verify_ksr22_offline.py experiments/ksr22 >/dev/null
 echo "KSR-22 verifier PASS (negative on second-order; inheritance confirmed)"
 
+echo "== 12/12 KSR-22R selector-signal verifier =="
+"$PY" -I experiments/ksr22r/verify_ksr22r_offline.py experiments/ksr22r >/dev/null
+echo "KSR-22R verifier PASS (selector-signal gate fails; coverage dominates)"
+
 echo
 echo "READY FOR INDEPENDENT REVIEW (infrastructure)."
 echo "NOT independently reviewed. NOT independently replicated."

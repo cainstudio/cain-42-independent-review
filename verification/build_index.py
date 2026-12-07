@@ -239,6 +239,36 @@ def main() -> int:
             "claims": ["C-22-1", "C-22-2"],
         })
 
+    # ---- KSR-22R --------------------------------------------------------
+    b = ROOT / "experiments" / "ksr22r"
+    if (b / "MANIFEST.sha256").exists():
+        experiments.append({
+            "experiment_id": "KSR-22R",
+            "title": "Candidate-level cross-fitted admission and the difficulty-controlled selector-signal gate",
+            "path": "experiments/ksr22r",
+            "upstream_path": "experiments/ksr22r",
+            "upstream_git_commit": upstream_commit,
+            "preregistration": {"path": "experiments/ksr22r/PREREGISTRATION.json",
+                                "sha256": sha(b / "PREREGISTRATION.json")},
+            "dataset": {"path": "experiments/ksr22r/RESULTS.json",
+                        "sha256": sha(b / "RESULTS.json"),
+                        "provenance": "150 seeds x 10 generations x 8 arms; fresh committed salt"},
+            "configuration_fingerprint": sha(b / "ksr22r.py"),
+            "raw_record": {"path": "experiments/ksr22r/RESULTS.json",
+                           "sha256": sha(b / "RESULTS.json")},
+            "result_fingerprint": sha(b / "KSR22R_REPORT.md"),
+            "verifier": {"path": "experiments/ksr22r/verify_ksr22r_offline.py",
+                         "sha256": sha(b / "verify_ksr22r_offline.py"),
+                         "authored_by": "CAIN-42 team (offline; no engine import)"},
+            "manifest": manifest_info(b),
+            "seal": {"present": False, "note": "unsealed; no OMEGA seal is claimed"},
+            "engine_source": "independent reimplementation",
+            "external_review": "NOT_OBTAINED",
+            "independent_reproduction": "NOT_OBTAINED",
+            "result": "NEGATIVE on selector-signal validity and CFA; coverage dominates",
+            "claims": ["C-22R-1"],
+        })
+
     # ---- related evidence, not vendored --------------------------------
     related = [
         {"experiment_id": "E354", "path": "upstream: E354/",

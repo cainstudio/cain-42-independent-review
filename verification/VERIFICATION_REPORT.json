@@ -232,6 +232,46 @@
    }
   },
   {
+   "check": "KSR-22R:path_exists",
+   "ok": true,
+   "detail": "experiments/ksr22r"
+  },
+  {
+   "check": "KSR-22R:preregistration:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-22R:dataset:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-22R:raw_record:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-22R:manifest",
+   "ok": true,
+   "detail": {
+    "ok": true,
+    "n_files": 8,
+    "missing": [],
+    "mismatched": [],
+    "unlisted_files": [
+     "INDEX.json",
+     "MANIFEST.sha256",
+     "MERKLE_ROOT.txt",
+     "SIGNATURES.json"
+    ],
+    "unexpected_files": [],
+    "merkle_root_recomputed": "8112eb6bd08860e3c60038d46eb3ea7566dafbf3aa852e7ba5f14ddfaa4fb698",
+    "merkle_root_claimed": "8112eb6bd08860e3c60038d46eb3ea7566dafbf3aa852e7ba5f14ddfaa4fb698",
+    "merkle_root_matches": true
+   }
+  },
+  {
    "check": "no_unqualified_omega_2016_claim",
    "ok": true,
    "detail": []

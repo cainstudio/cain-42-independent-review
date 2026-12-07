@@ -1,0 +1,6 @@
+{
+ "schema": "cain42.ksr22r.salt_commitment.v1",
+ "created_utc": "2026-12-07T13:20:45Z",
+ "sha256": "6ee35a055c07b28b64021b5b3bc4c2df077ebbdae38af4b384fce4549a84f920",
+ "note": "Fresh salt committed before execution. The salt is revealed after the run."
+}

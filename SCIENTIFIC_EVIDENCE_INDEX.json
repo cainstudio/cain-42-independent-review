@@ -1,6 +1,6 @@
 {
  "schema": "cain42.independent_review.scientific_evidence_index.v1",
- "generated_utc": "2026-12-07T13:00:58Z",
+ "generated_utc": "2026-12-07T13:37:53Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "package_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
  "upstream_git_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
@@ -236,6 +236,58 @@
    "claims": [
     "C-22-1",
     "C-22-2"
+   ]
+  },
+  {
+   "experiment_id": "KSR-22R",
+   "title": "Candidate-level cross-fitted admission and the difficulty-controlled selector-signal gate",
+   "path": "experiments/ksr22r",
+   "upstream_path": "experiments/ksr22r",
+   "upstream_git_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
+   "preregistration": {
+    "path": "experiments/ksr22r/PREREGISTRATION.json",
+    "sha256": "f427bbb0cc9e7bac2623ea6a20f79334f4b98baed523ca329208c96fa2141199"
+   },
+   "dataset": {
+    "path": "experiments/ksr22r/RESULTS.json",
+    "sha256": "cb0a2250e29c6c7172155621b9414930891d0165146809e64031e196c3ddbcc9",
+    "provenance": "150 seeds x 10 generations x 8 arms; fresh committed salt"
+   },
+   "configuration_fingerprint": "39f9ea8511a3ac7f79e4c0a9753b831285eafba844746764306a9ba70c492dec",
+   "raw_record": {
+    "path": "experiments/ksr22r/RESULTS.json",
+    "sha256": "cb0a2250e29c6c7172155621b9414930891d0165146809e64031e196c3ddbcc9"
+   },
+   "result_fingerprint": "8c905f423e1313f9a4070b6a3f0494ed7102534356a2737d29201e8aa3f2838f",
+   "verifier": {
+    "path": "experiments/ksr22r/verify_ksr22r_offline.py",
+    "sha256": "ebfcb30c7474af4d0b6d201ae29ca54a27df5cece33ce81c53ceb9f77ada14bc",
+    "authored_by": "CAIN-42 team (offline; no engine import)"
+   },
+   "manifest": {
+    "manifest_sha256": "a85bee2df32a1974fd8ba2e2811127b044cca02ee210b3db40b23d98196e6d42",
+    "n_files": 8,
+    "merkle_root_recomputed": "8112eb6bd08860e3c60038d46eb3ea7566dafbf3aa852e7ba5f14ddfaa4fb698",
+    "merkle_root_claimed": "8112eb6bd08860e3c60038d46eb3ea7566dafbf3aa852e7ba5f14ddfaa4fb698",
+    "merkle_root_matches": true,
+    "unlisted_files": [
+     "INDEX.json",
+     "MANIFEST.sha256",
+     "MERKLE_ROOT.txt",
+     "SIGNATURES.json"
+    ],
+    "all_hashes_match": true
+   },
+   "seal": {
+    "present": false,
+    "note": "unsealed; no OMEGA seal is claimed"
+   },
+   "engine_source": "independent reimplementation",
+   "external_review": "NOT_OBTAINED",
+   "independent_reproduction": "NOT_OBTAINED",
+   "result": "NEGATIVE on selector-signal validity and CFA; coverage dominates",
+   "claims": [
+    "C-22R-1"
    ]
   }
  ],

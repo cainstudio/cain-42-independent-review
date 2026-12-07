@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.evidence.index.v1",
+ "experiment_id": "KSR-22R",
+ "created_at": "2026-12-07T13:37:26Z",
+ "files": [
+  "ksr22r.py",
+  "KSR22R_REPORT.md",
+  "build_ksr22r_bundle.py",
+  "SALT_COMMITMENT.json",
+  "RESULTS.json",
+  "REVEALED_SALT.json",
+  "verify_ksr22r_offline.py",
+  "PREREGISTRATION.json"
+ ],
+ "record_hashes": {
+  "ksr22r.py": "39f9ea8511a3ac7f79e4c0a9753b831285eafba844746764306a9ba70c492dec",
+  "KSR22R_REPORT.md": "8c905f423e1313f9a4070b6a3f0494ed7102534356a2737d29201e8aa3f2838f",
+  "build_ksr22r_bundle.py": "c30fc224953453f90509c24a260410e35f4555b152948a80478d7685caf1f7ba",
+  "SALT_COMMITMENT.json": "ca91e4108e8fdfb7d40bb3660510a66a887a7325ba892b46963e5cc5eadcb3c4",
+  "RESULTS.json": "cb0a2250e29c6c7172155621b9414930891d0165146809e64031e196c3ddbcc9",
+  "REVEALED_SALT.json": "d2ac23ba7a98c22305f717b153c4ba89b8aba45c9c373235c7c6c2fedcc55cea",
+  "verify_ksr22r_offline.py": "ebfcb30c7474af4d0b6d201ae29ca54a27df5cece33ce81c53ceb9f77ada14bc",
+  "PREREGISTRATION.json": "f427bbb0cc9e7bac2623ea6a20f79334f4b98baed523ca329208c96fa2141199"
+ },
+ "status": "UNSEALED_CONFIRMATORY_NEGATIVE_ON_SELECTOR_SIGNAL",
+ "note": "No OMEGA seal is claimed."
+}

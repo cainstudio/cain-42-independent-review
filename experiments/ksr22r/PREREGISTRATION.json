@@ -1,0 +1,43 @@
+{
+  "schema": "cain42.ksr22r.preregistration.v1",
+  "created_utc": "2026-12-07T13:30:00Z",
+  "status": "FROZEN BEFORE EXECUTION",
+  "title": "KSR-22R: candidate-level cross-fitted admission and a difficulty-controlled selector-signal gate",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "relation_to_prior": "Designed after KSR-22 (negative) and the Phase 0 CFA pilot (n=12 positive, n=24 null). This is a new preregistered experiment, not a rescue.",
+  "design": {
+    "substrate": "Z/64 permutation closure, 8 primitives, 72 depth<=2 mechanisms",
+    "generations": 10,
+    "seeds": 150,
+    "task_draws": "salt-derived, committed by SHA-256 before execution",
+    "heldout_family": 4,
+    "candidate_proposals_per_generation": 72,
+    "fit_tasks": 5,
+    "validation_tasks": 5,
+    "top_candidates_validated": 6,
+    "admission_rule": "admit a candidate only if its validation gain is positive and at least one validation task is solved",
+    "signal_test": "partial correlation of validation score with realized next-family gain, controlling for generation difficulty; compared with the fit-score partial correlation",
+    "budget": "one shared candidate-evaluation pool per seed; fit scoring, validation, and probes are charged"
+  },
+  "arms": [
+    "CFA",
+    "PRIOR",
+    "CHARGED_PROBE",
+    "FROZEN",
+    "RANDOM_ADMIT",
+    "COMPUTE_MATCHED",
+    "CFA_NO_VALIDATION",
+    "CFA_SHUFFLED_VALIDATION"
+  ],
+  "hypotheses": {
+    "H1_cfa_vs_prior": {"null": "CFA equals PRIOR on the held-out family.", "alternative": "CFA > PRIOR.", "sesoi": 0.05},
+    "H2_capability_per_eval": {"null": "CFA capability per evaluation equals PRIOR.", "alternative": "CFA is >=10% higher per evaluation.", "sesoi": 0.10, "unit": "relative"},
+    "H3_cfa_vs_compute": {"null": "CFA equals COMPUTE_MATCHED.", "alternative": "CFA > COMPUTE_MATCHED.", "sesoi": 0.05},
+    "H4_cfa_vs_random": {"null": "CFA equals RANDOM_ADMIT.", "alternative": "CFA > RANDOM_ADMIT.", "sesoi": 0.05},
+    "H5_signal_gate": {"null": "validation score does not predict realized future gain beyond difficulty.", "alternative": "partial r(validation, future | difficulty) > 0 and exceeds partial r(fit, future | difficulty).", "alpha": 0.05},
+    "H6_compounding": {"null": "late-minus-early is zero or negative.", "alternative": "positive and above SESOI.", "sesoi": 0.05},
+    "H7_cfa_vs_frozen": {"null": "CFA equals FROZEN.", "alternative": "CFA > FROZEN.", "sesoi": 0.05}
+  },
+  "stopping_rule": "exactly one run on the committed salt; no optional stopping",
+  "reporting_rule": "all arms and the signal test are reported, positive or negative"
+}

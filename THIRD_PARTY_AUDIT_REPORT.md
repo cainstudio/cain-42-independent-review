@@ -75,7 +75,9 @@ None. This does not mean every verifier ran; see `BLOCKED` and `PARTIAL` counts.
 
 ## Environment failures distinguished from evidence failures
 
-A `BLOCKED` result means a missing optional dependency or a timeout, not a bad hash. A `PARTIAL` result means a slow verifier was not run in the chosen profile. Neither is a pass. The complete profile runs every verifier and removes the `PARTIAL` class for the repositories it covers.
+A `BLOCKED` result means a missing optional dependency, a timeout, or a sandbox incompatibility, not a bad hash. A `PARTIAL` result means a slow verifier was not run in the chosen profile. Neither is a pass. The complete profile runs every verifier and removes the `PARTIAL` class for the repositories it covers.
+
+The CI gate on Python 3.12 additionally found four `cain-42-governed-shared-memory` verifiers bound to the author's host (hard-coded `/root`, `/app`, and Python 3.14 `site-packages` paths). They are reported `BLOCKED:environment`, not `FAIL`; see `FINDINGS.md` F14. The same bytes pass on the author's Python 3.14 root host, which is itself a reproducibility finding.
 
 ## KSR-83 statistical recomputation (from public raw records)
 

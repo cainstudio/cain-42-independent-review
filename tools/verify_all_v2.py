@@ -154,6 +154,11 @@ def classify_verifier(rc, out):
     if "ModuleNotFoundError" in out or "ImportError" in out:
         mod = re.search(r"No module named '([^']+)'", out)
         return "blocked:missing_dependency:" + (mod.group(1) if mod else "unknown"), "missing dependency"
+    # A verifier that writes to /root, /app, or a read-only path cannot run in a
+    # sandboxed reviewer environment.  That is an environment block, not a bad hash.
+    if re.search(r"PermissionError|Read-only file system|unable to open database file|"
+                 r"No space left|OperationalError|FileNotFoundError", out):
+        return "blocked:environment", "verifier is not portable to this clean environment"
     if rc == 2 and re.search(r"usage|required|arguments", out, re.I):
         return "blocked:needs_arguments", "verifier requires arguments; see bundle README"
     return False, None

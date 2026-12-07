@@ -136,6 +136,28 @@ are `BLOCKED` on `ModuleNotFoundError: No module named 'cain'`. They are not `PA
 stdlib/`cryptography`, or (b) mark the bundle `NOT INDEPENDENTLY VERIFIABLE` in its manifest and README. This audit
 does not vendor the engine to make the check green.
 
+## F14 — Four verifiers are bound to the author's host filesystem
+
+The CI gate runs in a clean `ubuntu-latest` runner as a non-root user on Python 3.12. Four
+`cain-42-governed-shared-memory` verifiers failed there with environment errors while passing on the author's
+Python 3.14 root host:
+
+| Bundle | Error | Hard-coded dependency |
+|---|---|---|
+| `clr-continual-governed-memory-2026-11-29` | `sqlite3.OperationalError: unable to open database file` | `DB = "/app/data/traffic/traffic.db"` |
+| `real-memory-multi-agent-2026-11-29` | verifier exits nonzero | `SK = Path("/usr/local/lib/python3.14/dist-packages/sklearn")` |
+| `real-precision-repair-2026-11-29` | `PermissionError: '/root/.cain-rsp/corpus'` | `SK` above plus `/root/.cain-rsp/corpus` |
+| `real-workload-sklearn-secret-scan-2026-11-29` | verifier exits nonzero | `ROOT = Path("/usr/local/lib/python3.14/dist-packages/sklearn")` |
+
+These are not evidence failures; the same bytes pass on the author's host. They are **reproducibility failures**:
+a clean reviewer cannot run these verifiers without recreating the author's paths and exact library install. The
+taxonomy now reports them as `BLOCKED:environment`, never `PASS` and never `FAIL`.
+
+**Fix required (not faked).** The verifiers must locate `sklearn` via `import sklearn` or an explicit argument, use a
+temporary directory for scratch data, and record the exact library version in the bundle. Because the verifier source
+is part of the sealed record, the fix must be published as a new dated bundle version; the historical seal must not be
+rewritten.
+
 ## F9 — Status lines could be read as a single PASS
 
 **Observed.** A reader could see "verification passed" and infer scientific validity.

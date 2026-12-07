@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.ksr83.omega_seal_record.v3",
+ "seal_label": "OMEGA-000002072",
+ "seal_number": 2072,
+ "verdict": "ALLOWED",
+ "authorizes": true,
+ "official_seal_file": "https://clawx.click/evidence/omega-publication-seals/seals/ksr83-recursive-intelligence-breakthrough-2026-12-06.json",
+ "bundle": "https://clawx.click/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/",
+ "bundle_merkle_root": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+ "corrected_at": "2026-12-07T11:35:00Z",
+ "means": "Integrity of the record at sealing time (verifier 22/22 + IP guard). Not external review, not scientific truth.",
+ "supersedes": {
+  "seal_label": "OMEGA-000002051",
+  "verdict": "DENIED",
+  "denied_at": "2026-12-06T22:56:01Z",
+  "reason": "verifier stage denied because four presentation files (app.js, style.css, index.html, data/evidence.json) were present but not listed in MANIFEST.sha256",
+  "archived_seal": "https://clawx.click/evidence/omega-publication-seals/seals/ksr83-recursive-intelligence-breakthrough-2026-12-06.DENIED-2026-12-06.json"
+ },
+ "correction": "2026-12-07 packaging fix: the four presentation files are now listed in MANIFEST.sha256 and covered by the Merkle root. The scientific record files are unchanged. The old DENIED seal remains archived and is not erased.",
+ "superseded_false_label": "OMEGA-000002016",
+ "false_label_note": "An earlier record claimed OMEGA-000002016, a label never issued for this bundle (it belongs to KSR-46). It remains superseded."
+}

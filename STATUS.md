@@ -62,11 +62,17 @@ replicated".
 
 | Record | Official seal | Verdict | `authorizes` |
 |---|---|---|---|
-| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
+| KSR-83 | `OMEGA-000002072` | **ALLOWED** (after 2026-12-07 packaging fix) | **true** |
 | KSR-92 | `OMEGA-000002065` | ALLOWED | true |
 
-KSR-83 is **not** a sealed/authorised record. The earlier `OMEGA-000002016`
-label was never issued for it. A denial is not an approval.
+The earlier KSR-83 receipt `OMEGA-000002051` was **DENIED** at the `verifier`
+stage because four presentation files were not in the manifest. That denial is
+archived, not erased, at
+`omega-publication-seals/seals/ksr83-...-DENIED-2026-12-06.json`. The current
+seal is `OMEGA-000002072` after the four files were added to the manifest and
+the bundle verified 22/22. This is a packaging correction, not a scientific
+reversal, and the seal remains operator-issued. The earlier `OMEGA-000002016`
+label was never issued for KSR-83.
 
 ---
 

@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.scientific_evidence_index.v1",
- "generated_utc": "2026-12-07T11:08:13Z",
+ "generated_utc": "2026-12-07T11:36:09Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "package_commit": "e3e2e2429a7c21e1cb8aebe43ef2faf4354ca86d",
- "upstream_git_commit": "e3e2e2429a7c21e1cb8aebe43ef2faf4354ca86d",
+ "package_commit": "03241826a4563a20926cd7dca976e3e84428f181",
+ "upstream_git_commit": "UNAVAILABLE",
  "review_milestones": {
   "ready_for_independent_review": true,
   "independently_reviewed": false,
@@ -17,7 +17,7 @@
    "title": "Certified invention and the measured limits of recursive meta-improvement",
    "path": "evidence/ksr83",
    "upstream_path": "artifacts/ksr83",
-   "upstream_git_commit": "e3e2e2429a7c21e1cb8aebe43ef2faf4354ca86d",
+   "upstream_git_commit": "UNAVAILABLE",
    "preregistration": {
     "path": "evidence/ksr83/KSR83_PREREGISTRATION.json",
     "sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
@@ -40,10 +40,10 @@
     "authored_by": "CAIN-42 team (record-level; no engine import)"
    },
    "manifest": {
-    "manifest_sha256": "7e775aadbe4b38befb0e1533bc8f19770a004a75a1db292a23a41377b2b4609e",
-    "n_files": 24,
-    "merkle_root_recomputed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
-    "merkle_root_claimed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "manifest_sha256": "2f17bb50a5c5e27d528e2c06c909ac58771ac72143c49e880fa780a803dea278",
+    "n_files": 28,
+    "merkle_root_recomputed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+    "merkle_root_claimed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
     "merkle_root_matches": true,
     "unlisted_files": [
      "KSR83_OMEGA_SEAL.json",
@@ -57,17 +57,17 @@
    "seal": {
     "present": true,
     "path": "evidence/ksr83/KSR83_OMEGA_SEAL.json",
-    "sha256": "1e193ec08db4793dd168fbd898aa9fc87fe2a5429971a41d1f331fb0378a04eb",
-    "seal_label": "OMEGA-000002051",
-    "seal_number": 2051,
-    "verdict": "DENIED",
-    "authorizes": false,
-    "authorizes_basis": "inferred_from_verdict",
+    "sha256": "7dc4cb4e1bdca010e1dc7445a0296849e3c69c09b348ec28b4ec1880292e5bde",
+    "seal_label": "OMEGA-000002072",
+    "seal_number": 2072,
+    "verdict": "ALLOWED",
+    "authorizes": true,
+    "authorizes_basis": "record",
     "blocked": null,
     "stages": null,
-    "bundle_merkle_root": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "bundle_merkle_root": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
     "issuer": "operator-controlled OMEGA seal service",
-    "means": "Integrity of the record at sealing time. Not external review, not scientific truth.",
+    "means": "Integrity of the record at sealing time (verifier 22/22 + IP guard). Not external review, not scientific truth.",
     "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement. A DENIED verdict is a signed denial, not an approval."
    },
    "engine_source": "WITHHELD (hashes listed in the preregistration)",
@@ -87,7 +87,7 @@
    "title": "Shared mechanism discovery: reuse, transfer and second-order nulls",
    "path": "evidence/ksr92",
    "upstream_path": "artifacts/ksr92",
-   "upstream_git_commit": "e3e2e2429a7c21e1cb8aebe43ef2faf4354ca86d",
+   "upstream_git_commit": "UNAVAILABLE",
    "preregistration": {
     "path": "evidence/ksr92/KSR92_PREREGISTRATION.json",
     "sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0",
@@ -153,7 +153,7 @@
    "title": "Curated KSR-39..KSR-50 evidence package (positive and null results)",
    "path": "evidence/rsi-evidence-2026-12-05",
    "upstream_path": "rsi-evidence/2026-12-05",
-   "upstream_git_commit": "e3e2e2429a7c21e1cb8aebe43ef2faf4354ca86d",
+   "upstream_git_commit": "UNAVAILABLE",
    "preregistration": {
     "note": "per-experiment preregistrations inside the package"
    },

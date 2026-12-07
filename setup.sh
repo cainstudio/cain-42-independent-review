@@ -42,14 +42,23 @@ echo "== 7/10 full chain verification =="
 echo "== 8/10 reviewer verifier kit (18 tamper attacks) =="
 "$PY" verifier/tamper_suite.py >/dev/null
 echo "tamper suite written to verifier/TAMPER_TEST_RESULTS.json"
-# PARTIAL is expected for the vendored bundles: no detached signatures are
-# published. Do not let a non-zero exit stop the rest of the setup; the status
-# is reported honestly at the end.
+# The signed review-time set must PASS.  The raw historical bundles are
+# disclosed separately and are PARTIAL by design (no detached signature).
 set +e
 "$PY" verifier/verify_all.py --profile fast >/dev/null
 VERIFIER_RC=$?
 set -e
-echo "verifier audit exit=$VERIFIER_RC (0 PASS, 3 PARTIAL, 1 FAIL, 2 BLOCKED)"
+"$PY" - <<'PY'
+import json
+d = json.load(open("verifier/AUDIT_RESULTS.json"))
+print("verifier audit:", d["overall"],
+      "| signed:", {b["bundle"]: b["status"] for b in d["bundles"]},
+      "| historical:", {b["bundle"]: b["status"] for b in d.get("legacy_bundles", [])})
+PY
+if [ "$VERIFIER_RC" -ne 0 ]; then
+  echo "ERROR: the signed reviewer set did not PASS (exit $VERIFIER_RC)" >&2
+  exit "$VERIFIER_RC"
+fi
 
 echo "== 9/10 cross-generation instrument (preregistered design) =="
 "$PY" benchmarks/crossgen/crossgen_harness.py >/dev/null

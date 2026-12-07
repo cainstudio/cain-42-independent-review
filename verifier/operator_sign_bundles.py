@@ -79,12 +79,14 @@ def main() -> int:
                     ignore=shutil.ignore_patterns("__pycache__", "*.pyc",
                                                   "INDEX.json", "SIGNATURES.json"))
 
-    # Copy only the manifest-listed record files plus the seal.  Presentation
-    # and verifier-protocol files are not part of the historical record.
+    # Copy only the manifest-listed record files plus the seal and the two
+    # control files that define the Merkle root.  Presentation and
+    # verifier-protocol files are not part of the historical record.
+    keep = {n for _, n in entries} | {"MANIFEST.sha256", "MERKLE_ROOT.txt"}
     for p in list(args.out.rglob("*")):
         if p.is_file():
             rel = str(p.relative_to(args.out))
-            if rel not in {n for _, n in entries} and not rel.endswith("OMEGA_SEAL.json"):
+            if rel not in keep and not rel.endswith("OMEGA_SEAL.json"):
                 p.unlink()
 
     root = merkle([h for h, _ in entries])

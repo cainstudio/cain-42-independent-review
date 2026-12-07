@@ -12,6 +12,13 @@ paragraph.
 
 ## 1. KSR-83
 
+**Seal status (2026-12-07):** the original seal was a packaging denial
+(`OMEGA-000002051` **DENIED**; four presentation files were outside the
+manifest). That denial is archived, not erased. After the files were added to
+the manifest the bundle verifies 22/22 and carries `OMEGA-000002072`
+(**ALLOWED**, `authorizes=true`). This is an integrity correction, not a
+scientific reversal: every negative result below stands.
+
 | ID | Result | Value | What it means |
 |---|---|---|---|
 | N-83-01 | FULL vs SHUFFLED_FAILURE_MEMORY | +0.016, 95% CI [−0.073, +0.104], p=0.71 | The specificity control did not degrade performance. The published control perturbed a secondary pathway, so "learning from the right failure" is not isolated. |

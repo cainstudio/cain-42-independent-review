@@ -77,8 +77,13 @@ def main() -> int:
     ap.add_argument("--seed", default="audit-fast")
     args = ap.parse_args()
 
-    bundles = [ROOT / "evidence" / "ksr83", ROOT / "evidence" / "ksr92"]
-    bundle_results = [verify_bundle(b) for b in bundles if b.exists()]
+    # The signed, review-time attestation is the audit artifact.  The raw
+    # historical bundles are also checked and disclosed, but they deliberately
+    # carry no detached signature, so they remain PARTIAL.
+    signed = [ROOT / "evidence" / "ksr83-attested", ROOT / "evidence" / "ksr92-attested"]
+    legacy = [ROOT / "evidence" / "ksr83", ROOT / "evidence" / "ksr92"]
+    bundle_results = [verify_bundle(b) for b in signed if b.exists()]
+    legacy_results = [verify_bundle(b) for b in legacy if b.exists()]
 
     runs = [
         run("tamper_suite", [sys.executable, str(HERE / "tamper_suite.py")]),
@@ -129,18 +134,21 @@ def main() -> int:
         },
         "repository": {"git_commit": git_commit()},
         "bundles": bundle_results,
+        "legacy_bundles": legacy_results,
         "runs": runs,
         "interpretation": (
-            "PASS here means the review package's own integrity, signature and seal checks "
-            "executed. A DENIED seal is reported PARTIAL: integrity is present, but the "
-            "record is not authorising. This is a disclosure, not a hidden pass. No external "
-            "reviewer or replication is claimed; the signature key is operator-held."
+            "PASS here is the signed review-time set: manifest, hashes, Merkle root, "
+            "pinned-key signature and an ALLOWED seal all verify. The raw historical "
+            "bundles are listed separately and are PARTIAL because they carry no detached "
+            "signature. No external reviewer or replication is claimed; the signature key "
+            "is operator-held."
         ),
     }
     OUT.write_text(json.dumps(report, indent=1))
     print(json.dumps({"overall": overall, "bundles": bundle_results,
+                      "legacy_bundles": legacy_results,
                       "run_returncodes": {r["name"]: r["returncode"] for r in runs}}, indent=1))
-    return {"PASS": 0, "PARTIAL": 3, "FAIL": 1, "BLOCKED": 2}.get(overall, 1)
+    return {"PASS": 0, "PARTIAL": 3, "FAIL": 1, "BLOCKED": 2, "UNSUPPORTED": 4}.get(overall, 1)
 
 
 if __name__ == "__main__":

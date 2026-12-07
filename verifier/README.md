@@ -80,11 +80,38 @@ python3 verifier/verify_all.py --profile full
 Writes `verifier/AUDIT_RESULTS.json`. It distinguishes infrastructure execution
 from scientific evidence; see `AUDIT_RESULTS.json.interpretation`.
 
+## Operator attestation (2026-12-07)
+
+The operator used the active pinned key `cain42/evidence/2026-12` to sign two
+review-time copies. The historical bundles and their OMEGA seals are unchanged;
+the signature is a separate envelope over the existing Merkle root.
+
+- Public key: `pmnOnd2Ea1+vWtXpAbzjIYFwU4bWPHWgj92Af4UVsPQ=`
+- SHA-256 fingerprint: `a614abfea40591c67723e08d63f03dedfb824865a2ca614c4131cd81664c9256`
+- Attested copies: `evidence/ksr83-attested/`, `evidence/ksr92-attested/`
+- Payload domain: `cain42.evidence.bundle.v1`
+
+```bash
+python3 -I verifier/cain_verify.py evidence/ksr92-attested \
+  --keys verifier/pinned_keys.json --require-signature
+```
+
+| Copy | Result | Why |
+|---|---|---|
+| `ksr83-attested` | **PASS** | manifest, hashes, Merkle root, pinned-key signature and ALLOWED seal `OMEGA-000002072` all verify |
+| `ksr92-attested` | **PASS** | manifest, hashes, Merkle root, pinned-key signature and ALLOWED seal `OMEGA-000002065` all verify |
+
+The signature proves that the operator held the key and attested this record.
+It does **not** make the operator independent. KSR-83's original seal
+`OMEGA-000002051` was a packaging denial; it is archived, not erased, and the
+current seal `OMEGA-000002072` is an ALLOWED re-verification after the four
+presentation files were added to the manifest.
+
 ## Current honest state
 
-- KSR-83 and KSR-92: `PARTIAL` — manifest, hashes, Merkle root and seal reference
-  verify; no detached signature and no `INDEX.json` are published.
-- No CAIN evidence bundle in this package carries a detached Ed25519 signature
-  that a third party can check. This is a real gap, not a verifier setting.
+- Original `evidence/ksr83` and `evidence/ksr92`: `PARTIAL` — no detached
+  signature and no `INDEX.json`.
+- Signed copies: `ksr83-attested` **PASS** and `ksr92-attested` **PASS**, both
+  with ALLOWED seals and a valid pinned-key signature.
 - The pins are operator-controlled. `pinned_keys.json` records
-  `external_pinning: false`.
+  `external_pinning: false`. A public fingerprint is not independent attestation.

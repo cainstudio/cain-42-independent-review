@@ -122,11 +122,15 @@ See `docs/CRYPTOGRAPHIC_VERIFICATION.md` and
 
 | Record | Seal | Verdict | `authorizes` |
 |---|---|---|---|
-| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
+| KSR-83 | `OMEGA-000002072` | **ALLOWED** (after 2026-12-07 packaging fix) | **true** |
 | KSR-92 | `OMEGA-000002065` | ALLOWED | true |
 
-The KSR-83 seal is a signed denial, not an approval. The earlier label
-`OMEGA-000002016` was never issued for KSR-83 (it belongs to KSR-46).
+The prior KSR-83 receipt `OMEGA-000002051` is a signed **DENIED** record; it is
+archived, not erased. The denial was packaging (four presentation files outside
+the manifest), not a scientific reversal. After adding those files to the
+manifest the bundle verifies 22/22 and was re-sealed as `OMEGA-000002072`. The
+earlier label `OMEGA-000002016` was never issued for KSR-83 (it belongs to
+KSR-46).
 `verification/verify_chain.py` records and checks the verdict, hashes the seal
 file, and requires the seal's bundle root to equal the manifest root. That
 rejects a T6-style forgery which does not also re-sign the seal; an attacker

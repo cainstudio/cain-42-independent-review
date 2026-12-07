@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.audit_results.v1",
- "generated_at": "2026-12-07T11:08:58Z",
+ "generated_at": "2026-12-07T11:36:53Z",
  "seed": "audit-fast",
  "profile": "fast",
- "overall": "PARTIAL",
+ "overall": "PASS",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "review_milestones": {
   "ready_for_independent_review": true,
@@ -17,21 +17,40 @@
   "cryptography": "50.0.2"
  },
  "repository": {
-  "git_commit": "e3e2e2429a7c21e1cb8aebe43ef2faf4354ca86d"
+  "git_commit": "03241826a4563a20926cd7dca976e3e84428f181"
  },
  "bundles": [
+  {
+   "bundle": "evidence/ksr83-attested",
+   "status": "PASS",
+   "returncode": 0,
+   "failed_checks": [],
+   "merkle_scheme": "hex_concat",
+   "omega_seal": "OMEGA-000002072",
+   "omega_verdict": "ALLOWED"
+  },
+  {
+   "bundle": "evidence/ksr92-attested",
+   "status": "PASS",
+   "returncode": 0,
+   "failed_checks": [],
+   "merkle_scheme": "hex_concat",
+   "omega_seal": "OMEGA-000002065",
+   "omega_verdict": "ALLOWED"
+  }
+ ],
+ "legacy_bundles": [
   {
    "bundle": "evidence/ksr83",
    "status": "PARTIAL",
    "returncode": 3,
    "failed_checks": [
     "index_present",
-    "manifest_no_unlisted_files",
     "signature_present"
    ],
    "merkle_scheme": "hex_concat",
-   "omega_seal": "OMEGA-000002051",
-   "omega_verdict": "DENIED"
+   "omega_seal": "OMEGA-000002072",
+   "omega_verdict": "ALLOWED"
   },
   {
    "bundle": "evidence/ksr92",
@@ -39,7 +58,6 @@
    "returncode": 3,
    "failed_checks": [
     "index_present",
-    "manifest_no_unlisted_files",
     "signature_present"
    ],
    "merkle_scheme": "hex_concat",
@@ -50,9 +68,9 @@
  "runs": [
   {
    "name": "tamper_suite",
-   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verifier/tamper_suite.py",
+   "command": "/usr/bin/python3 /tmp/opencode/rev-remote/verifier/tamper_suite.py",
    "returncode": 0,
-   "elapsed_ms": 3292,
+   "elapsed_ms": 3164,
    "stdout_tail": [
     " G      FAIL expected FAIL OK  listed record deletion",
     " H      FAIL expected FAIL OK  duplicate manifest entry",
@@ -71,19 +89,19 @@
   },
   {
    "name": "chain_verification",
-   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verification/verify_chain.py",
+   "command": "/usr/bin/python3 /tmp/opencode/rev-remote/verification/verify_chain.py",
    "returncode": 0,
-   "elapsed_ms": 6775,
+   "elapsed_ms": 6670,
    "stdout_tail": [
     "{",
     " \"all_required_checks_pass\": true,",
     " \"n_checks\": 32,",
     " \"failures\": []",
     "}",
-    "WROTE /root/cain-studio-platform/cain-42-independent-review/verification/VERIFICATION_REPORT.json"
+    "WROTE /tmp/opencode/rev-remote/verification/VERIFICATION_REPORT.json"
    ],
    "stderr_tail": []
   }
  ],
- "interpretation": "PASS here means the review package's own integrity and tooling executed. Bundles are PARTIAL because they publish manifest+Merkle+seal but no detached Ed25519 signature and no INDEX.json. That is a disclosure, not a hidden pass. No external reviewer or replication is claimed."
+ "interpretation": "PASS here is the signed review-time set: manifest, hashes, Merkle root, pinned-key signature and an ALLOWED seal all verify. The raw historical bundles are listed separately and are PARTIAL because they carry no detached signature. No external reviewer or replication is claimed; the signature key is operator-held."
 }

@@ -47,7 +47,7 @@
    "ok": true,
    "detail": {
     "ok": true,
-    "n_files": 24,
+    "n_files": 28,
     "missing": [],
     "mismatched": [],
     "unlisted_files": [
@@ -58,8 +58,8 @@
      "VERIFICATION_RESULTS.json"
     ],
     "unexpected_files": [],
-    "merkle_root_recomputed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
-    "merkle_root_claimed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "merkle_root_recomputed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+    "merkle_root_claimed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
     "merkle_root_matches": true
    }
   },
@@ -78,23 +78,23 @@
    "ok": true,
    "detail": {
     "path": "evidence/ksr83/KSR83_OMEGA_SEAL.json",
-    "found": "1e193ec08db4793dd168fbd898aa9fc87fe2a5429971a41d1f331fb0378a04eb"
+    "found": "7dc4cb4e1bdca010e1dc7445a0296849e3c69c09b348ec28b4ec1880292e5bde"
    }
   },
   {
    "check": "KSR-83:seal_verdict_and_authorization_consistent",
    "ok": true,
    "detail": {
-    "verdict": "DENIED",
-    "authorizes": false
+    "verdict": "ALLOWED",
+    "authorizes": true
    }
   },
   {
    "check": "KSR-83:seal_root_matches_manifest",
    "ok": true,
    "detail": {
-    "manifest": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
-    "seal": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80"
+    "manifest": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+    "seal": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040"
    }
   },
   {

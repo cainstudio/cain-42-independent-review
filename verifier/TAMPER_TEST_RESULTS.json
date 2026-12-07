@@ -1,8 +1,8 @@
 {
  "schema": "cain42.independent_review.tamper_suite.v2",
- "generated_at": "2026-12-07T11:08:52Z",
- "verifier": "/root/cain-studio-platform/cain-42-independent-review/verifier/cain_verify.py",
- "verifier_sha256": "354477b060ea76479b3c5faf5fb9744461d11add89aefb8fdeb0b1720fcb22b7",
+ "generated_at": "2026-12-07T11:36:46Z",
+ "verifier": "/tmp/opencode/rev-remote/verifier/cain_verify.py",
+ "verifier_sha256": "f99f0559592b2a6f0a64cc63faeb95426d01621f51814bf46cb8a30556459bed",
  "verifier_unchanged": true,
  "test_key_notice": "All signatures in this suite use a deterministic TEST-ONLY key. It is not a CAIN key.",
  "results": [

@@ -351,9 +351,11 @@ def verify(bundle: Path, keys_path: Path, require_signature: bool = False,
             res.info["omega_authorizes"] = bool(authorizes)
             # A DENIED seal is still an integrity record, but it must not be
             # presented as an authorising/sealed result.
+            # A DENIED seal is authentic but NOT an approval.  Make that a
+            # PARTIAL result so a green PASS cannot be read as "sealed/approved".
             res.add("omega_seal_authorizing", bool(authorizes),
                     f"verdict={verdict}; authorizes={authorizes}",
-                    required=False, level="PARTIAL")
+                    required=True, level="PARTIAL")
         except Exception as e:  # noqa: BLE001
             res.add("omega_seal_parse", False, f"{type(e).__name__}: {e}")
 

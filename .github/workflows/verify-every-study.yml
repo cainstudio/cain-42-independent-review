@@ -1,0 +1,38 @@
+name: verify every study repository
+# Runs on GitHub's computers. Clones each public cain-42 study repository and runs its full evidence check.
+# PASS means the published record is intact and its own verifier passes. It does not re-run the experiment
+# and is not a third-party review: the verifiers were written by the same team.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Check every tenth study repository
+        shell: bash
+        run: |
+          curl -sf "https://raw.githubusercontent.com/cainstudio/cain-42-independent-review/$GITHUB_SHA/STUDY_REPOSITORIES.txt" > all.txt
+          awk "NR % 10 == ${{ matrix.shard }}" all.txt > mine.txt
+          python -m venv v
+          echo "| Study | Result | Commit |" >> "$GITHUB_STEP_SUMMARY"; echo "|---|---|---|" >> "$GITHUB_STEP_SUMMARY"
+          bad=0
+          while read -r r; do
+            echo "::group::$r"; s="NOT RUN"; c="-"
+            if git clone -q --depth 1 "https://github.com/cainstudio/$r" repo && [ -f repo/requirements-audit.txt ]; then
+              c=$(git -C repo rev-parse --short HEAD); v/bin/pip install -q -r repo/requirements-audit.txt
+              set +e; ( cd repo && timeout 1500 ../v/bin/python verify_all.py --full < /dev/null ); e=$?; set -e; case $e in 0) s=PASS;; 1) s=FAIL;; *) s=INCOMPLETE;; esac
+            fi
+            rm -rf repo; echo "::endgroup::"; echo "RESULT $s $r $c"; echo "| $r | $s | $c |" >> "$GITHUB_STEP_SUMMARY"
+            [ "$s" = PASS ] || bad=1
+          done < mine.txt
+          exit $bad

@@ -121,6 +121,21 @@ reported `BLOCKED`. They are not evidence failures; they are unresolved because 
 A longer budget is required. Three early-RSI bundles (`e145`, `e146`, `e147`) ship no standalone verifier and are
 `UNSUPPORTED`.
 
+## F13 — Two "standalone" verifiers import the withheld CAIN engine
+
+**Observed.** In `cain-42-inheritance-organisms`:
+
+- `cmp-composition-2026-11-29/verify_cmp_offline.py` imports `cain.composition.engine`;
+- `meta-meta-recursive-improvement-2026-11-29/verify_meta_offline.py` imports `cain.meta_organism`.
+
+**Impact.** These bundles cannot be verified by a third party because the engine is withheld. The README claim that
+each bundle "ships a standalone offline verifier that imports no CAIN code" is false for these two. In this run they
+are `BLOCKED` on `ModuleNotFoundError: No module named 'cain'`. They are not `PASS`.
+
+**Fix required (not faked).** The owner must either (a) rewrite the verifier to consume only the published records and
+stdlib/`cryptography`, or (b) mark the bundle `NOT INDEPENDENTLY VERIFIABLE` in its manifest and README. This audit
+does not vendor the engine to make the check green.
+
 ## F9 — Status lines could be read as a single PASS
 
 **Observed.** A reader could see "verification passed" and infer scientific validity.

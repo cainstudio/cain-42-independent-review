@@ -85,6 +85,18 @@ def main(argv):
     else:
         add("None. This does not mean every verifier ran; see `BLOCKED` and `PARTIAL` counts.")
     add("")
+    add("## Known failures, blocked checks, and unsupported bundles")
+    add("")
+    any_special = False
+    for r in a.get("repos", []):
+        for b in r.get("results", []):
+            if b.get("status") in ("FAIL", "BLOCKED", "UNSUPPORTED") or b.get("known_issue"):
+                any_special = True
+                reason = b.get("known_issue") or "; ".join(b.get("tail", [])) or b.get("verifier_ok")
+                add(f"- `{b.get('bundle')}` — `{b.get('status')}`" + (f" (known: {b.get('known_issue')})" if b.get("known_issue") else "") + f" — {reason}")
+    if not any_special:
+        add("None in this run.")
+    add("")
     add("## Reference-results discrepancies")
     add("")
     any_ref = False

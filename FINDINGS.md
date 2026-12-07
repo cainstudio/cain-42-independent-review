@@ -98,6 +98,29 @@ create independent trust. Independent attestation remains `BLOCKED`.
 correctly reported as outside their 30-second window, i.e. no longer redeemable). That is an authenticity result,
 not a scientific one.
 
+## F10 — A CI invocation verified zero bundles and exited 0 (false PASS)
+
+**Observed.** The first version of the audit gate called `python -I verify_all.py --profile full --seed ...`. The
+verifier did not implement `--seed`; it treated the remaining argument as a bundle-name filter. The result was
+`{"bundles": 0, ... "pass": 0}` and exit code 0. CI reported success without verifying a single bundle.
+
+**Fix.** `--seed` is now a first-class option, and any unknown option beginning with `-` is a hard error (exit 2)
+instead of a filter. The CI run now verifies the actual bundle set. This is exactly the class of defect the gate
+exists to catch: a green result that means nothing.
+
+## F11 — Reference results are stale in one repository
+
+**Observed.** `cain-42-superorganism-quorum-laws` contains 344 bundles but its `REFERENCE_RESULTS.json` covers 119.
+The comparison tool now reports the other 225 as `unreferenced` and marks the reference comparison `PARTIAL`; it does
+not silently compare only the convenient subset. The original reference file is preserved.
+
+## F12 — Some verifiers exceed a 120-second budget
+
+**Observed.** `e155-superorganism-test` and `e156-atlas-replication` exceed 120 seconds in full profile and are
+reported `BLOCKED`. They are not evidence failures; they are unresolved because the verification did not finish.
+A longer budget is required. Three early-RSI bundles (`e145`, `e146`, `e147`) ship no standalone verifier and are
+`UNSUPPORTED`.
+
 ## F9 — Status lines could be read as a single PASS
 
 **Observed.** A reader could see "verification passed" and infer scientific validity.

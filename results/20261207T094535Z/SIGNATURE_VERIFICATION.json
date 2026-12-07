@@ -1,0 +1,5403 @@
+{
+ "generated_at": "2026-12-07T10:00:20Z",
+ "records": [
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "amr-anchored-mission-receipt-2026-11-28",
+   "verifier": "verify_amr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "ccm-concurrent-claim-memory-2026-11-29",
+   "verifier": "verify_ccm_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "clr-continual-governed-memory-2026-11-29",
+   "verifier": "verify_clr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "cust-customer-harness-2026-11-29",
+   "verifier": "verify_cust_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e380m-shared-memory-2026-11-26",
+   "verifier": "verify_e380m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e381m-shared-memory-missions-2026-11-26",
+   "verifier": "verify_e381m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382-memory-equivocation-2026-11-26",
+   "verifier": "verify_e382_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382f-federated-memory-2026-11-26",
+   "verifier": "verify_e382f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382m-writer-quorum-2026-11-26",
+   "verifier": "verify_e382m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+   "verifier": "verify_e383_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e383m-durable-memory-2026-11-26",
+   "verifier": "verify_e383m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e384f-durable-federated-memory-2026-11-26",
+   "verifier": "verify_e384f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e384m-effect-intent-2026-11-26",
+   "verifier": "verify_e384m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e385-anchor-lag-window-2026-11-26",
+   "verifier": "verify_e385_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e386f-cross-domain-conflict-2026-11-26",
+   "verifier": "verify_e386f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e387-anchor-quorum-2026-11-26",
+   "verifier": "verify_e387_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+   "verifier": "verify_e387f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e388-quorum-frontier-2026-11-26",
+   "verifier": "verify_e388_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e389-correlated-failures-2026-11-26",
+   "verifier": "verify_e389_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+   "verifier": "verify_e391m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e392a-disagreement-audit-2026-11-26",
+   "verifier": "verify_e392a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e392m-two-host-memory-2026-11-26",
+   "verifier": "verify_e392m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+   "verifier": "verify_e393m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+   "verifier": "verify_e393s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e394m-compaction-2026-11-26",
+   "verifier": "verify_e394m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e395m-selective-disclosure-2026-11-26",
+   "verifier": "verify_e395m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e396r-replicated-apply-2026-11-26",
+   "verifier": "verify_e396r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e397m-client-enforced-scope-2026-11-26",
+   "verifier": "verify_e397m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e397r-per-replica-proofs-2026-11-26",
+   "verifier": "verify_e397r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e398m-revocation-freshness-2026-11-26",
+   "verifier": "verify_e398m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e398q-qualifier-integrity-2026-11-26",
+   "verifier": "verify_e398q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e399r-cross-host-proof-2026-11-26",
+   "verifier": "verify_e399r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e400c-public-credibility-2026-11-26",
+   "verifier": "verify_e400c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e400r-chained-epochs-2026-11-26",
+   "verifier": "verify_e400r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e401-epoch-key-continuity-2026-11-26",
+   "verifier": "verify_e401_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e401m-grant-attenuation-2026-11-26",
+   "verifier": "verify_e401m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e402c-identity-regeneration-2026-11-26",
+   "verifier": "verify_e402c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e402r-cross-host-epochs-2026-11-26",
+   "verifier": "verify_e402r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e403m-governed-memory-rsi-2026-11-27",
+   "verifier": "verify_e403m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+   "verifier": "verify_e404m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405m-drift-breaks-champion-2026-11-27",
+   "verifier": "verify_e405m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405x-controlled-drift-2026-11-27",
+   "verifier": "verify_e405x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405z-frozen-exploration-2026-11-27",
+   "verifier": "verify_e405z_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e408r-shared-memory-rsi-2026-11-27",
+   "verifier": "verify_e408r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e410m-shared-memory-rsi-2026-11-27",
+   "verifier": "verify_e410m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+   "verifier": "verify_e411m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e412m-verified-memory-2026-11-27",
+   "verifier": "verify_e412m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e413m-verified-memory-2026-11-27",
+   "verifier": "verify_e413m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e414q-byzantine-tolerance-2026-11-27",
+   "verifier": "verify_e414q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+   "verifier": "verify_e416r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+   "verifier": "verify_e417m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e418m-partition-recovery-2026-11-27",
+   "verifier": "verify_e418m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "fmr-federated-memory-2026-11-27",
+   "verifier": "verify_fmr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "gmr-governed-mission-receipt-2026-11-28",
+   "verifier": "verify_gmr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "mlr-two-party-ledger-2026-11-28",
+   "verifier": "verify_mlr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "mvc-customer-verifier-2026-11-28",
+   "verifier": "verify_mvc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "omr-operational-mission-receipt-2026-11-28",
+   "verifier": "verify_omr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-governed-workload-2026-11-29",
+   "verifier": "verify_real_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-memory-multi-agent-2026-11-29",
+   "verifier": "verify_rma_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-precision-repair-2026-11-29",
+   "verifier": "verify_rsp_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
+   "verifier": "verify_real_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "rmj-revocation-monotone-2026-11-28",
+   "verifier": "verify_rmj_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "rwm-real-workload-2026-11-29",
+   "verifier": "verify_rwm_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "tsm-tombstone-merge-2026-11-28",
+   "verifier": "verify_tsm_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e129-rsi-2026-11-21",
+   "verifier": "verify_e129_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e130-rsi-2026-11-21",
+   "verifier": "verify_e130_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e131-rsi-2026-11-21",
+   "verifier": "verify_e131_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e132-rsi-2026-11-21",
+   "verifier": "verify_e132_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e135-real-tier12-2026-12-01",
+   "verifier": "verify_e135_real_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e135-rsi-2026-11-21",
+   "verifier": "verify_e135_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e136-rsi-2026-11-21",
+   "verifier": "verify_e136_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e151-self-writing-research-2026-11-23",
+   "verifier": "verify_e151_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e152-compounding-code-2026-11-23",
+   "verifier": "verify_e152_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e154-claude-research-phase1-2026-11-23",
+   "verifier": "verify_e154_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e154-claude-research-r2-2026-11-23",
+   "verifier": "verify_e154_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e155-superorganism-preregistration-2026-11-23",
+   "verifier": "verify_e155_prereg.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e155-superorganism-test-2026-11-23",
+   "verifier": "verify_e155_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e156-atlas-replication-2026-11-23",
+   "verifier": "verify_e156_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e157-research-organism-2026-11-23",
+   "verifier": "verify_e157_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e158-unified-superorganism-2026-11-23",
+   "verifier": "verify_e158_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e159-meta-rsi-superorganism-2026-11-23",
+   "verifier": "verify_e159_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e160-wallbreaker-superorganism-2026-11-23",
+   "verifier": "verify_e160_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e162-generalization-2026-11-23",
+   "verifier": "verify_e162_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e163-recursive-generalization-2026-11-24",
+   "verifier": "verify_e163_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e164-preregistered-integration-2026-11-24",
+   "verifier": "verify_e164_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e165-self-improver-breakthrough-2026-11-24",
+   "verifier": "verify_e165_offline.py",
+   "verifier_ok": false,
+   "status": "FAIL"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e166-generalization-firewall-2026-11-24",
+   "verifier": "verify_e166_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e167-written-vs-chosen-2026-11-24",
+   "verifier": "verify_e167_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e168-generalization-firewall-2026-11-24",
+   "verifier": "verify_e168_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e169-document-accuracy-reader-2026-11-24",
+   "verifier": "verify_e169_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e170-second-order-rsi-2026-11-24",
+   "verifier": "verify_e170_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e172-self-improved-process-2026-11-24",
+   "verifier": "verify_e172_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e173-real-benchmarks-2026-11-24",
+   "verifier": "verify_e173_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e174-harder-benchmarks-2026-11-24",
+   "verifier": "verify_e174_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e175-advanced-software-math-2026-11-24",
+   "verifier": "verify_e175_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e179-compounding-generations-2026-11-24",
+   "verifier": "verify_e179_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e180-prereg-chain-2026-11-24",
+   "verifier": "verify_e180p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e181-compounding-chains-2026-11-24",
+   "verifier": "verify_e181_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e183-rsi-capability-stack-2026-11-24",
+   "verifier": "verify_e183_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e184-rsi-compounding-2026-11-24",
+   "verifier": "verify_e184_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e185-audit-of-e184-2026-11-24",
+   "verifier": "verify_e185_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e186-compounding-conditions-2026-11-24",
+   "verifier": "verify_e186_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e187-strengthened-learner-2026-11-24",
+   "verifier": "verify_e187_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e192-drift-recovery-2026-11-24",
+   "verifier": "verify_e192_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e195-multidomain-rsi-organism-2026-11-24",
+   "verifier": "verify_e195_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e196-adaptive-lml-gp-organism-2026-11-24",
+   "verifier": "verify_e196_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e200-library-rules-2026-11-24",
+   "verifier": "verify_e200_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e201-program-disjoint-2026-11-24",
+   "verifier": "verify_e201_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e202-equal-search-2026-11-24",
+   "verifier": "verify_e202_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e203-new-families-2026-11-24",
+   "verifier": "verify_e203_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e205-new-families-2026-11-24",
+   "verifier": "verify_e205_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e231-open-world-2026-11-24",
+   "verifier": "verify_e231_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e232-content-transfer-2026-11-24",
+   "verifier": "verify_e232_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e233-forensic-2026-11-24",
+   "verifier": "verify_e233_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e234-governed-nonidentity-2026-11-24",
+   "verifier": "verify_e234_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e235-coverage-nonidentity-2026-11-24",
+   "verifier": "verify_e235_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e236-knowledge-retention-transfer-2026-11-25",
+   "verifier": "verify_e236_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e237-campaign-2026-11-25",
+   "verifier": "verify_e237_campaign_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e237-persistent-organism-2026-11-25",
+   "verifier": "verify_e237_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e238-organism-knowledge-2026-11-25",
+   "verifier": "verify_e238_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e239-model-policies-2026-11-25",
+   "verifier": "verify_e239_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e240-unified-organism-2026-11-25",
+   "verifier": "verify_e240_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e241-model-selectors-2026-11-25",
+   "verifier": "verify_e241_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e242-ood-selectors-2026-11-25",
+   "verifier": "verify_e242_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e243-breakthrough-2026-11-25",
+   "verifier": "verify_e243_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e244-integer-policy-2026-11-25",
+   "verifier": "verify_e244_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e245-recursive-ast-2026-11-25",
+   "verifier": "verify_e245_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e247-code-policies-2026-11-25",
+   "verifier": "verify_e247_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e247-representation-escape-2026-12-01",
+   "verifier": "verify_e247_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e248-robust-rsi-2026-11-25",
+   "verifier": "verify_e248_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e249-graph-policies-2026-11-25",
+   "verifier": "verify_e249_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e250-synth-checkpoints-2026-11-25",
+   "verifier": "verify_e250_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e251-costseq-2026-11-25",
+   "verifier": "verify_e251_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e252-winners-curse-2026-11-25",
+   "verifier": "verify_e252_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e253-nested-cv-2026-11-25",
+   "verifier": "verify_e253_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e255-graph-cv-2026-11-25",
+   "verifier": "verify_e255_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e256-canonical-index-2026-11-25",
+   "verifier": "verify_e256_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e258-ultimate-rsi-2026-11-25",
+   "verifier": "verify_e258_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e259-dnf-structure-2026-11-25",
+   "verifier": "verify_e259_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e261-dnf-replication-2026-11-25",
+   "verifier": "verify_e261_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e262-reproducible-organism-2026-11-25",
+   "verifier": "verify_e262_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e263-heldout-structure-2026-11-25",
+   "verifier": "verify_e263_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e264-larger-grammar-2026-11-25",
+   "verifier": "verify_e264_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e265-beam-grammar-2026-11-25",
+   "verifier": "verify_e265_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e265-exact-structure-2026-11-25",
+   "verifier": "verify_e265_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e266-canonical-index-v2-2026-11-25",
+   "verifier": "verify_e266_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e267-canonical-index-v3-2026-11-25",
+   "verifier": "verify_e267_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e268-complete-solver-2026-11-25",
+   "verifier": "verify_e268_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e269-complete-identifiability-2026-11-25",
+   "verifier": "verify_e269_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e270-quotient-organism-2026-11-25",
+   "verifier": "verify_e270_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e271-active-identification-2026-11-25",
+   "verifier": "verify_e271_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e272-active-identification-2026-11-25",
+   "verifier": "verify_e272_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e273-active-scales-2026-11-25",
+   "verifier": "verify_e273_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e274-model-repair-scale-2026-11-25",
+   "verifier": "verify_e274_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e275-model-prior-2026-11-25",
+   "verifier": "verify_e275_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e280-frontier-benchmarks-2026-11-25",
+   "verifier": "verify_e280_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e281-byzantine-oracle-2026-11-25",
+   "verifier": "verify_e281_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e282-four-oracle-2026-11-25",
+   "verifier": "verify_e282_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e283-audit-gated-2026-11-25",
+   "verifier": "verify_e283_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e284-cross-panel-audit-2026-11-25",
+   "verifier": "verify_e284_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e285-dedup-cross-audit-2026-11-25",
+   "verifier": "verify_e285_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e286-audit-strength-2026-11-25",
+   "verifier": "verify_e286_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e287-adaptive-collusion-2026-11-25",
+   "verifier": "verify_e287_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e288-audit-scales-2026-11-25",
+   "verifier": "verify_e288_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e289-boundary-cascade-2026-11-25",
+   "verifier": "verify_e289_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e290-escalation-strength-2026-11-25",
+   "verifier": "verify_e290_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e291-correlated-anchors-2026-11-25",
+   "verifier": "verify_e291_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e292-crosscheck-2026-11-25",
+   "verifier": "verify_e292_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e293-quorum-threshold-2026-11-25",
+   "verifier": "verify_e293_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e294-correlated-crosschecks-2026-11-25",
+   "verifier": "verify_e294_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e295-complete-version-space-2026-11-25",
+   "verifier": "verify_e295_offline.py",
+   "verifier_ok": false,
+   "status": "FAIL"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e295-index-v4-2026-11-25",
+   "verifier": "verify_e295_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e296-hypothesis-pinning-2026-11-25",
+   "verifier": "verify_e296_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e297-claim-audit-2026-11-25",
+   "verifier": "verify_e297_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e298-index-v5-2026-11-25",
+   "verifier": "verify_e298_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e298-pinning-depth-2026-11-25",
+   "verifier": "verify_e298_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e299-trust-boundary-2026-11-25",
+   "verifier": "verify_e299_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e301-adaptive-decoy-pinning-2026-11-25",
+   "verifier": "verify_e301_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e302-cross-panel-2026-11-25",
+   "verifier": "verify_e302_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e303-warm-start-pinning-2026-11-25",
+   "verifier": "verify_e303_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e305-rule-consensus-2026-11-25",
+   "verifier": "verify_e305_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e306-certificate-identification-2026-11-25",
+   "verifier": "verify_e306_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e307-verification-budgeted-anchoring-2026-11-25",
+   "verifier": "verify_e307_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e308-anchor-budget-scheduling-2026-11-25",
+   "verifier": "verify_e308_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e309-cross-rule-resolution-2026-11-25",
+   "verifier": "verify_e309_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e310-fallible-auditor-2026-11-25",
+   "verifier": "verify_e310_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e311-audit-correlation-2026-11-25",
+   "verifier": "verify_e311_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e312-corruption-budget-2026-11-25",
+   "verifier": "verify_e312_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e313-escalation-ladder-2026-11-25",
+   "verifier": "verify_e313_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e314-unanimity-verified-2026-11-25",
+   "verifier": "verify_e314_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e316-certificate-redundancy-2026-11-25",
+   "verifier": "verify_e316_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e317-hitting-number-2026-11-25",
+   "verifier": "verify_e317_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e318-disjoint-cap-2026-11-25",
+   "verifier": "verify_e318_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e320-deferred-anchor-allocation-2026-11-25",
+   "verifier": "verify_e320_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e321-threshold-selection-2026-11-25",
+   "verifier": "verify_e321_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e322-anchor-completeness-2026-11-25",
+   "verifier": "verify_e322_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e324-fractional-hitting-2026-11-25",
+   "verifier": "verify_e324_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e325-top-stack-normalized-2026-11-25",
+   "verifier": "verify_e325_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e326-fallible-verifier-2026-11-25",
+   "verifier": "verify_e326_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e332-sequential-certificate-2026-11-25",
+   "verifier": "verify_e332_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e333-audit-budget-2026-11-25",
+   "verifier": "verify_e333_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e333-transition-closure-2026-11-25",
+   "verifier": "verify_e333_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e334-buying-disjointness-2026-11-25",
+   "verifier": "verify_e334_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e335-pre-purchase-verification-2026-11-26",
+   "verifier": "verify_e335_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e336-pooled-audit-2026-11-26",
+   "verifier": "verify_e336_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e337-whole-class-certificate-2026-11-26",
+   "verifier": "verify_e337_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e338-repeated-partitions-2026-11-26",
+   "verifier": "verify_e338_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "bundle": "e339-cost-of-trust-2026-11-26",
+   "verifier": "verify_e339_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "ada-adaptive-conformal-2026-11-29",
+   "verifier": "verify_ada_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "adv-falsify-1-campaign-audit-2026-12-01",
+   "verifier": "verify_adv_falsify_1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "b1r-second-order-replication-2026-11-30",
+   "verifier": "verify_b1r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "b1r2-independent-replication-2026-11-30",
+   "verifier": "verify_b1r2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "bar1-sesoi-asymmetry-2026-11-30",
+   "verifier": "verify_bar1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "bid-block-identifiability-2026-11-30",
+   "verifier": "verify_bid_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "blc-blocked-redecision-2026-11-30",
+   "verifier": "verify_blc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "blv-blocked-variance-2026-11-30",
+   "verifier": "verify_blv_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "cba-confirmation-allocation-2026-11-28",
+   "verifier": "verify_cba_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "ceil1-nonrecursive-control-ceiling-2026-12-01",
+   "verifier": "verify_ceil1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "cev-evaluator-quorum-2026-11-29",
+   "verifier": "verify_cev_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "cfi-conformal-forecast-2026-11-29",
+   "verifier": "verify_cfi_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "csp-confirm-to-decide-contrast-2026-11-30",
+   "verifier": "verify_csp_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "csp2-protocol-replication-2026-11-30",
+   "verifier": "verify_csp2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "csp3-sesoi-boundary-2026-11-30",
+   "verifier": "verify_csp3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "ctd-confirm-to-decide-2026-11-30",
+   "verifier": "verify_ctd_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "depth-evaluation-hierarchy-2026-11-30",
+   "verifier": "verify_depth_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "depth100-coverage-2026-12-01",
+   "verifier": "verify_depth100_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "dg7-decision-grade-2026-11-30",
+   "verifier": "verify_dg7_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "dsd-depth-scaling-2026-12-01",
+   "verifier": "verify_dsd_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "dst-distinct-complete-2026-11-28",
+   "verifier": "verify_dst_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+   "verifier": "verify_cfs_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+   "verifier": "verify_ebl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e465-tse-test-set-escrow-2026-11-28",
+   "verifier": "verify_tse_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+   "verifier": "verify_nfc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e466-prc-experiment-contract-2026-11-28",
+   "verifier": "verify_prc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+   "verifier": "verify_esr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+   "verifier": "verify_rpl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+   "verifier": "verify_evs_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "e469-ebq-experiment-queue-2026-11-28",
+   "verifier": "verify_ebq_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "evd-evaluation-cache-2026-11-28",
+   "verifier": "verify_evd_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "exs-experiment-set-2026-11-28",
+   "verifier": "verify_exs_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "fdc-forecast-docket-2026-11-29",
+   "verifier": "verify_fdc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "frd-frontier-docket-2026-11-30",
+   "verifier": "verify_frd_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "gbd-global-registry-2026-11-28",
+   "verifier": "verify_gbd_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "imb-input-manifest-2026-11-29",
+   "verifier": "verify_imb_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "man-trial-manifest-2026-11-29",
+   "verifier": "verify_man_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "pcg-proxy-constraint-2026-11-28",
+   "verifier": "verify_pcg_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "pps-poisoned-pilot-2026-11-30",
+   "verifier": "verify_pps_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "pri-priority-anchor-2026-11-29",
+   "verifier": "verify_pri_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "prm-provenance-market-2026-11-28",
+   "verifier": "verify_prm_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "qrg-quorum-registry-2026-11-28",
+   "verifier": "verify_qrg_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "rbc-robust-conformal-2026-11-29",
+   "verifier": "verify_rbc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "rcp-run-passport-2026-11-28",
+   "verifier": "verify_rcp_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "reg-denominator-2026-11-28",
+   "verifier": "verify_reg_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "rfl-retrieval-flood-2026-11-28",
+   "verifier": "verify_rfl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "rhv-review-value-2026-11-29",
+   "verifier": "verify_rhv_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "verifier": "verify_rsd_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sap-standing-approval-2026-11-29",
+   "verifier": "verify_sap_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sel1-selection-resolution-2026-11-29",
+   "verifier": "verify_sel1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sel2-replication-2026-11-29",
+   "verifier": "verify_sel2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia-1-adaptive-allocation-2026-11-30",
+   "verifier": "verify_sia_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia-cr-certify-retire-2026-11-30",
+   "verifier": "verify_sia_cr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia10c-segmented-factor-2026-11-30",
+   "verifier": "verify_sia10c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia11r-real-cladder-2026-11-30",
+   "verifier": "verify_sia11r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia12m-pilot-audit-2026-11-30",
+   "verifier": "verify_sia12m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia13r-cv-shrinkage-2026-11-30",
+   "verifier": "verify_sia13r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia17s-streaming-discovery-2026-11-30",
+   "verifier": "verify_sia17s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia18c-cost-aware-streaming-2026-11-30",
+   "verifier": "verify_sia18c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "verifier": "verify_sia19v_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia2-sparse-discovery-2026-11-30",
+   "verifier": "verify_sia2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia20m-guard-audit-2026-11-30",
+   "verifier": "verify_sia20m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia21a-alias-gate-2026-11-30",
+   "verifier": "verify_sia21a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia3-discovery-cost-2026-11-30",
+   "verifier": "verify_sia3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia4-regime-transfer-2026-11-30",
+   "verifier": "verify_sia4_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia5-adaptive-discovery-2026-11-30",
+   "verifier": "verify_sia5_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia6-heterogeneous-loading-2026-11-30",
+   "verifier": "verify_sia6_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia7-covariate-meta-2026-11-30",
+   "verifier": "verify_sia7_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia7c-contrast-shock-2026-11-30",
+   "verifier": "verify_sia7c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia7f-multifactor-2026-11-30",
+   "verifier": "verify_sia7f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia8c-sparse-contrast-2026-11-30",
+   "verifier": "verify_sia8c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia8f-stopped-multifactor-2026-11-30",
+   "verifier": "verify_sia8f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sia9c-rotating-contrast-2026-11-30",
+   "verifier": "verify_sia9c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "sib-provenance-vote-2026-11-28",
+   "verifier": "verify_sib_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "trb-tiebreak-capture-2026-11-28",
+   "verifier": "verify_trb_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "trg-triage-2026-11-29",
+   "verifier": "verify_trg_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "vwt-value-weight-2026-11-29",
+   "verifier": "verify_vwt_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+   "verifier": "verify_xlt_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "amr-anchored-mission-receipt-2026-11-28",
+   "verifier": "verify_amr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ccm-concurrent-claim-memory-2026-11-29",
+   "verifier": "verify_ccm_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "cev-evaluator-quorum-2026-11-29",
+   "verifier": "verify_cev_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "clr-continual-governed-memory-2026-11-29",
+   "verifier": "verify_clr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "cmj-colony-merge-2026-11-28",
+   "verifier": "verify_cmj_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e155-superorganism-preregistration-2026-11-23",
+   "verifier": "verify_e155_prereg.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e155-superorganism-test-2026-11-23",
+   "verifier": "verify_e155_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e156-atlas-replication-2026-11-23",
+   "verifier": "verify_e156_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e157-research-organism-2026-11-23",
+   "verifier": "verify_e157_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e281-byzantine-oracle-2026-11-25",
+   "verifier": "verify_e281_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e282-four-oracle-2026-11-25",
+   "verifier": "verify_e282_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e283-audit-gated-2026-11-25",
+   "verifier": "verify_e283_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e284-cross-panel-audit-2026-11-25",
+   "verifier": "verify_e284_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e285-dedup-cross-audit-2026-11-25",
+   "verifier": "verify_e285_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e286-audit-strength-2026-11-25",
+   "verifier": "verify_e286_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e287-adaptive-collusion-2026-11-25",
+   "verifier": "verify_e287_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e288-audit-scales-2026-11-25",
+   "verifier": "verify_e288_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e289-boundary-cascade-2026-11-25",
+   "verifier": "verify_e289_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e290-escalation-strength-2026-11-25",
+   "verifier": "verify_e290_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e291-correlated-anchors-2026-11-25",
+   "verifier": "verify_e291_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e292-crosscheck-2026-11-25",
+   "verifier": "verify_e292_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e293-quorum-threshold-2026-11-25",
+   "verifier": "verify_e293_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e294-correlated-crosschecks-2026-11-25",
+   "verifier": "verify_e294_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e295-complete-version-space-2026-11-25",
+   "verifier": "verify_e295_offline.py",
+   "verifier_ok": false,
+   "status": "FAIL"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e295-index-v4-2026-11-25",
+   "verifier": "verify_e295_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e296-hypothesis-pinning-2026-11-25",
+   "verifier": "verify_e296_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e297-claim-audit-2026-11-25",
+   "verifier": "verify_e297_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e298-index-v5-2026-11-25",
+   "verifier": "verify_e298_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e298-pinning-depth-2026-11-25",
+   "verifier": "verify_e298_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e299-trust-boundary-2026-11-25",
+   "verifier": "verify_e299_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e301-adaptive-decoy-pinning-2026-11-25",
+   "verifier": "verify_e301_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e302-cross-panel-2026-11-25",
+   "verifier": "verify_e302_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e303-warm-start-pinning-2026-11-25",
+   "verifier": "verify_e303_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e305-rule-consensus-2026-11-25",
+   "verifier": "verify_e305_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e306-certificate-identification-2026-11-25",
+   "verifier": "verify_e306_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e307-verification-budgeted-anchoring-2026-11-25",
+   "verifier": "verify_e307_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e308-anchor-budget-scheduling-2026-11-25",
+   "verifier": "verify_e308_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e309-cross-rule-resolution-2026-11-25",
+   "verifier": "verify_e309_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e310-fallible-auditor-2026-11-25",
+   "verifier": "verify_e310_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e311-audit-correlation-2026-11-25",
+   "verifier": "verify_e311_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e312-corruption-budget-2026-11-25",
+   "verifier": "verify_e312_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e313-escalation-ladder-2026-11-25",
+   "verifier": "verify_e313_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e314-unanimity-verified-2026-11-25",
+   "verifier": "verify_e314_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e316-certificate-redundancy-2026-11-25",
+   "verifier": "verify_e316_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e317-hitting-number-2026-11-25",
+   "verifier": "verify_e317_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e318-disjoint-cap-2026-11-25",
+   "verifier": "verify_e318_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e320-deferred-anchor-allocation-2026-11-25",
+   "verifier": "verify_e320_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e321-threshold-selection-2026-11-25",
+   "verifier": "verify_e321_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e322-anchor-completeness-2026-11-25",
+   "verifier": "verify_e322_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e323-surface-attestation-2026-11-25",
+   "verifier": "verify_e323_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e324-fractional-hitting-2026-11-25",
+   "verifier": "verify_e324_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e325-top-stack-normalized-2026-11-25",
+   "verifier": "verify_e325_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e326-fallible-verifier-2026-11-25",
+   "verifier": "verify_e326_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e327-live-surface-verified-2026-11-25",
+   "verifier": "verify_e327_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e327q-quantized-audit-2026-11-25",
+   "verifier": "verify_e327q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e330-live-state-attestation-2026-11-25",
+   "verifier": "verify_e330_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e331-schedule-transfer-2026-11-25",
+   "verifier": "verify_e331_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e331-silent-drift-2026-11-25",
+   "verifier": "verify_e331_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e331d-silent-drift-2026-11-25",
+   "verifier": "verify_e331_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e331l-rule-leases-2026-11-25",
+   "verifier": "verify_e331l_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e332-sequential-certificate-2026-11-25",
+   "verifier": "verify_e332_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e333-audit-budget-2026-11-25",
+   "verifier": "verify_e333_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e333-transition-closure-2026-11-25",
+   "verifier": "verify_e333_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e334-buying-disjointness-2026-11-25",
+   "verifier": "verify_e334_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e335-pre-purchase-verification-2026-11-26",
+   "verifier": "verify_e335_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e336-pooled-audit-2026-11-26",
+   "verifier": "verify_e336_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e337-whole-class-certificate-2026-11-26",
+   "verifier": "verify_e337_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e338-repeated-partitions-2026-11-26",
+   "verifier": "verify_e338_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e339-cost-of-trust-2026-11-26",
+   "verifier": "verify_e339_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e340-noisy-audit-2026-11-26",
+   "verifier": "verify_e340_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e340p-certificate-pipeline-2026-11-26",
+   "verifier": "verify_e340p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e341-reread-split-2026-11-26",
+   "verifier": "verify_e341_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e341m-midpipeline-2026-11-26",
+   "verifier": "verify_e341m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e342-adaptive-cascade-2026-11-26",
+   "verifier": "verify_e342_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e342r-retry-policy-2026-11-26",
+   "verifier": "verify_e342r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e343-class-certificates-2026-11-26",
+   "verifier": "verify_e343_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e343g-governed-identification-2026-11-26",
+   "verifier": "verify_e343g_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e343x-flaky-purchase-2026-11-26",
+   "verifier": "verify_e343x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e344-refusal-guided-reread-2026-11-26",
+   "verifier": "verify_e344_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e344p-cross-process-2026-11-26",
+   "verifier": "verify_e344p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e345-repair-budget-2026-11-26",
+   "verifier": "verify_e345_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e345r-immediate-revocation-2026-11-26",
+   "verifier": "verify_e345r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e346-exact-minimum-2026-11-26",
+   "verifier": "verify_e346_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e346l-signed-lift-2026-11-26",
+   "verifier": "verify_e346l_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e347-replacement-2026-11-26",
+   "verifier": "verify_e347_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e348-robustness-ceiling-2026-11-26",
+   "verifier": "verify_e348_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e349-source-diversity-2026-11-26",
+   "verifier": "verify_e349_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e350-regional-blindness-2026-11-26",
+   "verifier": "verify_e350_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e350g-lift-governance-2026-11-26",
+   "verifier": "verify_e350g_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e351-live-assurance-2026-11-26",
+   "verifier": "verify_e351_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e352-source-correlation-2026-11-26",
+   "verifier": "verify_e352_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e352q-lift-quota-2026-11-26",
+   "verifier": "verify_e352q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e353-drift-detection-2026-11-26",
+   "verifier": "verify_e353_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e353p-signed-policy-2026-11-26",
+   "verifier": "verify_e353p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e354-out-of-class-2026-11-26",
+   "verifier": "verify_e354_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e354b-pbft-monotonic-safety-2026-11-26",
+   "verifier": "verify_e354b_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e354p-policy-bound-ledger-2026-11-26",
+   "verifier": "verify_e354p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e355a-pbft-anchored-ledger-2026-11-26",
+   "verifier": "verify_e355a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e356-superorganism-name-2026-11-26",
+   "verifier": "verify_e356_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e357-superorganism-docket-2026-11-26",
+   "verifier": "verify_e357_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e357a-anchor-before-accept-2026-11-26",
+   "verifier": "verify_e357a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e358-two-layer-drift-2026-11-26",
+   "verifier": "verify_e358_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e358c-governed-recovery-2026-11-26",
+   "verifier": "verify_e358c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e358s-surface-convergence-2026-11-26",
+   "verifier": "verify_e358s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e359-quorum-law-2026-11-26",
+   "verifier": "verify_e359_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e360-quorum-law-live-2026-11-26",
+   "verifier": "verify_e360_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e360r-policy-admin-rotation-2026-11-26",
+   "verifier": "verify_e360r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e361-cost-curve-2026-11-26",
+   "verifier": "verify_e361_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e361r-detection-recovery-2026-11-26",
+   "verifier": "verify_e361_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e362-targeted-quorum-2026-11-26",
+   "verifier": "verify_e362_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e362b-batched-anchor-2026-11-26",
+   "verifier": "verify_e362b_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e363-audit-quorum-2026-11-26",
+   "verifier": "verify_e363_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e363a-self-healing-colony-2026-11-26",
+   "verifier": "verify_e363a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e363l-recovery-lease-2026-11-26",
+   "verifier": "verify_e363l_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e364-schedule-timing-2026-11-26",
+   "verifier": "verify_e364_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e365-superorganism-doctrine-2026-11-26",
+   "verifier": "verify_e365_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e366-independence-2026-11-26",
+   "verifier": "verify_e366_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e367-fallible-anchor-quorum-2026-11-26",
+   "verifier": "verify_e367_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e368-correlated-audit-2026-11-26",
+   "verifier": "verify_e368_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e368a-common-mode-limit-2026-11-26",
+   "verifier": "verify_e368a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e368b-synchronous-batch-anchor-2026-11-26",
+   "verifier": "verify_e368b_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e368x-exception-recovery-2026-11-26",
+   "verifier": "verify_e368x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e369-flat-budget-2026-11-26",
+   "verifier": "verify_e369_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e369u-exception-union-2026-11-26",
+   "verifier": "verify_e369u_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e370-superorganism-doctrine-v2-2026-11-26",
+   "verifier": "verify_e370_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e371-superorganism-lab-2026-11-26",
+   "verifier": "verify_e371_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e371a-common-mode-limit-2026-11-26",
+   "verifier": "verify_e371a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e372a-source-independence-2026-11-26",
+   "verifier": "verify_e372a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e372n-noisy-union-lease-2026-11-26",
+   "verifier": "verify_e372n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e372t-transient-drift-2026-11-26",
+   "verifier": "verify_e372t_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e372u-unidentifiable-2026-11-26",
+   "verifier": "verify_e372u_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e373a-correlation-curve-2026-11-26",
+   "verifier": "verify_e373a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e373d-cross-process-batch-2026-11-26",
+   "verifier": "verify_e373d_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e374-discrete-ast-rsi-transfer-2026-11-26",
+   "verifier": "verify_e374_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e374a-source-diversity-2026-11-26",
+   "verifier": "verify_e374a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e374c-read-independence-2026-11-26",
+   "verifier": "verify_e374c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e374l-leased-queue-2026-11-26",
+   "verifier": "verify_e374l_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e375-used-set-law-2026-11-26",
+   "verifier": "verify_e375_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e376-discrete-ast-meta-rsi-transfer-2026-11-26",
+   "verifier": "verify_e376_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e376a-source-diversity-powered-2026-11-26",
+   "verifier": "verify_e376a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e376m-minimax-allocation-2026-11-26",
+   "verifier": "verify_e376m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e376n-noise-curve-2026-11-26",
+   "verifier": "verify_e376n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e377-powered-ast-meta-rsi-transfer-2026-11-26",
+   "verifier": "verify_e377_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e377r-receipt-store-2026-11-26",
+   "verifier": "verify_e377r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e378a-effect-size-2026-11-26",
+   "verifier": "verify_e378a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e378q-digest-index-2026-11-26",
+   "verifier": "verify_e378q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e378s-fallible-second-source-2026-11-26",
+   "verifier": "verify_e378s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e379m-certainty-without-truth-2026-11-26",
+   "verifier": "verify_e379m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e380m-shared-memory-2026-11-26",
+   "verifier": "verify_e380m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e381m-shared-memory-missions-2026-11-26",
+   "verifier": "verify_e381m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e382-memory-equivocation-2026-11-26",
+   "verifier": "verify_e382_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e382f-federated-memory-2026-11-26",
+   "verifier": "verify_e382f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e382m-writer-quorum-2026-11-26",
+   "verifier": "verify_e382m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+   "verifier": "verify_e383_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e383m-durable-memory-2026-11-26",
+   "verifier": "verify_e383m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e384f-durable-federated-memory-2026-11-26",
+   "verifier": "verify_e384f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e384m-effect-intent-2026-11-26",
+   "verifier": "verify_e384m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e385-anchor-lag-window-2026-11-26",
+   "verifier": "verify_e385_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e386f-cross-domain-conflict-2026-11-26",
+   "verifier": "verify_e386f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e387-anchor-quorum-2026-11-26",
+   "verifier": "verify_e387_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+   "verifier": "verify_e387f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e388-quorum-frontier-2026-11-26",
+   "verifier": "verify_e388_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e389-correlated-failures-2026-11-26",
+   "verifier": "verify_e389_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+   "verifier": "verify_e391m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e392a-disagreement-audit-2026-11-26",
+   "verifier": "verify_e392a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e392m-two-host-memory-2026-11-26",
+   "verifier": "verify_e392m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+   "verifier": "verify_e393m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+   "verifier": "verify_e393s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e394m-compaction-2026-11-26",
+   "verifier": "verify_e394m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e395m-selective-disclosure-2026-11-26",
+   "verifier": "verify_e395m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e396r-replicated-apply-2026-11-26",
+   "verifier": "verify_e396r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e397m-client-enforced-scope-2026-11-26",
+   "verifier": "verify_e397m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e397r-per-replica-proofs-2026-11-26",
+   "verifier": "verify_e397r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e398m-revocation-freshness-2026-11-26",
+   "verifier": "verify_e398m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e398q-qualifier-integrity-2026-11-26",
+   "verifier": "verify_e398q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e399r-cross-host-proof-2026-11-26",
+   "verifier": "verify_e399r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e400c-public-credibility-2026-11-26",
+   "verifier": "verify_e400c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e400r-chained-epochs-2026-11-26",
+   "verifier": "verify_e400r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e401-epoch-key-continuity-2026-11-26",
+   "verifier": "verify_e401_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e401m-grant-attenuation-2026-11-26",
+   "verifier": "verify_e401m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e402c-identity-regeneration-2026-11-26",
+   "verifier": "verify_e402c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e402r-cross-host-epochs-2026-11-26",
+   "verifier": "verify_e402r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e403m-governed-memory-rsi-2026-11-27",
+   "verifier": "verify_e403m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+   "verifier": "verify_e404m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e405m-drift-breaks-champion-2026-11-27",
+   "verifier": "verify_e405m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e405x-controlled-drift-2026-11-27",
+   "verifier": "verify_e405x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e405z-frozen-exploration-2026-11-27",
+   "verifier": "verify_e405z_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e408r-shared-memory-rsi-2026-11-27",
+   "verifier": "verify_e408r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e410m-shared-memory-rsi-2026-11-27",
+   "verifier": "verify_e410m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+   "verifier": "verify_e411m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e412m-verified-memory-2026-11-27",
+   "verifier": "verify_e412m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e413m-verified-memory-2026-11-27",
+   "verifier": "verify_e413m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e414q-byzantine-tolerance-2026-11-27",
+   "verifier": "verify_e414q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+   "verifier": "verify_e416r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+   "verifier": "verify_e417m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e418m-partition-recovery-2026-11-27",
+   "verifier": "verify_e418m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e419s-memory-scaling-law-2026-11-27",
+   "verifier": "verify_e419s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e420m-division-of-labour-2026-11-27",
+   "verifier": "verify_e420m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e420x-cross-mission-memory-2026-11-27",
+   "verifier": "verify_e420x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e421d-three-host-distributed-2026-11-27",
+   "verifier": "verify_e421d_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e422c-rule-consensus-2026-11-27",
+   "verifier": "verify_e422c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e422m-experiment-coordination-2026-11-27",
+   "verifier": "verify_e422m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e422n-negative-knowledge-2026-11-27",
+   "verifier": "verify_e422n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e422x-colony-signal-2026-11-27",
+   "verifier": "verify_e422x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e423n-auditor-quorum-2026-11-27",
+   "verifier": "verify_e423n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e423r-ranking-reliability-2026-11-27",
+   "verifier": "verify_e419m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e424m-portfolio-promotion-2026-11-27",
+   "verifier": "verify_e424m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e424n-working-set-2026-11-27",
+   "verifier": "verify_e424n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e425-ledger-2026-11-27",
+   "verifier": "verify_ledger_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e426-cbt-2026-11-27",
+   "verifier": "verify_cbt_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e427-loss-2026-11-27",
+   "verifier": "verify_loss_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e427n-byzantine-index-2026-11-27",
+   "verifier": "verify_e427n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e428m-audit-routing-2026-11-27",
+   "verifier": "verify_e428m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e428n-verified-retrieval-2026-11-27",
+   "verifier": "verify_e428n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e429-r-2026-11-27",
+   "verifier": "verify_mr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e429m-audience-independence-2026-11-27",
+   "verifier": "verify_e429m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e429m-auditor-independence-2026-11-27",
+   "verifier": "verify_e429m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e429n-authoritative-payloads-2026-11-27",
+   "verifier": "verify_e429n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e430-a-2026-11-27",
+   "verifier": "verify_ra_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e431-t-2026-11-27",
+   "verifier": "verify_ret_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e431m-auditor-diversity-2026-11-27",
+   "verifier": "verify_e431m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e431n-retrieval-pipeline-2026-11-27",
+   "verifier": "verify_e431n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e432-a-2026-11-27",
+   "verifier": "verify_e432a_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e432m-audit-budget-2026-11-27",
+   "verifier": "verify_e432m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e433-e-2026-11-27",
+   "verifier": "verify_e433e_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e433n-cost-frontier-2026-11-27",
+   "verifier": "verify_e433n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e434m-question-selection-2026-11-27",
+   "verifier": "verify_e434m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e435-x-2026-11-27",
+   "verifier": "verify_e435x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e436d-mdd-gate-2026-11-27",
+   "verifier": "verify_e436d_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e436m-answer-binding-2026-11-27",
+   "verifier": "verify_e436m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e436n-rsi-byzantine-carrier-2026-11-27",
+   "verifier": "verify_e436n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e437m-signed-binding-2026-11-27",
+   "verifier": "verify_e437m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e437r-lineage-retraction-2026-11-27",
+   "verifier": "verify_e437r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e438-c-2026-11-27",
+   "verifier": "verify_e438c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e438n-policy-learning-2026-11-27",
+   "verifier": "verify_e438n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e439d-governed-collective-correctness-2026-11-27",
+   "verifier": "verify_e439d_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e439r-late-poison-2026-11-27",
+   "verifier": "verify_e439r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e440-v-2026-11-27",
+   "verifier": "verify_e440v_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e440n-denial-of-experiment-2026-11-27",
+   "verifier": "verify_e440n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e441m-budgeted-governance-2026-11-27",
+   "verifier": "verify_e441m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e441r-semantic-audit-2026-11-27",
+   "verifier": "verify_e441r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e442-x-2026-11-27",
+   "verifier": "verify_e442x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e442n-audit-randomisation-2026-11-27",
+   "verifier": "verify_e442n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e443m-measurement-gate-2026-11-27",
+   "verifier": "verify_e443m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e444m-committed-audit-2026-11-27",
+   "verifier": "verify_e444m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e444n-audit-independence-2026-11-27",
+   "verifier": "verify_e444n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e444r-batch-audit-2026-11-27",
+   "verifier": "verify_e444r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e445m-capability-gate-2026-11-27",
+   "verifier": "verify_e445m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e446m-paired-resolution-2026-11-27",
+   "verifier": "verify_e446m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e446n-live-sealed-retrieval-2026-11-27",
+   "verifier": "verify_e446n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e446q-replication-audit-arc-2026-11-27",
+   "verifier": "verify_rpl4_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e447-r-2026-11-27",
+   "verifier": "verify_e447r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e447m-endpoint-resolution-2026-11-27",
+   "verifier": "verify_e447m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e448m-procedure-gap-2026-11-27",
+   "verifier": "verify_e448m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e448n-receipt-not-reexecution-2026-11-27",
+   "verifier": "verify_e448n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e449m-asymmetric-gap-2026-11-27",
+   "verifier": "verify_e449m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e449q-reviewer-kit-sweep-2026-11-27",
+   "verifier": "verify_rpl5_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e450m-selection-ledger-2026-11-27",
+   "verifier": "verify_sel1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e450n-correlated-belief-2026-11-27",
+   "verifier": "verify_e450n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e451m-dominant-oracle-2026-11-27",
+   "verifier": "verify_e451m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e452m-surface-convergence-2026-11-27",
+   "verifier": "verify_surfsel_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e452n-colony-vote-receipt-2026-11-27",
+   "verifier": "verify_e452n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e454n-vote-action-binding-2026-11-27",
+   "verifier": "verify_e454n_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e455m-derivational-repair-2026-11-27",
+   "verifier": "verify_e455m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e455r-stopping-rule-2026-11-28",
+   "verifier": "verify_e455r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e456s-organism-scheduler-2026-11-28",
+   "verifier": "verify_osch_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e457c-skill-card-2026-11-28",
+   "verifier": "verify_e457c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e457m-scope-certified-repair-2026-11-28",
+   "verifier": "verify_e457m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+   "verifier": "verify_xfr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e458p-cause-set-2026-11-28",
+   "verifier": "verify_e458p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e459c-contrast-set-2026-11-28",
+   "verifier": "verify_e459c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e459m-nonstationary-routing-2026-11-28",
+   "verifier": "verify_e459m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+   "verifier": "verify_aln_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e460m-memory-conformance-2026-11-28",
+   "verifier": "verify_e460m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e461-credit-ledger-2026-11-28",
+   "verifier": "verify_e461c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e461-halo-hedged-alignment-2026-11-28",
+   "verifier": "verify_halo_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e461-osr-open-set-routing-2026-11-28",
+   "verifier": "verify_open_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e461m-budget-routing-2026-11-28",
+   "verifier": "verify_e461m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e462-alpha-ledger-2026-11-28",
+   "verifier": "verify_abp_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+   "verifier": "verify_cdm_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e463-discovery-ledger-2026-11-28",
+   "verifier": "verify_dpl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e463-selective-action-2026-11-28",
+   "verifier": "verify_e463s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e463-tct-team-contract-2026-11-28",
+   "verifier": "verify_tct_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e464-evg-bounded-memory-2026-11-28",
+   "verifier": "verify_evg_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+   "verifier": "verify_hdo_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e464-promotion-gate-2026-11-28",
+   "verifier": "verify_pgl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+   "verifier": "verify_tcl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e464-truth-maintenance-2026-11-28",
+   "verifier": "verify_e464t_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e465-cfs-calibrated-forecast-2026-11-28",
+   "verifier": "verify_cfs_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+   "verifier": "verify_ebl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e465-tse-test-set-escrow-2026-11-28",
+   "verifier": "verify_tse_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e466-nfc-nonstationary-forecast-2026-11-28",
+   "verifier": "verify_nfc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e466-prc-experiment-contract-2026-11-28",
+   "verifier": "verify_prc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e467-esr-escrow-lifecycle-2026-11-28",
+   "verifier": "verify_esr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+   "verifier": "verify_rpl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+   "verifier": "verify_evs_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "e469-ebq-experiment-queue-2026-11-28",
+   "verifier": "verify_ebq_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "frd-frontier-docket-2026-11-30",
+   "verifier": "verify_frd_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "gmr-governed-mission-receipt-2026-11-28",
+   "verifier": "verify_gmr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr1-real-code-repair-process-2026-12-01",
+   "verifier": "verify_ksr_1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr11-structural-rsi-breakthrough-2026-12-01",
+   "verifier": "verify_ksr11_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr11s-structural-discovery-2026-12-01",
+   "verifier": "verify_ksr11s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr11t-composition-aware-2026-12-01",
+   "verifier": "verify_ksr11s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr12-recursive-discovery-compounding-2026-12-01",
+   "verifier": "verify_ksr12_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr13-structural-selection-2026-12-02",
+   "verifier": "verify_ksr13_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr13-true-bounded-rsi-2026-12-01",
+   "verifier": "verify_ksr13_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr14-ensemble-controlled-2026-12-01",
+   "verifier": "verify_ksr14_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr14-scale100-bounded-rsi-2026-12-02",
+   "verifier": "verify_ksr14_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr15-unified-frontier-rsi-2026-12-02",
+   "verifier": "verify_ksr15_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr16-freeform-ast-rsi-2026-12-02",
+   "verifier": "verify_ksr16_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr17-meta-ast-rsi-2026-12-02",
+   "verifier": "verify_ksr17_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr18-external-task-bank-2026-12-02",
+   "verifier": "verify_ksr18_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr2-keystone-supreme-rsi-evolution-2026-12-01",
+   "verifier": "verify_ksr_2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr20-governed-rsi-2026-12-02",
+   "verifier": "verify_ksr20_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+   "verifier": "verify_ksr21_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr22-ultimate-rsi-evolution-2026-12-02",
+   "verifier": "verify_ksr22_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr23-trinity-verified-rsi-2026-12-02",
+   "verifier": "verify_ksr23_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr24-unbounded-synthesis-rsi-2026-12-02",
+   "verifier": "verify_ksr24_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr25-latent-subgoal-rsi-2026-12-02",
+   "verifier": "verify_ksr25_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02",
+   "verifier": "verify_ksr25l_offline.py",
+   "verifier_ok": "blocked:missing_dependency:scipy",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr25m-memory-retention-rsi-2026-12-02",
+   "verifier": "verify_ksr25m_offline.py",
+   "verifier_ok": "blocked:missing_dependency:scipy",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr25x-bridge-disjoint-audit-2026-12-02",
+   "verifier": "verify_ksr25x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr28-persistent-governed-memory-rsi-2026-12-02",
+   "verifier": "verify_ksr28_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+   "verifier": "verify_ksr_3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr34-open-ended-rsi-2026-12-03",
+   "verifier": "verify_ksr34_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr4-live-llm-trinity-rsi-2026-12-01",
+   "verifier": "verify_ksr_4_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr5-witness-provenance-audit-2026-12-01",
+   "verifier": "verify_ksr5_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+   "verifier": "verify_ksr5b_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr7x-credit-assignment-2026-12-01",
+   "verifier": "verify_ksr7_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr8-supreme-trinity-agi-rsi-2026-12-01",
+   "verifier": "verify_ksr8_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr9d-gate-diagnostic-2026-12-01",
+   "verifier": "verify_ksr9d_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr9e-reuse-generation-2026-12-01",
+   "verifier": "verify_ksr9e_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr9f-shift-boundary-2026-12-01",
+   "verifier": "verify_ksr9f_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr9g-calibrated-transfer-2026-12-01",
+   "verifier": "verify_ksr9g_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr9h-powered-calibration-2026-12-01",
+   "verifier": "verify_ksr9h_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "ksr9i-mismatch-control-2026-12-01",
+   "verifier": "verify_ksr9i_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "mlr-two-party-ledger-2026-11-28",
+   "verifier": "verify_mlr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "mvc-customer-verifier-2026-11-28",
+   "verifier": "verify_mvc_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "omr-operational-mission-receipt-2026-11-28",
+   "verifier": "verify_omr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "prsi-portfolio-2026-11-27",
+   "verifier": "verify_prsi_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "qrg-quorum-registry-2026-11-28",
+   "verifier": "verify_qrg_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "rmj-revocation-monotone-2026-11-28",
+   "verifier": "verify_rmj_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "smf-frontier-law-2026-11-27",
+   "verifier": "verify_smf_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "bundle": "tsm-tombstone-merge-2026-11-28",
+   "verifier": "verify_tsm_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e188-claim-integrity-2026-11-24",
+   "verifier": "verify_e188_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e204-source-secret-2026-11-24",
+   "verifier": "verify_e204_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e323-surface-attestation-2026-11-25",
+   "verifier": "verify_e323_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e327-live-surface-verified-2026-11-25",
+   "verifier": "verify_e327_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e327q-quantized-audit-2026-11-25",
+   "verifier": "verify_e327q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e330-live-state-attestation-2026-11-25",
+   "verifier": "verify_e330_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e331-schedule-transfer-2026-11-25",
+   "verifier": "verify_e331_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e331-silent-drift-2026-11-25",
+   "verifier": "verify_e331_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e331d-silent-drift-2026-11-25",
+   "verifier": "verify_e331_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e331l-rule-leases-2026-11-25",
+   "verifier": "verify_e331l_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e340-noisy-audit-2026-11-26",
+   "verifier": "verify_e340_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e340p-certificate-pipeline-2026-11-26",
+   "verifier": "verify_e340p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e341-reread-split-2026-11-26",
+   "verifier": "verify_e341_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e341m-midpipeline-2026-11-26",
+   "verifier": "verify_e341m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e342-adaptive-cascade-2026-11-26",
+   "verifier": "verify_e342_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e342r-retry-policy-2026-11-26",
+   "verifier": "verify_e342r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e343-class-certificates-2026-11-26",
+   "verifier": "verify_e343_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e343g-governed-identification-2026-11-26",
+   "verifier": "verify_e343g_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e343x-flaky-purchase-2026-11-26",
+   "verifier": "verify_e343x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e344-refusal-guided-reread-2026-11-26",
+   "verifier": "verify_e344_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e344p-cross-process-2026-11-26",
+   "verifier": "verify_e344p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e345-repair-budget-2026-11-26",
+   "verifier": "verify_e345_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e345r-immediate-revocation-2026-11-26",
+   "verifier": "verify_e345r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e346-exact-minimum-2026-11-26",
+   "verifier": "verify_e346_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e346l-signed-lift-2026-11-26",
+   "verifier": "verify_e346l_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e347-replacement-2026-11-26",
+   "verifier": "verify_e347_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e348-robustness-ceiling-2026-11-26",
+   "verifier": "verify_e348_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e349-source-diversity-2026-11-26",
+   "verifier": "verify_e349_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e350-regional-blindness-2026-11-26",
+   "verifier": "verify_e350_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e350g-lift-governance-2026-11-26",
+   "verifier": "verify_e350g_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e351-live-assurance-2026-11-26",
+   "verifier": "verify_e351_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e352-source-correlation-2026-11-26",
+   "verifier": "verify_e352_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e352q-lift-quota-2026-11-26",
+   "verifier": "verify_e352q_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e353-drift-detection-2026-11-26",
+   "verifier": "verify_e353_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e353p-signed-policy-2026-11-26",
+   "verifier": "verify_e353p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e354-out-of-class-2026-11-26",
+   "verifier": "verify_e354_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e354b-pbft-monotonic-safety-2026-11-26",
+   "verifier": "verify_e354b_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e354p-policy-bound-ledger-2026-11-26",
+   "verifier": "verify_e354p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e470-gma-assurance-certificate-2026-11-29",
+   "verifier": "verify_gma_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e472-gmx-certificate-succession-2026-11-29",
+   "verifier": "verify_gmx_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e474-vbi-value-of-information-2026-11-29",
+   "verifier": "verify_vbi_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e475-pvr-partial-verification-2026-11-29",
+   "verifier": "verify_pvr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e476-ico-intelligence-compounding-2026-11-29",
+   "verifier": "verify_ico_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e477-rsn-resolution-2026-11-29",
+   "verifier": "verify_rsn_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e478-srs-shift-robust-selection-2026-11-29",
+   "verifier": "verify_srs_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "e479-cdx-capability-dominance-2026-11-29",
+   "verifier": "verify_cdx_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "gmy-assurance-succession-2026-11-29",
+   "verifier": "verify_gmy_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "omega-organism-2026-11-23",
+   "verifier": "verify_omega_organism.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "omega-seal-2026-11-23",
+   "verifier": "verify_omega_seal.py",
+   "verifier_ok": false,
+   "status": "FAIL"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "rsi-kit-2-2026-11-30",
+   "verifier": "verify_rsi_kit2.py",
+   "verifier_ok": false,
+   "status": "FAIL"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "rsi-kit-3-2026-11-30",
+   "verifier": "verify_rsi_kit3.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "bundle": "rsi-reviewer-kit-2026-11-30",
+   "verifier": "verify_rsi_kit.py",
+   "verifier_ok": false,
+   "status": "FAIL"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "ace-autonomous-cognitive-evolution-2026-11-29",
+   "verifier": "verify_ace_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "ace2-prior-replication-2026-11-29",
+   "verifier": "verify_ace_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "ace3-split-majority-2026-11-29",
+   "verifier": "verify_ace3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "act1-real-activation-2026-11-29",
+   "verifier": "verify_act1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "acx-surface-invariant-2026-11-29",
+   "verifier": "verify_acx_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "ascent-1-discovery-process-2026-12-01",
+   "verifier": "verify_ascent_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cap-capability-activation-2026-11-29",
+   "verifier": "verify_cap_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "capa-capability-acquisition-2026-11-29",
+   "verifier": "verify_capa_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cga-curriculum-admission-2026-11-28",
+   "verifier": "verify_admission_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cgo-curriculum-organism-2026-11-28",
+   "verifier": "verify_curriculum_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cic1-cognitive-inheritance-2026-11-29",
+   "verifier": "verify_cic1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cic2-gate-calibration-2026-11-29",
+   "verifier": "verify_cic2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cic3-third-generation-2026-11-29",
+   "verifier": "verify_cic3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cic4-process-self-improvement-2026-11-29",
+   "verifier": "verify_cic4_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cic5-third-order-space-2026-11-29",
+   "verifier": "verify_cic5_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cic6-learned-research-policy-2026-11-29",
+   "verifier": "verify_cic6_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cii-cumulative-intelligence-index-2026-11-29",
+   "verifier": "verify_cii_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "classel-class-selection-2026-11-29",
+   "verifier": "verify_classel_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "clw-closed-loop-world-model-2026-11-29",
+   "verifier": "verify_clw_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cmp-composition-2026-11-29",
+   "verifier": "verify_cmp_offline.py",
+   "verifier_ok": "blocked:missing_dependency:cain",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "coe-coevolution-plateau-2026-11-29",
+   "verifier": "verify_coe_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cov1-grammar-coverage-2026-11-29",
+   "verifier": "verify_cov1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "cov2-partition-discovery-2026-11-29",
+   "verifier": "verify_cov2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "crown-improver-selection-2026-11-30",
+   "verifier": "verify_crown_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "csg-curriculum-supply-2026-11-28",
+   "verifier": "verify_supply_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e246-recursive-policy-2026-11-25",
+   "verifier": "verify_e246_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e246x-meta-method-transfer-2026-12-01",
+   "verifier": "verify_e246x_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e246y-level-e-selector-2026-12-01",
+   "verifier": "verify_e246y_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e455m-derivational-repair-2026-11-27",
+   "verifier": "verify_e455m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e455r-stopping-rule-2026-11-28",
+   "verifier": "verify_e455r_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e456s-organism-scheduler-2026-11-28",
+   "verifier": "verify_osch_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e457c-skill-card-2026-11-28",
+   "verifier": "verify_e457c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e457m-scope-certified-repair-2026-11-28",
+   "verifier": "verify_e457m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+   "verifier": "verify_xfr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e458p-cause-set-2026-11-28",
+   "verifier": "verify_e458p_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e459c-contrast-set-2026-11-28",
+   "verifier": "verify_e459c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e459m-nonstationary-routing-2026-11-28",
+   "verifier": "verify_e459m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e460-aln-two-sided-alignment-2026-11-28",
+   "verifier": "verify_aln_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e460m-memory-conformance-2026-11-28",
+   "verifier": "verify_e460m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e461-credit-ledger-2026-11-28",
+   "verifier": "verify_e461c_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e461-halo-hedged-alignment-2026-11-28",
+   "verifier": "verify_halo_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e461-osr-open-set-routing-2026-11-28",
+   "verifier": "verify_open_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e461m-budget-routing-2026-11-28",
+   "verifier": "verify_e461m_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e462-alpha-ledger-2026-11-28",
+   "verifier": "verify_abp_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e463-cdm-coverage-dividend-2026-11-28",
+   "verifier": "verify_cdm_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e463-discovery-ledger-2026-11-28",
+   "verifier": "verify_dpl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e463-selective-action-2026-11-28",
+   "verifier": "verify_e463s_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e463-tct-team-contract-2026-11-28",
+   "verifier": "verify_tct_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e464-evg-bounded-memory-2026-11-28",
+   "verifier": "verify_evg_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e464-hdo-handoff-dividend-2026-11-28",
+   "verifier": "verify_hdo_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e464-promotion-gate-2026-11-28",
+   "verifier": "verify_pgl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e464-tcl-team-contract-lease-2026-11-28",
+   "verifier": "verify_tcl_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e464-truth-maintenance-2026-11-28",
+   "verifier": "verify_e464t_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e481-oel-open-ended-lineage-2026-11-30",
+   "verifier": "verify_oel_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e482-oel-fresh-salt-2026-11-30",
+   "verifier": "verify_oel_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e483-oel-invented-macro-2026-11-30",
+   "verifier": "verify_oel3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e484-oel-joint-identification-2026-11-30",
+   "verifier": "verify_oel4_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e485-pdi1-primitive-identification-2026-12-01",
+   "verifier": "verify_pdi1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e486-lev3-selection-fidelity-2026-12-01",
+   "verifier": "verify_lev3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e487-rdx2-hard-family-2026-12-01",
+   "verifier": "verify_rdx2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e488-csp1-cost-selection-2026-12-01",
+   "verifier": "verify_csp1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "e513-blind-grammar-transfer-2026-12-01",
+   "verifier": "verify_blind_grammar_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "ifi-intelligence-feeds-intelligence-2026-11-29",
+   "verifier": "verify_ifi_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "iop-inheritance-organism-2026-11-29",
+   "verifier": "verify_iop_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "iop2-meta-research-2026-11-29",
+   "verifier": "verify_iop2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "lev1-level-e-2026-11-29",
+   "verifier": "verify_lev1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "lev2-improver-improvement-2026-11-30",
+   "verifier": "verify_lev2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "leve-evaluation-repair-compounding-2026-12-01",
+   "verifier": "verify_leve_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "leve2-six-generations-2026-12-01",
+   "verifier": "verify_leve2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "leve9-research-system-2026-12-01",
+   "verifier": "verify_leve9_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e-omega-2-multigen-2026-12-01",
+   "verifier": "verify_level_e_omega_2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e-omega-recursive-research-2026-12-01",
+   "verifier": "verify_level_e_omega_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e-reviewer-packet-2026-12-01",
+   "verifier": "verify_all_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e-supreme-6g-12lin-2026-12-01",
+   "verifier": "verify_level_e_supreme_6g_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e-supreme-6g-v2-exp-space-2026-12-01",
+   "verifier": "verify_level_e_supreme_6g_v2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e1-improver-fixed-point-2026-12-01",
+   "verifier": "verify_leve1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e3-meta-improvement-2026-12-01",
+   "verifier": "verify_leve3_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e4-heterogeneous-2026-12-01",
+   "verifier": "verify_leve4_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "level-e6-evidence-curve-2026-12-01",
+   "verifier": "verify_leve6_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "levx-powered-level-e-2026-12-01",
+   "verifier": "verify_levx_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "meta-e135-order-2026-12-01",
+   "verifier": "verify_meta_e135_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "meta-meta-recursive-improvement-2026-11-29",
+   "verifier": "verify_meta_offline.py",
+   "verifier_ok": "blocked:missing_dependency:cain",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "verifier": "verify_org1_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "org2-quantitative-organism-2026-11-29",
+   "verifier": "verify_org2_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "prs-pure-rsi-genesis-2026-11-29",
+   "verifier": "verify_prs_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "prsi-portfolio-2026-11-27",
+   "verifier": "verify_prsi_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "synth-synthesized-operator-2026-11-29",
+   "verifier": "verify_synth_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "synth2-inheritance-budget-2026-11-29",
+   "verifier": "verify_synth2_offline.py",
+   "verifier_ok": "blocked:timeout",
+   "status": "BLOCKED"
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "bundle": "xgr-grammar-extension-2026-11-29",
+   "verifier": "verify_xgr_offline.py",
+   "verifier_ok": true,
+   "status": "PASS"
+  }
+ ],
+ "status": "FAIL"
+}

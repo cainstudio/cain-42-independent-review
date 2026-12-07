@@ -173,6 +173,39 @@ def run_verifier(vs, c, timeout):
     return ok, (note, out.strip().splitlines()[-1:] if out else None)
 
 
+def omega_bundle(d, r, t0, bad, missing):
+    """A bundle whose verifier is the standalone OMEGA seal verifier over live seals."""
+    v = os.path.join(d, "verify_omega_seal.py")
+    k = os.path.join(d, "pinned-keys.json")
+    fails = []
+    seals = sorted(glob.glob(os.path.join(d, "live-seals", "*.json")))
+    for sp in seals:
+        try:
+            p = subprocess.run([sys.executable, "-I", v, sp, "--keys", k], capture_output=True, text=True, timeout=TIMEOUT)
+        except subprocess.TimeoutExpired:
+            fails.append(os.path.basename(sp) + ":timeout")
+            continue
+        if p.returncode != 0:
+            fails.append(os.path.basename(sp))
+    fy = os.path.join(d, "forged-yes-must-fail.json")
+    forged_rejected = None
+    if os.path.exists(fy):
+        try:
+            forged_rejected = subprocess.run([sys.executable, "-I", v, fy, "--keys", k], capture_output=True,
+                                             text=True, timeout=TIMEOUT).returncode != 0
+        except subprocess.TimeoutExpired:
+            forged_rejected = False
+    r["verifier"] = "verify_omega_seal.py"
+    r["verifier_ok"] = (not fails) and forged_rejected is not False
+    r["tail"] = [f"{len(seals) - len(fails)}/{len(seals)} live seals VALID; forged YES rejected={forged_rejected}"]
+    r["missing"] = missing
+    r["hash_mismatch"] = bad
+    r["status"] = PASS if ((not bad) and (not missing) and r["verifier_ok"]) else FAIL
+    r["seconds"] = round(time.time() - t0, 2)
+    r["pass"] = r["status"] == PASS
+    return r
+
+
 def check(d, budget_left=None):
     name = os.path.basename(d)
     t0 = time.time()
@@ -211,6 +244,8 @@ def check(d, budget_left=None):
         r["verifier"] = os.path.basename(vs[0])
         r["verifier_ok"] = "not_run:profile"
         r["status"] = PARTIAL
+    elif os.path.basename(vs[0]) == "verify_omega_seal.py" and os.path.isdir(os.path.join(d, "live-seals")):
+        return omega_bundle(d, r, t0, bad, missing)
     else:
         timeout = TIMEOUT
         if budget_left is not None:

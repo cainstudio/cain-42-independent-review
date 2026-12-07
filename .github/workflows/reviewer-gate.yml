@@ -34,6 +34,7 @@ jobs:
 
       - name: Complete-profile cryptographic audit (two core repositories)
         run: |
+          set -o pipefail
           python tools/verify_evidence.py --quick --profile full --seed "ci-${GITHUB_SHA}" | tee audit.log
 
       - name: Assert A-O tamper suite rejected every attack

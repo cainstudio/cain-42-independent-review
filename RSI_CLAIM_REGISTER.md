@@ -35,6 +35,16 @@ Legend:
 | C18 | Agentic-75 "75/75 verified artifacts" | Product review repos | Vendor self-test | **SUPPORTED-PRELIM / NOT-REPRODUCED** |
 | C19 | Cryptographic authenticity of OMEGA seals | `cain-42-verifier-kits` | 710/710 seals verified in this audit against the pinned key | **DEMONSTRATED for tested seals**, trust bootstrap vendor-published |
 | C20 | Independent security audit | — | None commissioned | **NOT-DEMONSTRATED** |
+| C21 | Beats reset / frozen-meta / compute-matched baseline | KSR-83 raw records, `results/ksr83/` | not significant after Holm (reset raw p=0.289; frozen p=0.629; 2× compute raw p=0.042, Holm 0.292) | **NOT-DEMONSTRATED** |
+
+## Recomputation note (2026-12-07)
+
+The public raw KSR-83 records were re-analysed with `tools/recompute_ksr83.py` (no CAIN engine code). The headline
+means and p-values for no-inheritance (+0.398, p=3.23e-08) and no-diagnosis (+0.435, p=2.53e-09) reproduce exactly.
+The same records show that the full system does **not** beat reset, frozen-meta, or 2× compute after correction, that
+the generational change is negative (−0.225), and that far transfer is negative (−0.047, n.s.). This is consistent
+with the project's own FAIL verdicts on compounding and second-order meta-improvement. It does not support C05, C09,
+or a claim of recursive compounding.
 
 ## Reading rule
 

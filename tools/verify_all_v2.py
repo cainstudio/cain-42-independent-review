@@ -391,7 +391,9 @@ def main():
         return 1
     if reference.get("status") == FAIL:
         return 3
-    if counts[BLOCKED] or counts[PARTIAL]:
+    if reference.get("status") == PARTIAL:
+        return 2
+    if counts[BLOCKED] or counts[PARTIAL] or counts[UNSUPPORTED]:
         return 2
     return 0
 

@@ -19,6 +19,7 @@
 | A–O tamper suite | 15/15 rejected | one real bundle + one real seal |
 | Full-profile bundle verifiers | see matrix | complete profile, not a 3-minute sample |
 | Reference-results comparison | see `results/` | disagreements are reported, not edited |
+| KSR-83 headline statistics | PASS (recomputed) | means/p reproduce from raw records; no compounding vs reset/frozen/2× compute |
 | Scientific validity | **NOT ESTABLISHED** | no independent replication |
 | Engine correctness | **NOT TESTABLE** | source withheld |
 

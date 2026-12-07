@@ -43,7 +43,10 @@
   {"id": "C19", "claim": "Cryptographic authenticity of OMEGA seals", "classification": "DEMONSTRATED", "external_reproductions": 0,
    "evidence": ["cain-42-verifier-kits/omega-publication-seals"], "note": "710/710 seals verified against the pinned key in this audit; key pinning remains vendor-published."},
   {"id": "C20", "claim": "Independent security audit", "classification": "NOT-DEMONSTRATED", "external_reproductions": 0,
-   "evidence": [], "note": "None commissioned."}
+   "evidence": [], "note": "None commissioned."},
+  {"id": "C21", "claim": "Beats reset / frozen-meta / compute-matched baseline", "classification": "NOT-DEMONSTRATED", "external_reproductions": 0,
+   "evidence": ["cain42-rsi-datasets/ksr83/confirm.jsonl", "results/ksr83/STATISTICAL_RECOMPUTATION.json"],
+   "note": "Recomputed 2026-12-07: reset raw p=0.289, frozen p=0.629, 2x compute raw p=0.0416 (Holm 0.292). Not significant after correction."}
  ],
  "rule": "Infrastructure classifications (C17, C19) must not be combined with scientific classifications (C01-C16) into one overall PASS."
 }

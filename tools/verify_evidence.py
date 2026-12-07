@@ -84,8 +84,9 @@ def verify_repo(repo_dir, repo, budget, seed, profile="fast"):
     dst = os.path.join(repo_dir, "verify_all.py")
     shutil.copyfile(v2, dst)
     out_json = os.path.join(repo_dir, ".audit-verify.json")
+    limit = 1800 if profile == "full" else max(180, budget * 4)
     r = run([sys.executable, "-I", "verify_all.py", "--profile", profile, "--budget", str(budget), "--json", out_json],
-            cwd=repo_dir, timeout=max(180, budget * 4),
+            cwd=repo_dir, timeout=limit,
             env={"CAIN_AUDIT_SEED": seed, "CAIN_AUDIT_BUDGET": str(budget)})
     data = None
     if os.path.exists(out_json):
@@ -169,6 +170,15 @@ def main(argv=None):
     clones, clone_log, repo_reports = {}, [], []
     try:
         for repo in repos:
+            if a.repos_dir:
+                dest = os.path.join(a.repos_dir, repo)
+                if os.path.isdir(dest):
+                    head = run(["git", "-C", dest, "rev-parse", "HEAD"]).get("stdout_tail", "").strip().splitlines()[-1]
+                    branch = run(["git", "-C", dest, "branch", "--show-current"]).get("stdout_tail", "").strip()
+                    clone_log.append({"repo": repo, "url": f"{ORG}/{repo}.git", "head_sha": head, "branch": branch,
+                                      "exit_code": 0, "seconds": 0.0, "reused_clone": True})
+                    clones[repo] = dest
+                    continue
             dest = os.path.join(work, repo)
             log, path = clone(repo, dest)
             clone_log.append(log)
@@ -179,12 +189,19 @@ def main(argv=None):
                 repo_reports.append({"repo": repo, "status": "BLOCKED", "detail": "clone failed"})
                 continue
             print(f"[verify] {repo}", flush=True)
-            vr = verify_repo(clones[repo], repo, a.budget, a.seed, a.profile)
+            try:
+                vr = verify_repo(clones[repo], repo, a.budget, a.seed, a.profile)
+            except subprocess.TimeoutExpired as exc:
+                vr = {"repo": repo, "status": "BLOCKED", "summary": None, "results": [],
+                      "detail": f"wrapper timeout after {exc.timeout}s", "exit_code": None}
+                repo_reports.append(vr)
+                print(f"[verify] {repo}: BLOCKED (wrapper timeout)", flush=True)
+                continue
             summ = vr.get("summary") or {}
             ref = vr.get("reference_comparison") or {}
             if summ.get("fail") or ref.get("status") == "FAIL":
                 vr["status"] = "FAIL"
-            elif summ.get("blocked") or summ.get("partial") or ref.get("status") == "PARTIAL":
+            elif summ.get("blocked") or summ.get("partial") or summ.get("unsupported") or ref.get("status") == "PARTIAL":
                 vr["status"] = "BLOCKED"
             else:
                 vr["status"] = "PASS"

@@ -31,6 +31,8 @@ From a clean temporary directory, against public `github.com/cainstudio` reposit
   reported `PARTIAL`, never `PASS`.
 - Pinned OMEGA decision key fingerprint recomputed and matched against the issuer endpoint.
 - A–O adversarial tamper suite: **15/15 attacks rejected** on a temporary copy.
+- KSR-83 headline contrasts recomputed from the public per-seed records: the published means and p-values reproduce
+  exactly, while the same records do **not** show a gain over reset, frozen-meta, or 2× compute after correction.
 - Source evidence repositories were not modified.
 
 Raw results are in `results/`. The full seven-repository run is recorded there; if a result is missing, it is

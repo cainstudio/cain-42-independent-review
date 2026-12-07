@@ -58,6 +58,42 @@ should require the shuffled-memory contrast to be the primary test of the mechan
 E383 H5 reports `20/20` vs `17/20` with `holm_p = 0.250437`. The correct reading is **not supported** at the stated
 threshold, regardless of the raw count. Do not round it up.
 
+## Recomputation from the public raw KSR-83 data (executed 2026-12-07)
+
+Input: `cain42-rsi-datasets/ksr83/confirm.jsonl` — 16 seeds × 10 arms, one record per lineage. Code:
+`tools/recompute_ksr83.py`. Output: `results/ksr83/STATISTICAL_RECOMPUTATION.json`. This used no CAIN engine code
+and did not read the summary JSON for the numbers.
+
+The published headline contrasts **reproduce exactly** on the `late_success` metric:
+
+| Contrast vs `FULL_RECURSIVE_META` | Published | Recomputed | Paired t | p | Cohen's dz |
+|---|---|---|---|---|---|
+| vs `NO_INHERITANCE` | +0.398, p=3.2e-08 | +0.3984, p=3.23e-08 | 10.34 | 3.23e-08 | 2.58 |
+| vs `NO_DIAGNOSIS` | +0.435, p=2.5e-09 | +0.4349, p=2.53e-09 | 12.48 | 2.53e-09 | 3.12 |
+| vs `SHUFFLED_FAILURE_MEMORY` | +0.016, n.s. | +0.0156, p=0.712 | 0.38 | 0.712 | 0.09 |
+| late − early (generational) | −0.225 | −0.2253, p=6.85e-07 | −8.15 | 6.85e-07 | −2.04 |
+| far transfer vs frozen best | −0.047 | −0.0469, p=0.319 | — | 0.319 | −0.26 |
+
+### What this does and does not support
+
+**Supported:** the means and p-values in the headline are not fabricated; they recompute from the raw records.
+The system beats the no-inheritance and no-diagnosis ablations with a large effect.
+
+**Not supported by the same data:**
+
+- `FULL` vs `SHUFFLED_FAILURE_MEMORY` is null (p=0.712). The specific *content* of failure diagnosis is not isolated
+  by the headline comparison.
+- `FULL` vs `RESET_META` is not significant after Holm correction (raw p=0.289).
+- `FULL` vs `META_FROZEN_BEST` is not significant (raw p=0.629).
+- `FULL` vs `COMPUTE_2X_NONRECURSIVE` is not significant after Holm correction (`all_success` raw p=0.0416,
+  Holm 0.292) — the result may be explained by compute.
+- The generational change is **negative** (−0.225), and far transfer is **negative** (−0.047, n.s.).
+
+The sealed record already reports compounding and second-order meta-improvement as FAIL. This recomputation is
+consistent with those FAILs and does not support a claim of recursive compounding. It also means the stronger
+headline ("object-level invention is causally demonstrated") is supported only against the ablations the authors
+chose, not against reset, frozen-meta, or compute-matched baselines.
+
 ## Reporting rule
 
 A result may be labelled `SUPPORTED-PRELIM` only when the raw records allow an independent recomputation and the

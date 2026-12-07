@@ -1,70 +1,87 @@
-# Status
+# Review Status — literal, not aspirational
 
-`AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
+**Status line:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
-| Milestone | State |
+**Generated:** 2026-12-07
+
+---
+
+## Milestone table
+
+| Milestone | Required evidence | Current | Notes |
+|---|---|---|---|
+| **READY FOR INDEPENDENT REVIEW** | Public evidence, executable verification, reproduction instructions, claim register, negative results, limitations, reviewer templates, no dependence on engine source or vendor infrastructure. | **YES** | This package. Verified by `verification/verify_chain.py`. |
+| **INDEPENDENTLY REVIEWED** | At least one unaffiliated researcher completed a documented review, published under their own control. | **NO** | 0 reviewers. No names, affiliations, quotes or badges are claimed. |
+| **INDEPENDENTLY REPLICATED** | An unaffiliated party re-ran the experiment under a protocol fixed in advance and obtained a consistent result, or a clearly bounded partial reproduction. | **NO** | 0 replications. Record-level re-analysis is not replication. |
+
+A fourth state is sometimes useful:
+
+| State | Current |
 |---|---|
-| READY FOR INDEPENDENT REVIEW | **YES** |
-| INDEPENDENTLY REVIEWED | **NO** (0 attestations) |
-| INDEPENDENTLY REPLICATED | **NO** (0 external reproductions) |
-| EXTERNAL SECURITY AUDIT | **NOT COMMISSIONED** |
+| **RECORD-LEVEL REPRODUCED (same package, same team)** | Yes: vendor verifiers 22/22 (KSR-83) and 15/15 (KSR-92); independent re-analysis matches. |
+| **EXTERNALLY REVIEWED** | No. |
+| **EXTERNALLY REPLICATED** | No. |
 
-## Verification state (2026-12-07 UTC)
+---
 
-| Layer | Result | Scope |
+## What was actually executed for this package
+
+| Check | Result | Where |
 |---|---|---|
-| Record integrity (hashes, Merkle binding) | PASS in tested repositories | see `REPRODUCIBILITY_MATRIX.json` |
-| OMEGA seal signatures | 710/710 valid against pinned key | full seal set in `cain-42-verifier-kits` |
-| Key fingerprint consistency | PASS | issuer endpoint matches pinned file |
-| A–O tamper suite | 15/15 rejected | one real bundle + one real seal |
-| Full-profile bundle verifiers | see matrix | complete profile, not a 3-minute sample |
-| Reference-results comparison | see `results/` | disagreements are reported, not edited |
-| KSR-83 headline statistics | PASS (recomputed) | means/p reproduce from raw records; no compounding vs reset/frozen/2× compute |
-| Scientific validity | **NOT ESTABLISHED** | no independent replication |
-| Engine correctness | **NOT TESTABLE** | source withheld |
+| KSR-83 manifest, Merkle root, prereg hash, 22 checks | PASS 22/22 | `verification/VERIFICATION_REPORT.json` |
+| KSR-92 manifest, Merkle root, prereg hash, 15 checks | PASS 15/15 | `verification/VERIFICATION_REPORT.json` |
+| Full chain verification (includes seal hash, verdict and seal-root binding) | PASS 32/32 | `verification/VERIFICATION_REPORT.json` |
+| Independent recomputation of every KSR-83 contrast | PASS (mean and p within tolerance) | `analysis/REANALYSIS_RESULTS.json` |
+| Independent recomputation of every KSR-92 contrast | PASS (mean, p, decision class) | `analysis/REANALYSIS_RESULTS.json` |
+| Phase 3 factorial coverage | 9 of 10 cells present or approximate; SINGLE-GENERATION missing | `analysis/PHASE3_FACTORIAL_GAP.json` |
+| Tamper detection (byte flip, delete, manifest rewrite, Merkle rewrite) | 4/4 rejected | `adversarial/TAMPER_TEST_RESULTS.json` |
+| Fully self-consistent forgery accepted by the record-level verifier | Yes (documented limitation) | `adversarial/TAMPER_TEST_RESULTS.json` T6 |
+| Stats calibration (type I, family-wise error, optional stopping) | See results | `benchmarks/evaluator_calibration/RESULTS.json` |
+| External review | Not performed | — |
+| External replication | Not performed | — |
 
-## What changed on 2026-12-07
+---
 
-- Added a status taxonomy that refuses to turn a timeout or missing dependency into `PASS`.
-- Pinned key trust metadata with fingerprints, roles, rotation and revocation policy.
-- Added a 15-class adversarial tamper suite that runs only on temporary copies.
-- Added reference-results comparison that never edits `REFERENCE_RESULTS.json`.
-- Added a clean-environment runner with recorded commit SHAs and dependency versions.
-- Added a CI gate that fails when the tamper suite or the full-profile audit fails.
-- Documented circular validation, negative results, and the trust bootstrap assumption.
+## Exact science-state declarations
 
-## What has not changed
+These are the only allowed headline declarations for this package:
 
-- No scientific claim was upgraded.
-- No failed experiment was replaced.
-- No historical evidence or OMEGA seal was modified.
-- No external reviewer or replication was invented.
+1. **AGI: NOT ESTABLISHED.** No claim in the register meets a general-intelligence
+   bar. Constructed benchmark gains do not change this.
+2. **RSI: EXPERIMENTAL.** First-order inheritance is supported but preliminary on
+   constructed substrates. Second-order meta-improvement and generational
+   compounding are not demonstrated; KSR-83's measured late−early slope is
+   negative.
+3. **LEVEL E: NOT ESTABLISHED.** No Level E claim is made or supported.
 
-## Open blockers
+Do not collapse these into one "PASS". Do not convert "ready for review" into
+"reviewed". Do not convert "record-level reproduced" into "independently
+replicated".
 
-1. No independent key attestation; the trust anchor is vendor-published.
-2. No external reviewer has signed a review.
-3. No external reproduction of any RSI claim.
-4. Engine source remains withheld, so engine correctness is untestable publicly.
-5. Cross-domain transfer results conflict across public studies (KSR-83 vs E383).
-6. No external security audit has been commissioned.
+### Seal status (not a pass/fail badge)
 
-## Deep KSR-83 / KSR-92 re-analysis (2026-12-07)
+| Record | Official seal | Verdict | `authorizes` |
+|---|---|---|---|
+| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
+| KSR-92 | `OMEGA-000002065` | ALLOWED | true |
 
-`ksr-deep-audit/` vendors the complete KSR-83 and KSR-92 published records and re-analyses them with a second,
-independent statistics implementation.
+KSR-83 is **not** a sealed/authorised record. The earlier `OMEGA-000002016`
+label was never issued for it. A denial is not an approval.
 
-| Check | Result |
-|---|---|
-| KSR-83 vendor verifier (manifest, Merkle, prereg, contrasts) | 22/22 |
-| KSR-92 vendor verifier | 15/15 |
-| Every KSR-83 contrast recomputed | means and p reproduce |
-| Every KSR-92 contrast recomputed | means, p and decision class reproduce |
-| Phase 3 factorial coverage | 9/10 present or approximate; `SINGLE-GENERATION` missing |
-| Tamper detection (byte flip, delete, manifest rewrite, Merkle rewrite) | 4/4 rejected |
-| Fully self-consistent forgery | **ACCEPTED** — structural limit, documented |
-| Statistics calibration | type-I 0.04875; uncorrected 7-test FWER 0.3075; Holm 0.047; optional-stopping 0.248 |
+---
 
-The science state does not change: first-order inheritance is supported but preliminary; second-order
-meta-improvement and compounding are not demonstrated; AGI and Level E are not established. External reviewers: 0.
-External replications: 0.
+## Open blockers to a stronger scientific status
+
+| Blocker | Type | Consequence |
+|---|---|---|
+| No external reviewer | Participation | Cannot claim INDEPENDENTLY REVIEWED. |
+| No external replication | Participation | Cannot claim INDEPENDENTLY REPLICATED. |
+| Engine source withheld | IP | Cannot re-execute the invention engine; only record-level analysis. |
+| Task generator internal | Design | Held-out status is asserted, not independently provable. |
+| One host / one programme | Design | Common-mode and selection risks remain. |
+| No external timestamp of preregistrations | Provenance | Ordering of freeze vs run is asserted by the operator. |
+| No blinded external novelty judge | Evaluation | KSR-83 novelty is exact but internal. |
+| Self-consistent forgery accepted | Cryptographic limit | Seals and manifests prove integrity relative to an anchor, not truth. |
+
+Each blocker is mapped to a mitigation or a required next experiment in
+`docs/KNOWN_LIMITATIONS.md` and `docs/CIRCULAR_VALIDATION_REGISTER.md`.

@@ -1,5 +1,0 @@
-__pycache__/
-*.pyc
-.venv/
-.DS_Store
-PACKAGE_SHA256SUMS.txt

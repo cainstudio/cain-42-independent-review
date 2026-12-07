@@ -1,0 +1,244 @@
+{
+ "schema": "cain42.independent_review.tamper_suite.v2",
+ "generated_at": "2026-12-07T11:08:52Z",
+ "verifier": "/root/cain-studio-platform/cain-42-independent-review/verifier/cain_verify.py",
+ "verifier_sha256": "354477b060ea76479b3c5faf5fb9744461d11add89aefb8fdeb0b1720fcb22b7",
+ "verifier_unchanged": true,
+ "test_key_notice": "All signatures in this suite use a deterministic TEST-ONLY key. It is not a CAIN key.",
+ "results": [
+  {
+   "id": "A",
+   "attack": "single-byte payload mutation",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_hashes_match: 1 mismatched file(s)"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "B",
+   "attack": "manifest hash field mutation",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_hashes_match: 1 mismatched file(s)",
+    "merkle_root_matches: claimed 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3; schemes {'hex_concat': '6a0cc5ce5381858c902770da09ad099c481ed47e0197eb44f5bc7ec9c1b7fbfa', 'binary_domain_sep': 'd31f15c7d23fce351fbad9c2b5f07bb5f868b1a95da6ea7b74c77024f23c0cd5'}",
+    "signature_valid: Ed25519 signature does not verify",
+    "omega_seal_matches_bundle: seal root 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3 bundle root 6a0cc5ce5381858c902770da09ad099c481ed47e0197eb44f5bc7ec9c1b7fbfa"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "C",
+   "attack": "signature byte mutation",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "signature_valid: Ed25519 signature does not verify"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "D",
+   "attack": "payload mutation + manifest update, stale root",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "signature_valid: Ed25519 signature does not verify",
+    "omega_seal_matches_bundle: seal root 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3 bundle root 2da58ac6cf4f34f15a6c3615d7cb97a2d3563d3060518fe3b17e006406006a0e"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "E",
+   "attack": "Merkle root mutation",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "merkle_root_matches: claimed 0a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3; schemes {'hex_concat': '762a9d45a4b3856f1cf82e7f89b6519dffbf02531a7ef1b8ae8e21d6d8090506', 'binary_domain_sep': '5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3'}",
+    "signature_valid: Ed25519 signature does not verify",
+    "omega_seal_matches_bundle: seal root 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3 bundle root 762a9d45a4b3856f1cf82e7f89b6519dffbf02531a7ef1b8ae8e21d6d8090506"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "F",
+   "attack": "record substitution (hash+root updated, not resignd)",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "signature_valid: Ed25519 signature does not verify",
+    "omega_seal_matches_bundle: seal root 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3 bundle root 529c5c869ca75e3a441a65a867f01746f389950b94e8713facb53ba0af79feb5"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "G",
+   "attack": "listed record deletion",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_files_present: missing: ['data/config.json']"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "H",
+   "attack": "duplicate manifest entry",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_no_duplicates: duplicate entries: ['data/config.json']"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "I",
+   "attack": "file substitution",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_hashes_match: 1 mismatched file(s)"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "J",
+   "attack": "untrusted signing key id",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "signature_key_pinned: key_id='ATTACKER/ed25519' not in pinned set",
+    "signature_valid: ValueError: unknown signing key"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "K",
+   "attack": "revoked signing key",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "signature_key_usable: key status is revoked"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "L",
+   "attack": "missing artifact + repaired manifest, stale signature",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "index_files_are_listed: index references unlisted/absent files: ['data/config.json']",
+    "signature_valid: Ed25519 signature does not verify",
+    "omega_seal_matches_bundle: seal root 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3 bundle root 4e9fdcb2a9efd72bd5a0a4149326d9daa9b484f4ed8fd54abebb8602e46231f9"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "M",
+   "attack": "manifest path traversal",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_no_path_traversal: unsafe paths: ['../../etc/passwd']"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "N",
+   "attack": "malformed INDEX.json",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "index_parse: JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)",
+    "signature_valid: Ed25519 signature does not verify"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "O",
+   "attack": "cross-bundle manifest+root substitution",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_hashes_match: 1 mismatched file(s)",
+    "signature_valid: Ed25519 signature does not verify",
+    "omega_seal_matches_bundle: seal root 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3 bundle root a148ce37b36b2aeafb1e22c4b66ff8f3f01e2d707fe221570bca29abe60c7e2b"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "P",
+   "attack": "bundle-supplied key file is not trusted",
+   "expected": "FAIL",
+   "observed": "FAIL",
+   "exit_code": 1,
+   "pass": true,
+   "errors": [
+    "manifest_no_unlisted_files: not covered by manifest: ['pinned_keys.json']",
+    "signature_valid: Ed25519 signature does not verify",
+    "omega_seal_matches_bundle: seal root 5a5aa9ec617fff06b52c8c28ce74bd33f32c3411f2a31c0f692c92297c23bce3 bundle root 64806b5eff843bcf2a9031a2e9167dcc6942cbbd5cf81d445614b6f4a928bc26"
+   ],
+   "copy_hash_stable_during_run": true
+  },
+  {
+   "id": "Q",
+   "attack": "fully self-consistent forgery with a pinned TEST key",
+   "expected": "PASS",
+   "observed": "PASS",
+   "exit_code": 0,
+   "pass": true,
+   "errors": [],
+   "note": "Known limit: a signature proves possession of the pinned key, not that the experiment is true. The TEST key is not a CAIN key."
+  },
+  {
+   "id": "R",
+   "attack": "clean fixture control",
+   "expected": "PASS",
+   "observed": "PASS",
+   "exit_code": 0,
+   "pass": true,
+   "errors": [],
+   "fixture_unchanged": true
+  }
+ ],
+ "summary": {
+  "tests": 18,
+  "passed": 18,
+  "failed": 0,
+  "attacks_rejected": 16,
+  "attacks_expected": 16
+ }
+}

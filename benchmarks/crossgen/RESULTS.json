@@ -1,0 +1,249 @@
+{
+ "schema": "cain42.crossgen.results.v1",
+ "generated_at": "2026-12-07T11:09:10Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "provenance": {
+  "kind": "reviewer-owned synthetic instrument",
+  "is_cain_experiment": false,
+  "preregistration_sha256": "f5f2e08f4e31221dd36f2b6f91216b0c848f32be55a78a9677802395409e2e97",
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116
+  ],
+  "substrate": "modular affine rule induction mod 17",
+  "budget_per_arm": 6144
+ },
+ "arm_overall_success": {
+  "RESET": 0.20182291666666666,
+  "RANDOM": 0.224609375,
+  "FROZEN": 0.3274739583333333,
+  "ADAPTIVE": 0.48567708333333337,
+  "INHERITANCE": 0.5013020833333334,
+  "NO_META": 0.3287760416666667,
+  "NO_TRANSFER": 0.560546875,
+  "SINGLE_GENERATION": 0.669921875,
+  "MULTIGENERATIONAL": 0.4759114583333333,
+  "RECURSIVE_META": 0.08984375
+ },
+ "arm_early_success": {
+  "RESET": 0.13020833333333331,
+  "RANDOM": 0.23958333333333331,
+  "FROZEN": 0.5651041666666666,
+  "ADAPTIVE": 0.4270833333333333,
+  "INHERITANCE": 0.5833333333333334,
+  "NO_META": 0.5729166666666666,
+  "NO_TRANSFER": 0.5885416666666666,
+  "SINGLE_GENERATION": 0.669921875,
+  "MULTIGENERATIONAL": 0.5598958333333334,
+  "RECURSIVE_META": 0.359375
+ },
+ "arm_late_success": {
+  "RESET": 0.140625,
+  "RANDOM": 0.2265625,
+  "FROZEN": 0.6770833333333334,
+  "ADAPTIVE": 0.4791666666666667,
+  "INHERITANCE": 0.4557291666666667,
+  "NO_META": 0.6354166666666666,
+  "NO_TRANSFER": 0.5494791666666666,
+  "SINGLE_GENERATION": 0.669921875,
+  "MULTIGENERATIONAL": 0.4270833333333333,
+  "RECURSIVE_META": 0.0
+ },
+ "generational_slopes": {
+  "RESET": {
+   "mean_slope": -0.016865079365079368,
+   "sd": 0.009085193027246016,
+   "positive_seeds": 1,
+   "n": 16
+  },
+  "RANDOM": {
+   "mean_slope": -0.002046130952380952,
+   "sd": 0.01917009219747642,
+   "positive_seeds": 9,
+   "n": 16
+  },
+  "FROZEN": {
+   "mean_slope": 0.018043154761904764,
+   "sd": 0.019474853226526753,
+   "positive_seeds": 14,
+   "n": 16
+  },
+  "ADAPTIVE": {
+   "mean_slope": 0.003472222222222224,
+   "sd": 0.018094396852254568,
+   "positive_seeds": 9,
+   "n": 16
+  },
+  "INHERITANCE": {
+   "mean_slope": -0.00434027777777778,
+   "sd": 0.018923464836439804,
+   "positive_seeds": 10,
+   "n": 16
+  },
+  "NO_META": {
+   "mean_slope": 0.008370535714285714,
+   "sd": 0.02613472287923453,
+   "positive_seeds": 11,
+   "n": 16
+  },
+  "NO_TRANSFER": {
+   "mean_slope": 0.0006820436507936505,
+   "sd": 0.019707614482849068,
+   "positive_seeds": 7,
+   "n": 16
+  },
+  "SINGLE_GENERATION": {
+   "mean_slope": 0.0,
+   "sd": 0.0,
+   "positive_seeds": 0,
+   "n": 16
+  },
+  "MULTIGENERATIONAL": {
+   "mean_slope": -0.005518353174603177,
+   "sd": 0.015660652614176818,
+   "positive_seeds": 6,
+   "n": 16
+  },
+  "RECURSIVE_META": {
+   "mean_slope": -0.05443948412698413,
+   "sd": 0.01736488998934297,
+   "positive_seeds": 0,
+   "n": 16
+  }
+ },
+ "hypothesis_tests": {
+  "H1_INHERITANCE_vs_RESET": {
+   "n": 16,
+   "mean_diff": 0.2994791666666667,
+   "sd_diff": 0.058370523858841256,
+   "se": 0.014592630964710314,
+   "t": 20.52263004463718,
+   "df": 15,
+   "p_two_sided": 2.1704938252072117e-12,
+   "dz": 5.130657511159295,
+   "ci95_t": [
+    0.26837571002841343,
+    0.33058262330491994
+   ],
+   "p_holm": 6.511481475621635e-12,
+   "sesoi": 0.05,
+   "decision": "CONFIRMED"
+  },
+  "H2_ADAPTIVE_vs_RANDOM": {
+   "n": 16,
+   "mean_diff": 0.26106770833333337,
+   "sd_diff": 0.05898308152555273,
+   "se": 0.014745770381388183,
+   "t": 17.704582506102753,
+   "df": 15,
+   "p_two_sided": 1.8312160325102714e-11,
+   "dz": 4.426145626525688,
+   "ci95_t": [
+    0.2296378427549948,
+    0.2924975739116719
+   ],
+   "p_holm": 3.662432065020543e-11,
+   "sesoi": 0.05,
+   "decision": "CONFIRMED"
+  },
+  "H3_LATE_vs_EARLY_INHERITANCE": {
+   "n": 16,
+   "mean_diff": -0.12760416666666669,
+   "sd_diff": 0.11928485786056342,
+   "se": 0.029821214465140855,
+   "t": -4.278972837133377,
+   "df": 15,
+   "p_two_sided": 0.000659113407468534,
+   "dz": -1.0697432092833443,
+   "ci95_t": [
+    -0.1911665806864316,
+    -0.06404175264690175
+   ],
+   "p_holm": 0.000659113407468534,
+   "sesoi": 0.05,
+   "decision": "NEGATIVE"
+  },
+  "H4_RECURSIVE_META_vs_INHERITANCE": {
+   "n": 16,
+   "mean_diff": -0.4557291666666667,
+   "sd_diff": 0.07678244578991661,
+   "se": 0.019195611447479152,
+   "t": -23.741320661422062,
+   "df": 15,
+   "p_two_sided": 2.5956745195707804e-13,
+   "dz": -5.9353301653555155,
+   "ci95_t": [
+    -0.49664364396313804,
+    -0.41481468937019533
+   ],
+   "p_holm": 1.0382698078283122e-12,
+   "sesoi": 0.05,
+   "decision": "NEGATIVE"
+  }
+ },
+ "meta_parameter_change": {
+  "n_seeds": 16,
+  "lr_changed_seeds": 5,
+  "decay_changed_seeds": 4,
+  "examples": [
+   {
+    "lr_first": 0.25,
+    "lr_last": 0.25,
+    "decay_first": 0.8,
+    "decay_last": 0.8
+   },
+   {
+    "lr_first": 0.25,
+    "lr_last": 0.25,
+    "decay_first": 0.8,
+    "decay_last": 0.8
+   },
+   {
+    "lr_first": 0.25,
+    "lr_last": 0.25,
+    "decay_first": 0.8,
+    "decay_last": 0.8
+   },
+   {
+    "lr_first": 0.25,
+    "lr_last": 0.25,
+    "decay_first": 0.8,
+    "decay_last": 0.8
+   }
+  ]
+ },
+ "budget_used": {
+  "RESET": 5584.25,
+  "RANDOM": 5490.5,
+  "FROZEN": 5106.75,
+  "ADAPTIVE": 4501.1875,
+  "INHERITANCE": 4461.9375,
+  "NO_META": 5076.75,
+  "NO_TRANSFER": 4315.25,
+  "SINGLE_GENERATION": 3984.1875,
+  "MULTIGENERATIONAL": 4571.0,
+  "RECURSIVE_META": 6144.0
+ },
+ "headline": {
+  "first_order_inheritance": "SUPPORTED BY INSTRUMENT",
+  "cross_generation_transfer": "NOT SUPPORTED",
+  "second_order_meta_improvement": "NOT ESTABLISHED",
+  "generational_compounding": "FLAT OR NEGATIVE",
+  "negative_control_random_slope": -0.002046130952380952
+ },
+ "interpretation": "Instrument result only. It shows whether this reviewer-owned harness can separate first-order inheritance from second-order meta-improvement on a substrate where the right answer is knowable. It says nothing about the CAIN engine, whose source is withheld."
+}

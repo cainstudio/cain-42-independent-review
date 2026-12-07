@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.independent_review.audit_results.v1",
+ "generated_at": "2026-12-07T11:08:58Z",
+ "seed": "audit-fast",
+ "profile": "fast",
+ "overall": "PARTIAL",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "review_milestones": {
+  "ready_for_independent_review": true,
+  "independently_reviewed": false,
+  "independently_replicated": false,
+  "external_reviewers": 0
+ },
+ "environment": {
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "cryptography": "50.0.2"
+ },
+ "repository": {
+  "git_commit": "e3e2e2429a7c21e1cb8aebe43ef2faf4354ca86d"
+ },
+ "bundles": [
+  {
+   "bundle": "evidence/ksr83",
+   "status": "PARTIAL",
+   "returncode": 3,
+   "failed_checks": [
+    "index_present",
+    "manifest_no_unlisted_files",
+    "signature_present"
+   ],
+   "merkle_scheme": "hex_concat",
+   "omega_seal": "OMEGA-000002051",
+   "omega_verdict": "DENIED"
+  },
+  {
+   "bundle": "evidence/ksr92",
+   "status": "PARTIAL",
+   "returncode": 3,
+   "failed_checks": [
+    "index_present",
+    "manifest_no_unlisted_files",
+    "signature_present"
+   ],
+   "merkle_scheme": "hex_concat",
+   "omega_seal": "OMEGA-000002065",
+   "omega_verdict": "ALLOWED"
+  }
+ ],
+ "runs": [
+  {
+   "name": "tamper_suite",
+   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verifier/tamper_suite.py",
+   "returncode": 0,
+   "elapsed_ms": 3292,
+   "stdout_tail": [
+    " G      FAIL expected FAIL OK  listed record deletion",
+    " H      FAIL expected FAIL OK  duplicate manifest entry",
+    " I      FAIL expected FAIL OK  file substitution",
+    " J      FAIL expected FAIL OK  untrusted signing key id",
+    " K      FAIL expected FAIL OK  revoked signing key",
+    " L      FAIL expected FAIL OK  missing artifact + repaired manifest, stale signature",
+    " M      FAIL expected FAIL OK  manifest path traversal",
+    " N      FAIL expected FAIL OK  malformed INDEX.json",
+    " O      FAIL expected FAIL OK  cross-bundle manifest+root substitution",
+    " P      FAIL expected FAIL OK  bundle-supplied key file is not trusted",
+    " Q      PASS expected PASS OK  fully self-consistent forgery with a pinned TEST key",
+    " R      PASS expected PASS OK  clean fixture control"
+   ],
+   "stderr_tail": []
+  },
+  {
+   "name": "chain_verification",
+   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verification/verify_chain.py",
+   "returncode": 0,
+   "elapsed_ms": 6775,
+   "stdout_tail": [
+    "{",
+    " \"all_required_checks_pass\": true,",
+    " \"n_checks\": 32,",
+    " \"failures\": []",
+    "}",
+    "WROTE /root/cain-studio-platform/cain-42-independent-review/verification/VERIFICATION_REPORT.json"
+   ],
+   "stderr_tail": []
+  }
+ ],
+ "interpretation": "PASS here means the review package's own integrity and tooling executed. Bundles are PARTIAL because they publish manifest+Merkle+seal but no detached Ed25519 signature and no INDEX.json. That is a disclosure, not a hidden pass. No external reviewer or replication is claimed."
+}

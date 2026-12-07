@@ -31,7 +31,7 @@ A fourth state is sometimes useful:
 | KSR-83 manifest, Merkle root, prereg hash, 22 checks | PASS 22/22 | `verification/VERIFICATION_REPORT.json` |
 | KSR-92 manifest, Merkle root, prereg hash, 15 checks | PASS 15/15 | `verification/VERIFICATION_REPORT.json` |
 | Full chain verification (includes seal hash, verdict and seal-root binding) | PASS 32/32 | `verification/VERIFICATION_REPORT.json` |
-| Detached Ed25519 review-time attestation | KSR-92 PASS; KSR-83 PARTIAL (seal DENIED) | `ATTESTATION.md`, `verifier/` |
+| Detached Ed25519 review-time attestation | KSR-83 PASS; KSR-92 PASS | `ATTESTATION.md`, `verifier/` |
 | Independent recomputation of every KSR-83 contrast | PASS (mean and p within tolerance) | `analysis/REANALYSIS_RESULTS.json` |
 | Independent recomputation of every KSR-92 contrast | PASS (mean, p, decision class) | `analysis/REANALYSIS_RESULTS.json` |
 | Phase 3 factorial coverage | 9 of 10 cells present or approximate; SINGLE-GENERATION missing | `analysis/PHASE3_FACTORIAL_GAP.json` |
@@ -63,11 +63,16 @@ replicated".
 
 | Record | Official seal | Verdict | `authorizes` |
 |---|---|---|---|
-| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
+| KSR-83 | `OMEGA-000002072` | **ALLOWED** (after 2026-12-07 packaging fix) | **true** |
 | KSR-92 | `OMEGA-000002065` | ALLOWED | true |
 
-KSR-83 is **not** a sealed/authorised record. The earlier `OMEGA-000002016`
-label was never issued for it. A denial is not an approval.
+The earlier KSR-83 receipt `OMEGA-000002051` was **DENIED** at the `verifier`
+stage because four presentation files were outside the manifest. That denial is
+archived, not erased, in `evidence/ksr83-history/OMEGA-000002051-DENIED.json`.
+The current seal is `OMEGA-000002072` after the files were added to the manifest
+and the bundle verified 22/22. This is a packaging correction, not a scientific
+reversal, and the seal remains operator-issued. The earlier `OMEGA-000002016`
+label was never issued for KSR-83.
 
 ---
 

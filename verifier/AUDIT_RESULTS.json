@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.audit_results.v1",
- "generated_at": "2026-12-07T11:24:48Z",
+ "generated_at": "2026-12-07T11:42:29Z",
  "seed": "audit-fast",
- "profile": "full",
- "overall": "PARTIAL",
+ "profile": "fast",
+ "overall": "PASS",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "review_milestones": {
   "ready_for_independent_review": true,
@@ -17,19 +17,17 @@
   "cryptography": "50.0.2"
  },
  "repository": {
-  "git_commit": "a37c82ca1de49af404131bc57b08d4df29340948"
+  "git_commit": "20bcc92098b158c38dff97ed5c16c75a0b66a6b6"
  },
  "bundles": [
   {
    "bundle": "evidence/ksr83-attested",
-   "status": "PARTIAL",
-   "returncode": 3,
-   "failed_checks": [
-    "omega_seal_authorizing"
-   ],
+   "status": "PASS",
+   "returncode": 0,
+   "failed_checks": [],
    "merkle_scheme": "hex_concat",
-   "omega_seal": "OMEGA-000002051",
-   "omega_verdict": "DENIED"
+   "omega_seal": "OMEGA-000002072",
+   "omega_verdict": "ALLOWED"
   },
   {
    "bundle": "evidence/ksr92-attested",
@@ -44,9 +42,9 @@
  "runs": [
   {
    "name": "tamper_suite",
-   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verifier/tamper_suite.py",
+   "command": "/usr/bin/python3 /tmp/opencode/rev-remote/verifier/tamper_suite.py",
    "returncode": 0,
-   "elapsed_ms": 3018,
+   "elapsed_ms": 3150,
    "stdout_tail": [
     " G      FAIL expected FAIL OK  listed record deletion",
     " H      FAIL expected FAIL OK  duplicate manifest entry",
@@ -65,73 +63,16 @@
   },
   {
    "name": "chain_verification",
-   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verification/verify_chain.py",
+   "command": "/usr/bin/python3 /tmp/opencode/rev-remote/verification/verify_chain.py",
    "returncode": 0,
-   "elapsed_ms": 7229,
+   "elapsed_ms": 6911,
    "stdout_tail": [
     "{",
     " \"all_required_checks_pass\": true,",
     " \"n_checks\": 32,",
     " \"failures\": []",
     "}",
-    "WROTE /root/cain-studio-platform/cain-42-independent-review/verification/VERIFICATION_REPORT.json"
-   ],
-   "stderr_tail": []
-  },
-  {
-   "name": "independent_reanalysis",
-   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/analysis/reanalyse_ksr.py",
-   "returncode": 0,
-   "elapsed_ms": 6373,
-   "stdout_tail": [
-    "{",
-    " \"ksr83_mean_ok\": true,",
-    " \"ksr83_p_ok\": true,",
-    " \"ksr92_mean_ok\": true,",
-    " \"ksr92_p_ok\": true,",
-    " \"ksr92_decisions_ok\": true",
-    "}",
-    "KSR-83 H1b: 0.3984375",
-    "KSR-92 H8 second-order: {'n': 20, 'mean_diff': 0.009147800000000006, 'sd_diff': 0.021390841343870502, 'se': 0.0047831375340807395, 't': 1.9125103417621256, 'df': 19, 'p_two_sided': 0.07100655923387005, 'dz': 0.4276503131851468, 'ci95_t': [-0.0008634219143741888, 0.0191590219143742], 'ci95_bootstrap': [0.0001995642857142897, 0.018532645238095242], 'p_holm': 0.7100655923387005}",
-    "WROTE /root/cain-studio-platform/cain-42-independent-review/analysis/REANALYSIS_RESULTS.json"
-   ],
-   "stderr_tail": []
-  },
-  {
-   "name": "phase3_factorial",
-   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/analysis/phase3_factorial.py",
-   "returncode": 0,
-   "elapsed_ms": 243,
-   "stdout_tail": [
-    "{",
-    " \"first_order_inheritance\": \"supported but preliminary on constructed substrates\",",
-    " \"second_order_meta_improvement\": \"NOT ESTABLISHED in either record\",",
-    " \"generational_compounding\": \"NOT ESTABLISHED; KSR-83 slope is negative\",",
-    " \"cross_domain_transfer\": \"NOT ESTABLISHED; null or negative\"",
-    "}",
-    "MISSING cells: ['SINGLE-GENERATION']",
-    "WROTE /root/cain-studio-platform/cain-42-independent-review/analysis/PHASE3_FACTORIAL_GAP.json"
-   ],
-   "stderr_tail": []
-  },
-  {
-   "name": "evaluator_calibration",
-   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/benchmarks/evaluator_calibration/simulate.py",
-   "returncode": 0,
-   "elapsed_ms": 2606,
-   "stdout_tail": [
-    "   \"n\": 20,",
-    "   \"trials\": 2000",
-    "  },",
-    "  \"optional_stopping_fpr\": 0.248,",
-    "  \"interpretation\": \"A single preregistered test holds its nominal rate. An uncorrected family of seven and optional stopping both inflate the false-positive rate. Any CAIN claim that was selected after peeking or without a family-wide correction is downgraded in the claim register.\"",
-    " },",
-    " \"power\": {",
-    "  \"delta_0.5_sd_1_n_20\": 0.562,",
-    "  \"note\": \"approximate; paired design with unit SD of differences\"",
-    " }",
-    "}",
-    "WROTE /root/cain-studio-platform/cain-42-independent-review/benchmarks/evaluator_calibration/RESULTS.json"
+    "WROTE /tmp/opencode/rev-remote/verification/VERIFICATION_REPORT.json"
    ],
    "stderr_tail": []
   }

@@ -6,6 +6,8 @@ Legend:
 
 - **DEMONSTRATED** — independently reproducible from public artifacts *and* independently replicated. None of the
   scientific claims reach this level.
+- **RECORD-LEVEL VERIFIED** — the bytes, hashes and Merkle roots verify in this package, but the run is same-team
+  and has no detached third-party signature. Infrastructure only; not a scientific or independent classification.
 - **SUPPORTED-PRELIM** — the authors' own verifier and records support it; no independent replication.
 - **PARTIAL** — some prespecified gates pass, others fail or are blocked.
 - **NOT-DEMONSTRATED** — the evidence does not support the claim.
@@ -17,7 +19,7 @@ Legend:
 |---|---|---|---|---|
 | C01 | CAIN-42 is AGI | All public status lines | Explicitly `NOT ESTABLISHED` | **NOT-DEMONSTRATED** |
 | C02 | CAIN-42 has reached Level E autonomy | `reviewer_kit_level_e/`, status pages | `LEVEL E: NOT ESTABLISHED` | **NOT-DEMONSTRATED** |
-| C03 | Bounded object-level primitive invention (KSR-83) | `cain42-ksr83`, seal `OMEGA-000002016` | 16/16 seeds admitted an out-of-closure primitive | **SUPPORTED-PRELIM / NOT-REPRODUCED** |
+| C03 | Bounded object-level primitive invention (KSR-83) | `cain42-ksr83`; official seal `OMEGA-000002051` **DENIED** (the earlier label `OMEGA-000002016` was never issued for KSR-83) | 16/16 seeds admitted an out-of-closure primitive | **SUPPORTED-PRELIM / NOT-REPRODUCED** |
 | C04 | Failure-directed invention (KSR-83) | KSR-83 record | vs no-diagnosis +0.435 (p=2.5e-09); vs shuffled memory +0.016 n.s. | **PARTIAL / NOT-REPRODUCED** |
 | C05 | Second-order meta-improvement (KSR-83) | KSR-83 record | headroom +0.0069 < 0.10; preregistered `BLOCKED` | **NOT-DEMONSTRATED** |
 | C06 | Level-3 second-order AST meta-RSI (E383 H3) | `E383/`, seal `OMEGA-000000438` | `P_evolved` +0.2906, p=0.00025, 20/20 wins | **SUPPORTED-PRELIM**, conflicts with C05; **NOT-REPRODUCED** |
@@ -31,9 +33,9 @@ Legend:
 | C14 | External reproduction | All repositories | `external_reproductions: 0`, H8 `BLOCKED` | **NOT-REPRODUCED** |
 | C15 | Engine correctness | Withheld source | Not inspectable | **NOT-TESTABLE** |
 | C16 | Benchmark contamination resistance | No public contamination audit | Not tested | **NOT-DEMONSTRATED** |
-| C17 | Evidence integrity (record level) | This kit, 2026-12-07 run | Full-profile 64/64 on one repo; 15/15 tamper rejected; key fingerprint matched | **DEMONSTRATED for tested records**, scope-limited |
+| C17 | Evidence integrity (record level) | This kit, 2026-12-07 run | 758 PASS, 5 known FAIL, 11 BLOCKED, 0 unexplained across seven repos; 64/64 on `cain-42-governed-shared-memory` on the vendor host; 15/15 tamper rejected; key fingerprint matched | **RECORD-LEVEL VERIFIED (same-team run)**; 4 host-coupled verifiers are BLOCKED on a clean host |
 | C18 | Agentic-75 "75/75 verified artifacts" | Product review repos | Vendor self-test | **SUPPORTED-PRELIM / NOT-REPRODUCED** |
-| C19 | Cryptographic authenticity of OMEGA seals | `cain-42-verifier-kits` | 710/710 seals verified in this audit against the pinned key | **DEMONSTRATED for tested seals**, trust bootstrap vendor-published |
+| C19 | Cryptographic authenticity of OMEGA seals | `cain-42-verifier-kits` | 710/710 seals verified in this audit against the pinned key | **RECORD-LEVEL VERIFIED (same-team run)**; trust bootstrap vendor-published |
 | C20 | Independent security audit | — | None commissioned | **NOT-DEMONSTRATED** |
 | C21 | Beats reset / frozen-meta / compute-matched baseline | KSR-83 raw records, `results/ksr83/` | not significant after Holm (reset raw p=0.289; frozen p=0.629; 2× compute raw p=0.042, Holm 0.292) | **NOT-DEMONSTRATED** |
 

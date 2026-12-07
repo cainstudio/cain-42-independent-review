@@ -24,11 +24,17 @@ science is correct, the benchmark is fair, or that recursive self-improvement oc
 
 From a clean temporary directory, against public `github.com/cainstudio` repositories:
 
-- Seven repositories shallow-cloned; commit SHAs recorded in `REPRODUCIBILITY_MATRIX.json`.
+- Seven repositories shallow-cloned; commit SHAs recorded in `evidence/REPOSITORIES.json` and in the `clones`
+  block of `REPRODUCIBILITY_MATRIX.json`.
 - Pinned standalone verifier run in `python3 -I` isolated mode.
-- `cain-42-governed-shared-memory`: **64/64 bundles PASS in full profile** (every bundle's own verifier re-run).
-- Fast profile across the remaining repositories: no unexplained evidence failure; slow verifiers not sampled are
-  reported `PARTIAL`, never `PASS`.
+- `cain-42-governed-shared-memory`: **64/64 bundles PASS in full profile on the vendor host**. On a clean GitHub
+  runner the same run is **60 PASS + 4 BLOCKED**, because four verifiers hard-code host paths (`/app`,
+  `/root/.cain-rsp`, a Python 3.14 `dist-packages` path). Those four are reported `BLOCKED`, never `PASS`;
+  see `FINDINGS.md` F14. The "64/64" figure is not portable to a third-party host.
+- Full seven-repository run (2026-12-07T10:51:45Z, vendor host): **758 PASS, 5 known FAIL, 11 BLOCKED,
+  0 unexplained**. Overall verdict **BLOCKED**, not PASS. The five known FAILs are a withdrawn study, an
+  IP-withheld record and two reviewer kits; none is cited as evidence. Slow verifiers not sampled are reported
+  `PARTIAL`, never `PASS`.
 - Pinned OMEGA decision key fingerprint recomputed and matched against the issuer endpoint.
 - A–O adversarial tamper suite: **15/15 attacks rejected** on a temporary copy.
 - KSR-83 headline contrasts recomputed from the public per-seed records: the published means and p-values reproduce

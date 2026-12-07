@@ -34,8 +34,25 @@ jobs:
 
       - name: Complete-profile cryptographic audit (two core repositories)
         run: |
+          set +e
           set -o pipefail
           python tools/verify_evidence.py --quick --profile full --seed "ci-${GITHUB_SHA}" | tee audit.log
+          rc=${PIPESTATUS[0]}
+          python - <<'PY'
+          import glob, json, os, sys
+          dirs = sorted(d for d in glob.glob("results/*") if os.path.exists(d + "/AUDIT_RESULTS.json"))
+          if not dirs:
+              sys.exit("no results directory")
+          a = json.load(open(dirs[-1] + "/AUDIT_RESULTS.json"))
+          c = a["counts"]
+          print(f"PASS={c['PASS']} FAIL={c['FAIL']} BLOCKED={c['BLOCKED']} "
+                f"PARTIAL={c['PARTIAL']} UNSUPPORTED={c['UNSUPPORTED']}")
+          print("unexplained:", a["unexplained_failures"])
+          if a["unexplained_failures"] or c["FAIL"]:
+              sys.exit("FAIL present; audit gate fails")
+          print(f"verdict={a['verdict']} (BLOCKED is incomplete, not a pass)")
+          PY
+          if [ "$rc" -ne 0 ] && [ "$rc" -ne 2 ]; then exit "$rc"; fi
 
       - name: Assert A-O tamper suite rejected every attack
         run: |

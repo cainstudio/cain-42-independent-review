@@ -17,7 +17,8 @@
 | OMEGA seal signatures | 710/710 valid against pinned key | full seal set in `cain-42-verifier-kits` |
 | Key fingerprint consistency | PASS | issuer endpoint matches pinned file |
 | A–O tamper suite | 15/15 rejected | one real bundle + one real seal |
-| Full-profile bundle verifiers | see matrix | complete profile, not a 3-minute sample |
+| Full-profile bundle verifiers | **758 PASS · 5 known FAIL · 11 BLOCKED · 0 unexplained** | seven repositories; overall verdict **BLOCKED**, not PASS |
+| Clean-host portability | **60 PASS + 4 BLOCKED** on `cain-42-governed-shared-memory` | four verifiers hard-code vendor host paths (F14) |
 | Reference-results comparison | see `results/` | disagreements are reported, not edited |
 | KSR-83 headline statistics | PASS (recomputed) | means/p reproduce from raw records; no compounding vs reset/frozen/2× compute |
 | Scientific validity | **NOT ESTABLISHED** | no independent replication |

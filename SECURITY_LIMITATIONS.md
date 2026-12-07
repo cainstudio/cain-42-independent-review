@@ -75,7 +75,11 @@ review kit makes that possible; it does not make it have happened.
 Shown:
 
 - Public repositories are cloneable and their commit SHAs are recorded.
-- `cain-42-governed-shared-memory` passed a full-profile run of every bundle verifier (64/64) in this environment.
+- `cain-42-governed-shared-memory` passed a full-profile run of every bundle verifier (64/64) **on the vendor
+  host**. On a clean GitHub runner the same run is 60 PASS + 4 BLOCKED: four verifiers hard-code paths such as
+  `/app/data/traffic/traffic.db`, `/root/.cain-rsp/corpus` and a Python 3.14 `dist-packages/sklearn` directory
+  that are not in the published bundle. The 64/64 figure is therefore not portable and must not be quoted as a
+  third-party result.
 - The pinned OMEGA key fingerprint recomputes and matches the issuer endpoint.
 - 15/15 A–O tamper attacks were rejected on a temporary copy.
 - Reference results were not rewritten.

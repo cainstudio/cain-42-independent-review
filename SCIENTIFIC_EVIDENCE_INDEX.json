@@ -4,6 +4,7 @@
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "classifications": [
   "DEMONSTRATED",
+  "RECORD-LEVEL VERIFIED",
   "SUPPORTED-PRELIM",
   "PARTIAL",
   "NOT-DEMONSTRATED",
@@ -40,9 +41,9 @@
    "external_reproductions": 0,
    "evidence": [
     "cain42-ksr83",
-    "OMEGA-000002016"
+    "OMEGA-000002051 (DENIED; the earlier label OMEGA-000002016 was never issued for KSR-83)"
    ],
-   "note": "16/16 seeds admitted an exactly certified out-of-closure primitive; no blinded external judge."
+   "note": "16/16 seeds admitted an exactly certified out-of-closure primitive; no blinded external judge. KSR-83 carries a signed DENIAL, not an ALLOWED seal."
   },
   {
    "id": "C04",

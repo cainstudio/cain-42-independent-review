@@ -1,14 +1,14 @@
 {
  "schema": "cain42.reproducibility_matrix.v1",
- "generated_at": "2026-12-07T09:25:02Z",
- "run_dir": "results/20261207T092425Z",
+ "generated_at": "2026-12-07T11:07:38Z",
+ "run_dir": "results/20261207T105145Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "verdict": "PASS",
+ "verdict": "BLOCKED",
  "environment": {
   "python": "3.14.4",
   "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
-  "verifier_sha256": "15897eb39d01ca9f22208de85490f1df3dde914f5312babbd6828b768fa94bc5",
-  "seed": "audit-3min-full",
+  "verifier_sha256": "2c3ee4db6ea8bf6fe3791f754c5842e997960e3e70c6ab5be57ff9fafa4c7d74",
+  "seed": "audit-today",
   "budget_seconds": 60,
   "profile": "full"
  },
@@ -22,6 +22,31 @@
    "head_sha": "8d687cc006283c8e7d11830129a154cb1cd23647",
    "url": "https://github.com/cainstudio/cain-42-governed-shared-memory.git",
    "branch": "main"
+  },
+  "cain-42-early-rsi-e129-e300": {
+   "head_sha": "bc4e4aeb44779f16137b91579b769ecb81756269",
+   "url": "https://github.com/cainstudio/cain-42-early-rsi-e129-e300.git",
+   "branch": "main"
+  },
+  "cain-42-sia-discovery-science": {
+   "head_sha": "d29d4ad44e1665ab143f17281f130013822fc499",
+   "url": "https://github.com/cainstudio/cain-42-sia-discovery-science.git",
+   "branch": "main"
+  },
+  "cain-42-superorganism-quorum-laws": {
+   "head_sha": "b52b004efcfd9b425a61f31e1a0935ddc58c2a69",
+   "url": "https://github.com/cainstudio/cain-42-superorganism-quorum-laws.git",
+   "branch": "main"
+  },
+  "cain-42-omega-seal-and-pbft-anchoring": {
+   "head_sha": "3b57b2af71ab198a589952f5012dfc8a084c07ba",
+   "url": "https://github.com/cainstudio/cain-42-omega-seal-and-pbft-anchoring.git",
+   "branch": "main"
+  },
+  "cain-42-inheritance-organisms": {
+   "head_sha": "cee3e5f3ec2a28fff45fd04cd704de2ff2af47cc",
+   "url": "https://github.com/cainstudio/cain-42-inheritance-organisms.git",
+   "branch": "main"
   }
  },
  "repositories": [
@@ -29,9 +54,9 @@
    "repo": "cain-42-verifier-kits",
    "status": "PASS",
    "exit_code": 0,
-   "seconds": 0.15,
+   "seconds": 0.3,
    "profile": "full",
-   "seed": "audit-3min-full",
+   "seed": "audit-today",
    "counts": {
     "bundles": 0,
     "pass": 0,
@@ -50,9 +75,9 @@
    "repo": "cain-42-governed-shared-memory",
    "status": "PASS",
    "exit_code": 0,
-   "seconds": 33.07,
+   "seconds": 34.72,
    "profile": "full",
-   "seed": "audit-3min-full",
+   "seed": "audit-today",
    "counts": {
     "bundles": 64,
     "pass": 64,
@@ -64,7 +89,112 @@
    "reference_status": "PASS",
    "reference_bundles": 64,
    "compared_bundles": 64,
-   "unreferenced_count": null,
+   "unreferenced_count": 0,
+   "reference_disagreements": 0
+  },
+  {
+   "repo": "cain-42-early-rsi-e129-e300",
+   "status": "BLOCKED",
+   "exit_code": 2,
+   "seconds": 132.74,
+   "profile": "full",
+   "seed": "audit-today",
+   "counts": {
+    "bundles": 147,
+    "pass": 144,
+    "partial": 0,
+    "fail": 2,
+    "blocked": 1,
+    "unsupported": 0
+   },
+   "reference_status": "PASS",
+   "reference_bundles": 147,
+   "compared_bundles": 147,
+   "unreferenced_count": 0,
+   "reference_disagreements": 0
+  },
+  {
+   "repo": "cain-42-sia-discovery-science",
+   "status": "BLOCKED",
+   "exit_code": 2,
+   "seconds": 177.87,
+   "profile": "full",
+   "seed": "audit-today",
+   "counts": {
+    "bundles": 78,
+    "pass": 76,
+    "partial": 0,
+    "fail": 0,
+    "blocked": 2,
+    "unsupported": 0
+   },
+   "reference_status": "PASS",
+   "reference_bundles": 78,
+   "compared_bundles": 78,
+   "unreferenced_count": 0,
+   "reference_disagreements": 0
+  },
+  {
+   "repo": "cain-42-superorganism-quorum-laws",
+   "status": "BLOCKED",
+   "exit_code": 2,
+   "seconds": 278.27,
+   "profile": "full",
+   "seed": "audit-today",
+   "counts": {
+    "bundles": 344,
+    "pass": 338,
+    "partial": 0,
+    "fail": 1,
+    "blocked": 5,
+    "unsupported": 0
+   },
+   "reference_status": "PARTIAL",
+   "reference_bundles": 119,
+   "compared_bundles": 119,
+   "unreferenced_count": 225,
+   "reference_disagreements": 0
+  },
+  {
+   "repo": "cain-42-omega-seal-and-pbft-anchoring",
+   "status": "PARTIAL",
+   "exit_code": 0,
+   "seconds": 56.61,
+   "profile": "full",
+   "seed": "audit-today",
+   "counts": {
+    "bundles": 52,
+    "pass": 50,
+    "partial": 0,
+    "fail": 2,
+    "blocked": 0,
+    "unsupported": 0
+   },
+   "reference_status": "PASS",
+   "reference_bundles": 52,
+   "compared_bundles": 52,
+   "unreferenced_count": 0,
+   "reference_disagreements": 0
+  },
+  {
+   "repo": "cain-42-inheritance-organisms",
+   "status": "BLOCKED",
+   "exit_code": 2,
+   "seconds": 237.75,
+   "profile": "full",
+   "seed": "audit-today",
+   "counts": {
+    "bundles": 89,
+    "pass": 86,
+    "partial": 0,
+    "fail": 0,
+    "blocked": 3,
+    "unsupported": 0
+   },
+   "reference_status": "PASS",
+   "reference_bundles": 89,
+   "compared_bundles": 89,
+   "unreferenced_count": 0,
    "reference_disagreements": 0
   }
  ],
@@ -84,7 +214,7 @@
   "original_unchanged": true
  },
  "verdicts": {
-  "cryptographic_integrity": "PASS",
+  "cryptographic_integrity": "FAIL/BLOCKED",
   "tamper_resistance": "PASS",
   "experimental_reproducibility": "SEE PER-REPO FULL PROFILE",
   "scientific_validity": "NOT ESTABLISHED",

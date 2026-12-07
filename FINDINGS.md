@@ -143,6 +143,28 @@ does not vendor the engine to make the check green.
 **Fix.** Separate verdicts for cryptographic integrity, experimental reproducibility, scientific validity, and
 independent replication. No combined badge.
 
+## F14 — Four "standalone" verifiers are coupled to the vendor host
+
+**Observed.** The CI run of 2026-12-07T10:41:14Z (clean GitHub runner, Python 3.12) returned 60 PASS and 4 FAIL
+against `cain-42-governed-shared-memory`. The four verifiers fail for environmental reasons, not hash mismatches:
+
+| Bundle | Hard-coded dependency | CI error |
+|---|---|---|
+| `clr-continual-governed-memory-2026-11-29` | `/app/data/traffic/traffic.db` | `sqlite3.OperationalError: unable to open database file` |
+| `real-precision-repair-2026-11-29` | `/root/.cain-rsp/corpus`, `/usr/local/lib/python3.14/dist-packages/sklearn` | `PermissionError: /root/.cain-rsp/corpus` |
+| `real-memory-multi-agent-2026-11-29` | `/usr/local/lib/python3.14/dist-packages/sklearn` | import/path failure |
+| `real-workload-sklearn-secret-scan-2026-11-29` | `/usr/local/lib/python3.14/dist-packages/sklearn` | import/path failure |
+
+On the vendor host (Python 3.14, `/app` and `/root/.cain-rsp` present) all four pass. That is exactly the
+vendor-environment bias an independent reviewer must not inherit: the 64/64 claim is host-specific.
+
+**Fix (classification, not evidence rewrite).** `tools/verify_all_v2.py` now detects a missing absolute host path
+in a verifier before running it and reports `BLOCKED:host_dependency`, never `FAIL` and never `PASS`. The sealed
+bundle files are unchanged. The status page and README now state 60 PASS + 4 BLOCKED on a clean host.
+
+**What would actually fix it.** Publish the source data the verifier consumes (or accept a hash of it), or rewrite
+the verifier to read only files inside the bundle. Until then these four are `NOT INDEPENDENTLY VERIFIABLE`.
+
 ## What was not fixed
 
 - Independent key attestation.
@@ -155,7 +177,7 @@ independent replication. No combined badge.
 Those require a different legal entity, a different reviewer, or information the vendor has withheld. They are
 reported as open blockers, not papered over.
 
-## F7 — A fully self-consistent forged record is accepted by the record-level verifier
+## F15 — A fully self-consistent forged record is accepted by the record-level verifier
 
 **Observed.** The deep audit (`ksr-deep-audit/adversarial/tamper_suite.py`, test T6) modified the KSR-83 raw
 curves, recomputed every affected statistic, updated the report verdict, rewrote `MANIFEST.sha256` and

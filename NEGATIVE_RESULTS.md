@@ -3,7 +3,10 @@
 A review kit that only shows wins is not a review kit. These findings are part of the public record and must remain
 visible.
 
-## KSR-83 (sealed record, `OMEGA-000002016`)
+## KSR-83 (record published; official seal `OMEGA-000002051` **DENIED**)
+
+The earlier label `OMEGA-000002016` was never issued for KSR-83 (it belongs to KSR-46). The official
+record is a signed denial at the `verifier` stage, not an approval.
 
 | Objective | Published verdict |
 |---|---|

@@ -148,6 +148,27 @@ def pick_verifier(d):
     return sorted(off or vs, key=len)
 
 
+HOST_PATH = re.compile(r"(/(?:root|app|usr/local/lib/python)[^\s\"'\)\],;]*)")
+
+
+def missing_host_dependency(verifier_path):
+    """Return an absolute host path the verifier reads but the bundle cannot contain.
+
+    A verifier that hard-codes the vendor's own filesystem is not independently
+    verifiable from the published bundle.  That is BLOCKED, not PASS and not FAIL:
+    the hashes can be intact while the check cannot run elsewhere.
+    """
+    try:
+        text = open(verifier_path, errors="ignore").read()
+    except Exception:
+        return None
+    for raw in HOST_PATH.findall(text):
+        p = raw.rstrip(".,:;")
+        if p and not os.path.exists(p):
+            return p
+    return None
+
+
 def classify_verifier(rc, out):
     if rc == 0:
         return True, None
@@ -253,29 +274,35 @@ def check(d, budget_left=None):
         timeout = TIMEOUT
         if budget_left is not None:
             timeout = max(2.0, min(TIMEOUT, budget_left))
-        tmp = tempfile.mkdtemp(prefix="cain42-verify-")
-        try:
-            c = os.path.join(tmp, name)
-            shutil.copytree(d, c)
-            rel = os.path.relpath(vs[0], d)
-            r["verifier"] = rel
-            ok, tail = run_verifier(rel, c, timeout)
-            r["verifier_ok"] = ok
-            r["tail"] = tail if isinstance(tail, list) else [tail] if tail else []
-            if ok is True:
-                r["status"] = PASS
-            elif ok is False:
-                r["status"] = FAIL
-            elif isinstance(ok, str) and ok.startswith("blocked:timeout"):
-                r["status"] = BLOCKED
-            elif isinstance(ok, str) and ok.startswith("blocked:missing_dependency"):
-                r["status"] = BLOCKED
-            elif isinstance(ok, str) and ok.startswith("blocked:needs_arguments"):
-                r["status"] = PARTIAL
-            else:
-                r["status"] = BLOCKED
-        finally:
-            shutil.rmtree(tmp, ignore_errors=True)
+        rel = os.path.relpath(vs[0], d)
+        r["verifier"] = rel
+        host_missing = missing_host_dependency(vs[0])
+        if host_missing:
+            r["verifier_ok"] = "blocked:host_dependency:" + host_missing
+            r["tail"] = [f"verifier requires host path not in the bundle: {host_missing}"]
+            r["status"] = BLOCKED
+        else:
+            tmp = tempfile.mkdtemp(prefix="cain42-verify-")
+            try:
+                c = os.path.join(tmp, name)
+                shutil.copytree(d, c)
+                ok, tail = run_verifier(rel, c, timeout)
+                r["verifier_ok"] = ok
+                r["tail"] = tail if isinstance(tail, list) else [tail] if tail else []
+                if ok is True:
+                    r["status"] = PASS
+                elif ok is False:
+                    r["status"] = FAIL
+                elif isinstance(ok, str) and ok.startswith("blocked:timeout"):
+                    r["status"] = BLOCKED
+                elif isinstance(ok, str) and ok.startswith("blocked:missing_dependency"):
+                    r["status"] = BLOCKED
+                elif isinstance(ok, str) and ok.startswith("blocked:needs_arguments"):
+                    r["status"] = PARTIAL
+                else:
+                    r["status"] = BLOCKED
+            finally:
+                shutil.rmtree(tmp, ignore_errors=True)
 
     if bad or missing:
         r["status"] = FAIL

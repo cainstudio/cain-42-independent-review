@@ -39,7 +39,7 @@ jobs:
       - name: Assert A-O tamper suite rejected every attack
         run: |
           python - <<'PY'
-          import glob, json, sys
+          import glob, json, os, sys
           dirs = sorted(d for d in glob.glob("results/*") if os.path.exists(d + "/TAMPER_TEST_RESULTS.json"))
           if not dirs:
               print("no results directory"); sys.exit(1)

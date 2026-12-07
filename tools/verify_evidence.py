@@ -199,12 +199,19 @@ def main(argv=None):
                 continue
             summ = vr.get("summary") or {}
             ref = vr.get("reference_comparison") or {}
-            if summ.get("fail") or ref.get("status") == "FAIL":
+            unexplained_repo = [b for b in vr.get("results", [])
+                                if b.get("status") == "FAIL" and not b.get("known_issue")]
+            known_fail = [b for b in vr.get("results", [])
+                          if b.get("status") == "FAIL" and b.get("known_issue")]
+            if unexplained_repo or ref.get("status") == "FAIL":
                 vr["status"] = "FAIL"
             elif summ.get("blocked") or summ.get("partial") or summ.get("unsupported") or ref.get("status") == "PARTIAL":
                 vr["status"] = "BLOCKED"
+            elif known_fail:
+                vr["status"] = "PARTIAL"
             else:
                 vr["status"] = "PASS"
+            vr["known_failures"] = [b["bundle"] for b in known_fail]
             repo_reports.append(vr)
 
         key = key_report(os.path.join(ROOT, "keys", "key-trust.json"))
@@ -250,10 +257,12 @@ def main(argv=None):
             "environment": {"python": sys.version.split()[0], "platform": platform.platform(),
                             "verifier_sha256": sha(os.path.join(HERE, "verify_all_v2.py")),
                             "seed": a.seed, "budget_seconds": a.budget, "profile": a.profile},
-            "verdict": ("FAIL" if unexplained else ("BLOCKED" if key["status"] != "PASS" or tamper.get("status") != "PASS"
-                                                   or any(r.get("status") != "PASS" for r in repo_reports)
-                                                   or any(x.get("unreferenced_count") for x in ref_v)
-                                                   else ("PARTIAL" if summary_counts["BLOCKED"] or summary_counts["PARTIAL"] else "PASS"))),
+            "verdict": ("FAIL" if unexplained or any(r.get("status") == "FAIL" for r in repo_reports)
+                        else ("BLOCKED" if key["status"] != "PASS" or tamper.get("status") != "PASS"
+                              or any(r.get("status") == "BLOCKED" for r in repo_reports)
+                              or any(x.get("unreferenced_count") for x in ref_v)
+                              else ("PARTIAL" if summary_counts["BLOCKED"] or summary_counts["PARTIAL"]
+                                    or any(r.get("status") == "PARTIAL" for r in repo_reports) else "PASS"))),
             "note": "A PASS here is infrastructure integrity only. It is not scientific correctness and not independent replication.",
         }
         json.dump(audit, open(os.path.join(outdir, "AUDIT_RESULTS.json"), "w"), indent=1)

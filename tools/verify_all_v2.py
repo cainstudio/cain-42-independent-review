@@ -243,6 +243,29 @@ def check(d, budget_left=None):
               "hash_mismatch": bad, "missing": missing, "unexpected_files": unexpected})
 
     vs = pick_verifier(d)
+    # Deterministic portability pre-check: a verifier that hard-codes the author's
+    # Python 3.14 site-packages, /app data tree, or root-only scratch path cannot
+    # run in a clean reviewer sandbox.  Report BLOCKED, never FAIL, never PASS.
+    if vs:
+        try:
+            src = open(vs[0], encoding="utf-8", errors="ignore").read()
+        except OSError:
+            src = ""
+        reasons = []
+        if "/usr/local/lib/python3.14" in src and sys.version_info[:2] != (3, 14):
+            reasons.append("hard-codes a Python 3.14 site-packages path")
+        if "/app/data" in src and not os.path.isdir("/app/data"):
+            reasons.append("hard-codes a non-existent /app/data path")
+        if "/root/.cain-" in src and hasattr(os, "geteuid") and os.geteuid() != 0:
+            reasons.append("hard-codes a root-only scratch path")
+        if reasons:
+            r["verifier"] = os.path.relpath(vs[0], d)
+            r["verifier_ok"] = "blocked:environment"
+            r["tail"] = ["; ".join(reasons)]
+            r["status"] = BLOCKED
+            r["seconds"] = round(time.time() - t0, 2)
+            r["pass"] = False
+            return r
     should_run = FULL or (TIMING.get(name, 0) <= 3.0)
     if not vs:
         r["verifier"] = None

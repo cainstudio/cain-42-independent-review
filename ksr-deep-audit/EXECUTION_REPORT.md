@@ -2,8 +2,8 @@
 
 **Status line:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
-**Executed:** 2026-12-07 · **Package commits:** main repository `ae90e3876`,
-standalone review repository `7beae83`.
+**Executed:** 2026-12-07 · **Package commits:** main repository `fb650aa63`,
+standalone review repository `fa1c421`.
 
 This report records what was actually run for this package. It is not a
 scientific result and it is not an external review.
@@ -19,6 +19,7 @@ scientific result and it is not an external review.
 | Independent re-analysis, KSR-83 contrasts | all means and p-values match | 100% | Arithmetic reproduces |
 | Independent re-analysis, KSR-92 contrasts | all means, p-values and decision classes match | 100% | Arithmetic reproduces |
 | Full chain verification | 24/24 required checks | 100% | Infrastructure |
+| Clean-environment clone + setup (standalone repo) | exit 0, 24/24 | 100% | Fresh `git clone --depth 1`, no cached files |
 | Partial tamper detection | 4/4 rejected | 100% | Byte flip, delete, manifest rewrite, Merkle rewrite |
 | Fully self-consistent forgery | accepted | — | **Documented structural limit** |
 | Contamination heuristic | 7/7 checks | 100% | Heuristic only; not a proof |

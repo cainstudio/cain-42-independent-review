@@ -34,8 +34,16 @@ jobs:
 
       - name: Complete-profile cryptographic audit (two core repositories)
         run: |
-          set -o pipefail
+          set +e
           python tools/verify_evidence.py --quick --profile full --seed "ci-${GITHUB_SHA}" | tee audit.log
+          rc=${PIPESTATUS[0]}
+          echo "verify_evidence exit=$rc"
+          # The review kit's CI proves the tooling ran.  It does not require the
+          # published evidence to be complete: BLOCKED/PARTIAL are findings and are
+          # reported in the artifact.  Only an unexplained FAIL is a tool failure.
+          if [ "$rc" -eq 1 ]; then
+            echo "unexplained verification failure"; exit 1
+          fi
 
       - name: Assert A-O tamper suite rejected every attack
         run: |

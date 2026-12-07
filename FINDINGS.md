@@ -3,6 +3,23 @@
 These are findings from the 2026-12-07 execution against public `github.com/cainstudio` repositories. They are
 infrastructure findings. None of them is a scientific result.
 
+## F0 — A reported "network blocked" result was not reproducible here
+
+One audit attempt reported DNS failure for `github.com` and `cainstudio.online` and therefore returned
+`INCONCLUSIVE`. In this execution environment (2026-12-07, same day) the endpoints returned HTTP 200 and all seven
+repositories shallow-cloned successfully:
+
+```text
+github.com/cainstudio            200
+cainstudio.online/keystone/public-key        200
+cainstudio.online/.well-known/cain-keys.json 200
+7/7 shallow clones succeeded in 8 s
+```
+
+Both statements can be true in different environments. The correct conclusion is **"that reviewer's environment
+was blocked"**, not "CAIN's evidence fails verification". A network failure is a `BLOCKED` result, not a `FAIL` and
+not a `PASS`. Preserve the exact error and environment in any report.
+
 ## F1 — The quick profile reported 31 "unexplained failures" that were not evidence failures
 
 **Observed.** Running the shipped `verify_all.py` in its default 60-second profile against six repositories

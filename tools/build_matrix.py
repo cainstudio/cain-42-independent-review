@@ -14,7 +14,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def main(argv):
-    run_dir = argv[1] if len(argv) > 1 else sorted(glob.glob(os.path.join(ROOT, "results", "*")))[-1]
+    runs = [d for d in glob.glob(os.path.join(ROOT, "results", "*")) if os.path.exists(os.path.join(d, "AUDIT_RESULTS.json"))]
+    run_dir = argv[1] if len(argv) > 1 else sorted(runs)[-1]
     audit = json.load(open(os.path.join(run_dir, "AUDIT_RESULTS.json")))
     key = audit.get("key_trust", {})
     tamper = audit.get("tamper", {})

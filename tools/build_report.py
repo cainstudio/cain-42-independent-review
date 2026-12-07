@@ -15,7 +15,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def main(argv):
-    run_dir = argv[1] if len(argv) > 1 else sorted(glob.glob(os.path.join(ROOT, "results", "*")))[-1]
+    runs = [d for d in glob.glob(os.path.join(ROOT, "results", "*")) if os.path.exists(os.path.join(d, "AUDIT_RESULTS.json"))]
+    run_dir = argv[1] if len(argv) > 1 else sorted(runs)[-1]
     a = json.load(open(os.path.join(run_dir, "AUDIT_RESULTS.json")))
     env = a.get("environment", {})
     key = a.get("key_trust", {})
@@ -106,6 +107,21 @@ def main(argv):
         "a slow verifier was not run in the chosen profile. Neither is a pass. The complete profile runs every "
         "verifier and removes the `PARTIAL` class for the repositories it covers.")
     add("")
+    kpath = os.path.join(ROOT, "results", "ksr83", "STATISTICAL_RECOMPUTATION.json")
+    if os.path.exists(kpath):
+        k = json.load(open(kpath))
+        add("## KSR-83 statistical recomputation (from public raw records)")
+        add("")
+        add(f"- Input: `{k.get('data')}`; {k.get('seeds')} seeds x {k.get('arms')} arms.")
+        add("- Code: `tools/recompute_ksr83.py`; output: `results/ksr83/STATISTICAL_RECOMPUTATION.json`.")
+        add("")
+        add("| Contrast vs FULL | Published | Recomputed | p |")
+        add("|---|---|---|---|")
+        for c in k.get("headline_checks", []):
+            add(f"| vs {c['arm']} | {c['published_diff']} | {c['recomputed_diff']} | {c['recomputed_p']:.3g} |")
+        add("")
+        add("Recomputed interpretation: " + k.get("interpretation", {}).get("note", ""))
+        add("")
     add("## Scope and limitations")
     add("")
     add("- Engine source is withheld. Engine correctness is `NOT TESTABLE`.")

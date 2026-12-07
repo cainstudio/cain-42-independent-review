@@ -40,7 +40,7 @@ jobs:
         run: |
           python - <<'PY'
           import glob, json, sys
-          dirs = sorted(glob.glob("results/*"))
+          dirs = sorted(d for d in glob.glob("results/*") if os.path.exists(d + "/TAMPER_TEST_RESULTS.json"))
           if not dirs:
               print("no results directory"); sys.exit(1)
           t = json.load(open(dirs[-1] + "/TAMPER_TEST_RESULTS.json"))

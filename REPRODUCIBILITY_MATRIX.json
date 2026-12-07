@@ -1,0 +1,94 @@
+{
+ "schema": "cain42.reproducibility_matrix.v1",
+ "generated_at": "2026-12-07T09:25:02Z",
+ "run_dir": "results/20261207T092425Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "verdict": "PASS",
+ "environment": {
+  "python": "3.14.4",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "verifier_sha256": "15897eb39d01ca9f22208de85490f1df3dde914f5312babbd6828b768fa94bc5",
+  "seed": "audit-3min-full",
+  "budget_seconds": 60,
+  "profile": "full"
+ },
+ "clones": {
+  "cain-42-verifier-kits": {
+   "head_sha": "4f9196a0ce4f080ea4f59a87f39e6d829b65eed1",
+   "url": "https://github.com/cainstudio/cain-42-verifier-kits.git",
+   "branch": "main"
+  },
+  "cain-42-governed-shared-memory": {
+   "head_sha": "8d687cc006283c8e7d11830129a154cb1cd23647",
+   "url": "https://github.com/cainstudio/cain-42-governed-shared-memory.git",
+   "branch": "main"
+  }
+ },
+ "repositories": [
+  {
+   "repo": "cain-42-verifier-kits",
+   "status": "PASS",
+   "exit_code": 0,
+   "seconds": 0.15,
+   "profile": "full",
+   "seed": "audit-3min-full",
+   "counts": {
+    "bundles": 0,
+    "pass": 0,
+    "partial": 0,
+    "fail": 0,
+    "blocked": 0,
+    "unsupported": 0
+   },
+   "reference_status": "UNSUPPORTED",
+   "reference_bundles": null,
+   "compared_bundles": null,
+   "unreferenced_count": null,
+   "reference_disagreements": 0
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "status": "PASS",
+   "exit_code": 0,
+   "seconds": 33.07,
+   "profile": "full",
+   "seed": "audit-3min-full",
+   "counts": {
+    "bundles": 64,
+    "pass": 64,
+    "partial": 0,
+    "fail": 0,
+    "blocked": 0,
+    "unsupported": 0
+   },
+   "reference_status": "PASS",
+   "reference_bundles": 64,
+   "compared_bundles": 64,
+   "unreferenced_count": null,
+   "reference_disagreements": 0
+  }
+ ],
+ "key_trust": {
+  "status": "PASS",
+  "trust_issues": [],
+  "issuer_status": "PASS",
+  "bootstrap": "The verifier trusts the public keys in this file because a human pinned them out of band. Fetching the same keys from cainstudio.online only proves the issuer still serves them; it does not create independent trust. No third party has attested these keys."
+ },
+ "tamper": {
+  "status": "PASS",
+  "attacks": 15,
+  "rejected": 15,
+  "not_rejected": [],
+  "bundle": "e380m-shared-memory-2026-11-26",
+  "seal": "ace-autonomous-cognitive-evolution-2026-11-29.json",
+  "original_unchanged": true
+ },
+ "verdicts": {
+  "cryptographic_integrity": "PASS",
+  "tamper_resistance": "PASS",
+  "experimental_reproducibility": "SEE PER-REPO FULL PROFILE",
+  "scientific_validity": "NOT ESTABLISHED",
+  "independent_replication": "NOT ESTABLISHED (0 external reproductions)"
+ },
+ "note": "A PASS is record-level integrity only. It is not scientific correctness and not independent replication."
+}

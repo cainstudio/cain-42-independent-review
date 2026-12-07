@@ -141,6 +141,9 @@ HELPERS = re.compile(r"^verify_(qaas_receipt|pbft_qc_bundle|dag_bundle)\.py$")
 
 def pick_verifier(d):
     vs = [v for v in glob.glob(os.path.join(d, "verify*.py")) if not HELPERS.match(os.path.basename(v))]
+    # Some bundles keep the standalone verifier in offline_verifier/.
+    vs += [v for v in glob.glob(os.path.join(d, "offline_verifier", "verify*.py"))
+           if not HELPERS.match(os.path.basename(v))]
     off = [v for v in vs if "offline" in os.path.basename(v)]
     return sorted(off or vs, key=len)
 
@@ -156,11 +159,11 @@ def classify_verifier(rc, out):
     return False, None
 
 
-def run_verifier(vs, c, timeout):
+def run_verifier(vs_rel, c, timeout):
     out = ""
     for args in ([c], []):
         try:
-            p = subprocess.run([sys.executable, "-I", os.path.join(c, os.path.basename(vs)), *args],
+            p = subprocess.run([sys.executable, "-I", os.path.join(c, vs_rel), *args],
                                cwd=c, capture_output=True, text=True, timeout=timeout)
         except subprocess.TimeoutExpired:
             return "blocked:timeout", f"timeout after {timeout:.1f}s"
@@ -254,8 +257,9 @@ def check(d, budget_left=None):
         try:
             c = os.path.join(tmp, name)
             shutil.copytree(d, c)
-            r["verifier"] = os.path.basename(vs[0])
-            ok, tail = run_verifier(vs[0], c, timeout)
+            rel = os.path.relpath(vs[0], d)
+            r["verifier"] = rel
+            ok, tail = run_verifier(rel, c, timeout)
             r["verifier_ok"] = ok
             r["tail"] = tail if isinstance(tail, list) else [tail] if tail else []
             if ok is True:

@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.independent_review.contamination_scan.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "scope": "published records only; heuristic, not a proof",
+ "checks": [
+  {
+   "check": "ksr83_calibration_confirmatory_disjoint",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "ksr83_train_transfer_disjoint",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "ksr92_train_heldout_disjoint",
+   "ok": true,
+   "detail": "Q5L"
+  },
+  {
+   "check": "ksr92_unique_arm_seed_keys",
+   "ok": true,
+   "detail": "0 duplicates"
+  },
+  {
+   "check": "ksr92_every_arm_has_every_seed",
+   "ok": true,
+   "detail": "13 arms x 20 seeds"
+  },
+  {
+   "check": "ksr92_heldout_names_not_in_train_family",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "ksr92_no_exact_duplicate_heldout_identifiers",
+   "ok": true,
+   "detail": "0 duplicates"
+  }
+ ],
+ "findings": [],
+ "limitations": [
+  "The generator itself is not independently specified.",
+  "A clean scan cannot prove that the system never saw the held-out tasks.",
+  "Near-duplicate detection requires the original development log, which is not public.",
+  "This scan does not inspect the engine source."
+ ]
+}

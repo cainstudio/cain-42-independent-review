@@ -38,6 +38,35 @@ From a clean temporary directory, against public `github.com/cainstudio` reposit
 Raw results are in `results/`. The full seven-repository run is recorded there; if a result is missing, it is
 because the command did not finish, and that is reported as `BLOCKED`, not as success.
 
+## Deep KSR-83 / KSR-92 re-analysis (`ksr-deep-audit/`)
+
+A second, self-contained audit layer vendors the complete published KSR-83 and KSR-92 records and re-analyses
+them with a separate statistics implementation. It adds:
+
+- an independent recomputation of **every** KSR-83 and KSR-92 contrast (t, p, 95% CI, bootstrap CI, exact
+  sign-flip where n ≤ 16, Holm correction, decision class);
+- a Phase 3 factorial coverage report: 9 of 10 RSI cells are present or approximate, `SINGLE-GENERATION` is
+  missing;
+- a tamper suite that demonstrates a **fully self-consistent forgery is accepted** by the record-level verifier
+  (`T6`); this is a structural limit, not a bug;
+- a contamination/leakage heuristic;
+- a known-ground-truth calibration of the statistics (type-I error, family-wise error, optional-stopping
+  inflation, power).
+
+Run it independently:
+
+```bash
+cd ksr-deep-audit
+./setup.sh
+```
+
+Key result: the published contrasts reproduce numerically, but the scientific conclusion does not upgrade.
+Second-order meta-improvement and generational compounding remain **not demonstrated**; KSR-83's measured
+late−early slope is **−0.225**.
+
+See `ksr-deep-audit/STATUS.md`, `ksr-deep-audit/analysis/REANALYSIS_RESULTS.json` and
+`ksr-deep-audit/docs/CLAIM_CHALLENGE_REGISTER.md`.
+
 ## Quick start
 
 ```bash

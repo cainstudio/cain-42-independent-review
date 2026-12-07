@@ -48,3 +48,23 @@
 4. Engine source remains withheld, so engine correctness is untestable publicly.
 5. Cross-domain transfer results conflict across public studies (KSR-83 vs E383).
 6. No external security audit has been commissioned.
+
+## Deep KSR-83 / KSR-92 re-analysis (2026-12-07)
+
+`ksr-deep-audit/` vendors the complete KSR-83 and KSR-92 published records and re-analyses them with a second,
+independent statistics implementation.
+
+| Check | Result |
+|---|---|
+| KSR-83 vendor verifier (manifest, Merkle, prereg, contrasts) | 22/22 |
+| KSR-92 vendor verifier | 15/15 |
+| Every KSR-83 contrast recomputed | means and p reproduce |
+| Every KSR-92 contrast recomputed | means, p and decision class reproduce |
+| Phase 3 factorial coverage | 9/10 present or approximate; `SINGLE-GENERATION` missing |
+| Tamper detection (byte flip, delete, manifest rewrite, Merkle rewrite) | 4/4 rejected |
+| Fully self-consistent forgery | **ACCEPTED** — structural limit, documented |
+| Statistics calibration | type-I 0.04875; uncorrected 7-test FWER 0.3075; Holm 0.047; optional-stopping 0.248 |
+
+The science state does not change: first-order inheritance is supported but preliminary; second-order
+meta-improvement and compounding are not demonstrated; AGI and Level E are not established. External reviewers: 0.
+External replications: 0.

@@ -1,0 +1,524 @@
+{
+ "schema": "cain42.independent_review.phase3_factorial.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "design_note": "Reuse-only analysis. No new CAIN experiment was run. Cells marked MISSING are requirements for a preregistered external replication, not results to be invented.",
+ "factorial": [
+  {
+   "cell": "RESET",
+   "definition": "Re-initialise the improvement mechanism every generation.",
+   "available_arms": {
+    "ksr83": "RESET_META",
+    "ksr92": "RESET_DISCOVERY"
+   },
+   "status": "PRESENT"
+  },
+  {
+   "cell": "RANDOM",
+   "definition": "Random change at the same budget.",
+   "available_arms": {
+    "ksr83": "RANDOM_META_CHANGE",
+    "ksr92": "RANDOM_SHARED_MODEL"
+   },
+   "status": "PRESENT"
+  },
+  {
+   "cell": "FROZEN",
+   "definition": "Frozen predecessor procedure; no adaptation.",
+   "available_arms": {
+    "ksr83": "META_FROZEN_BEST",
+    "ksr92": "FROZEN_DISCOVERY"
+   },
+   "status": "PRESENT"
+  },
+  {
+   "cell": "ADAPTIVE",
+   "definition": "Adapt within a generation (selection / local search).",
+   "available_arms": {
+    "ksr83": "FULL_RECURSIVE_META (within-gen component only; not isolated)",
+    "ksr92": "TASK_SPECIFIC_FIT (approximation)"
+   },
+   "status": "APPROXIMATE"
+  },
+  {
+   "cell": "INHERITANCE",
+   "definition": "Carry the learned mechanism to the next generation.",
+   "available_arms": {
+    "ksr83": "FULL_RECURSIVE_META vs NO_INHERITANCE",
+    "ksr92": "FULL_RECURSIVE_DISCOVERY vs NO_SHARING"
+   },
+   "status": "PRESENT"
+  },
+  {
+   "cell": "NO-META",
+   "definition": "Object-level learning with the meta-policy disabled.",
+   "available_arms": {
+    "ksr83": "NO_DIAGNOSIS / SHUFFLED_FAILURE_MEMORY (partial)",
+    "ksr92": "NO_LATENT_MAPPING (partial)"
+   },
+   "status": "APPROXIMATE"
+  },
+  {
+   "cell": "NO-TRANSFER",
+   "definition": "Learn but forbid cross-task / cross-domain transfer.",
+   "available_arms": {
+    "ksr83": "not implemented as a separate arm",
+    "ksr92": "TASK_SPECIFIC_FIT (approximation; not a transfer block)"
+   },
+   "status": "APPROXIMATE"
+  },
+  {
+   "cell": "SINGLE-GENERATION",
+   "definition": "One generation only, same total compute.",
+   "available_arms": {
+    "ksr83": "not run",
+    "ksr92": "not run"
+   },
+   "status": "MISSING"
+  },
+  {
+   "cell": "MULTIGENERATIONAL",
+   "definition": "Several generations with an inherited mechanism.",
+   "available_arms": {
+    "ksr83": "FULL 0-5",
+    "ksr92": "FULL 0-9"
+   },
+   "status": "PRESENT"
+  },
+  {
+   "cell": "RECURSIVE-META-IMPROVEMENT",
+   "definition": "The improvement mechanism itself improves.",
+   "available_arms": {
+    "ksr83": "BLOCKED (G0a headroom 0.0069 < 0.10)",
+    "ksr92": "H8 FULL vs FROZEN_DISCOVERY"
+   },
+   "status": "PRESENT"
+  }
+ ],
+ "ksr83_generation_contrasts": {
+  "COMPUTE_2X_NONRECURSIVE": {
+   "mean_late_minus_early": -0.1449652777777778,
+   "sd": 0.11099168929515668,
+   "ci95_t": [
+    -0.20410857420504602,
+    -0.08582198135050956
+   ],
+   "p_two_sided_vs_zero": 0.00010285039455214553,
+   "curve_mean": [
+    0.9166666666666667,
+    0.6067708333333334,
+    0.5416666666666667,
+    0.5703125,
+    0.5338541666666666,
+    0.5260416666666667
+   ],
+   "vs_full_delta_test": {
+    "n": 16,
+    "mean_diff": 0.0017361111111111396,
+    "sd_diff": 0.1045363809315762,
+    "se": 0.02613409523289405,
+    "t": 0.06643088638193828,
+    "df": 15,
+    "p_two_sided": 0.9479121280838163,
+    "dz": 0.01660772159548457
+   }
+  },
+  "FULL_RECURSIVE_META": {
+   "mean_late_minus_early": -0.14322916666666663,
+   "sd": 0.11461138826019883,
+   "ci95_t": [
+    -0.20430126452246045,
+    -0.08215706881087283
+   ],
+   "p_two_sided_vs_zero": 0.0001587455600618535,
+   "curve_mean": [
+    0.8203125,
+    0.5130208333333333,
+    0.46875,
+    0.48958333333333337,
+    0.45052083333333337,
+    0.43229166666666674
+   ]
+  },
+  "HUMAN_DESIGNED_META": {
+   "mean_late_minus_early": -0.1814236111111111,
+   "sd": 0.10448639203934251,
+   "ci95_t": [
+    -0.23710047931847025,
+    -0.12574674290375196
+   ],
+   "p_two_sided_vs_zero": 4.689903718134093e-06,
+   "curve_mean": [
+    0.8697916666666666,
+    0.5833333333333334,
+    0.48697916666666663,
+    0.5,
+    0.4635416666666667,
+    0.43229166666666663
+   ]
+  },
+  "META_FROZEN_BEST": {
+   "mean_late_minus_early": -0.1605902777777778,
+   "sd": 0.11860913238873401,
+   "ci95_t": [
+    -0.22379262311007925,
+    -0.09738793244547635
+   ],
+   "p_two_sided_vs_zero": 7.152533680930934e-05,
+   "curve_mean": [
+    0.8697916666666666,
+    0.5625,
+    0.4921875,
+    0.5182291666666667,
+    0.48697916666666663,
+    0.4375
+   ],
+   "vs_full_delta_test": {
+    "n": 16,
+    "mean_diff": 0.017361111111111147,
+    "sd_diff": 0.09330742585756298,
+    "se": 0.023326856464390745,
+    "t": 0.7442542092036055,
+    "df": 15,
+    "p_two_sided": 0.4682226589570816,
+    "dz": 0.18606355230090138
+   }
+  },
+  "META_FROZEN_DEFAULT": {
+   "mean_late_minus_early": -0.1605902777777778,
+   "sd": 0.11860913238873401,
+   "ci95_t": [
+    -0.22379262311007925,
+    -0.09738793244547635
+   ],
+   "p_two_sided_vs_zero": 7.152533680930934e-05,
+   "curve_mean": [
+    0.8697916666666666,
+    0.5625,
+    0.4921875,
+    0.5182291666666667,
+    0.48697916666666663,
+    0.4375
+   ]
+  },
+  "NO_DIAGNOSIS": {
+   "mean_late_minus_early": -0.05815972222222222,
+   "sd": 0.07474558185052034,
+   "ci95_t": [
+    -0.09798883133919528,
+    -0.01833061310524916
+   ],
+   "p_two_sided_vs_zero": 0.007134045043815979,
+   "curve_mean": [
+    0.10677083333333333,
+    0.03906250000000001,
+    0.041666666666666664,
+    0.0,
+    0.0026041666666666665,
+    0.010416666666666666
+   ]
+  },
+  "NO_INHERITANCE": {
+   "mean_late_minus_early": -0.3107638888888889,
+   "sd": 0.07571249360074464,
+   "ci95_t": [
+    -0.35110822890851495,
+    -0.27041954886926284
+   ],
+   "p_two_sided_vs_zero": 5.388367815531729e-11,
+   "curve_mean": [
+    0.8098958333333333,
+    0.1328125,
+    0.1484375,
+    0.07291666666666666,
+    0.04166666666666667,
+    0.04427083333333333
+   ],
+   "vs_full_delta_test": {
+    "n": 16,
+    "mean_diff": 0.16753472222222227,
+    "sd_diff": 0.11402078518731797,
+    "se": 0.02850519629682949,
+    "t": 5.877339713000202,
+    "df": 15,
+    "p_two_sided": 3.039152799034938e-05,
+    "dz": 1.4693349282500505
+   }
+  },
+  "RANDOM_META_CHANGE": {
+   "mean_late_minus_early": -0.16493055555555558,
+   "sd": 0.10379563550851878,
+   "ci95_t": [
+    -0.22023934558948557,
+    -0.10962176552162559
+   ],
+   "p_two_sided_vs_zero": 1.2900790294035807e-05,
+   "curve_mean": [
+    0.8255208333333333,
+    0.5026041666666667,
+    0.44791666666666663,
+    0.4453125,
+    0.43489583333333337,
+    0.4010416666666667
+   ],
+   "vs_full_delta_test": {
+    "n": 16,
+    "mean_diff": 0.02170138888888893,
+    "sd_diff": 0.16331260497721678,
+    "se": 0.040828151244304195,
+    "t": 0.5315300406093313,
+    "df": 15,
+    "p_two_sided": 0.6028348058424431,
+    "dz": 0.13288251015233282
+   }
+  },
+  "RESET_META": {
+   "mean_late_minus_early": -0.1519097222222222,
+   "sd": 0.12489385925755882,
+   "ci95_t": [
+    -0.21846096211165464,
+    -0.08535848233278978
+   ],
+   "p_two_sided_vs_zero": 0.00020584691384621494,
+   "curve_mean": [
+    0.78125,
+    0.48958333333333337,
+    0.421875,
+    0.4557291666666667,
+    0.40625,
+    0.375
+   ],
+   "vs_full_delta_test": {
+    "n": 16,
+    "mean_diff": 0.008680555555555566,
+    "sd_diff": 0.17099886590243132,
+    "se": 0.04274971647560783,
+    "t": 0.20305527781707103,
+    "df": 15,
+    "p_two_sided": 0.8418205859062295,
+    "dz": 0.05076381945426776
+   }
+  },
+  "SHUFFLED_FAILURE_MEMORY": {
+   "mean_late_minus_early": -0.16059027777777776,
+   "sd": 0.11248785371101312,
+   "ci95_t": [
+    -0.22053082394611098,
+    -0.10064973160944454
+   ],
+   "p_two_sided_vs_zero": 4.1274440630235374e-05,
+   "curve_mean": [
+    0.8151041666666667,
+    0.53125,
+    0.4921875,
+    0.5052083333333334,
+    0.4296875,
+    0.421875
+   ]
+  }
+ },
+ "ksr92_generation_contrasts": {
+  "COMPUTE_MATCHED_NONRECURSIVE": {
+   "mean_early_penalised_cost": 0.15340221428571427,
+   "mean_late_penalised_cost": 0.15310694285714285,
+   "improvement_early_minus_late": 0.0002952714285714295,
+   "ci95_t": [
+    -0.01801497511547935,
+    0.018605517972622207
+   ]
+  },
+  "FROZEN_DISCOVERY": {
+   "mean_early_penalised_cost": 0.16166389285714286,
+   "mean_late_penalised_cost": 0.16260705238095238,
+   "improvement_early_minus_late": -0.0009431595238095232,
+   "ci95_t": [
+    -0.020602262177530552,
+    0.018715943129911507
+   ]
+  },
+  "FULL_RECURSIVE_DISCOVERY": {
+   "mean_early_penalised_cost": 0.16163417857142856,
+   "mean_late_penalised_cost": 0.15345925238095237,
+   "improvement_early_minus_late": 0.008174926190476195,
+   "ci95_t": [
+    -0.012283589127913603,
+    0.028633441508865994
+   ]
+  },
+  "HUMAN_SHARED_MODEL": {
+   "mean_early_penalised_cost": 0.15669940238095237,
+   "mean_late_penalised_cost": 0.15164960952380951,
+   "improvement_early_minus_late": 0.005049792857142855,
+   "ci95_t": [
+    -0.01092970761492065,
+    0.021029293329206358
+   ]
+  },
+  "NO_INVARIANCE_LEARNING": {
+   "mean_early_penalised_cost": 0.8184952380952379,
+   "mean_late_penalised_cost": 0.8050666666666666,
+   "improvement_early_minus_late": 0.01342857142857139,
+   "ci95_t": [
+    -0.008925991403293879,
+    0.03578313426043666
+   ]
+  },
+  "NO_LATENT_MAPPING": {
+   "mean_early_penalised_cost": 0.16071522857142856,
+   "mean_late_penalised_cost": 0.14895388571428572,
+   "improvement_early_minus_late": 0.011761342857142858,
+   "ci95_t": [
+    -0.0039622410507948146,
+    0.02748492676508053
+   ]
+  },
+  "NO_SHARING": {
+   "mean_early_penalised_cost": 1.0,
+   "mean_late_penalised_cost": 1.0,
+   "improvement_early_minus_late": 0.0,
+   "ci95_t": [
+    0.0,
+    0.0
+   ]
+  },
+  "NO_SYMMETRY_SEARCH": {
+   "mean_early_penalised_cost": 0.16163417857142856,
+   "mean_late_penalised_cost": 0.15345925238095237,
+   "improvement_early_minus_late": 0.008174926190476195,
+   "ci95_t": [
+    -0.012283589127913603,
+    0.028633441508865994
+   ]
+  },
+  "RANDOM_SHARED_MODEL": {
+   "mean_early_penalised_cost": 0.20248349523809525,
+   "mean_late_penalised_cost": 0.2002137642857143,
+   "improvement_early_minus_late": 0.0022697309523809508,
+   "ci95_t": [
+    -0.019261811764774144,
+    0.023801273669536042
+   ]
+  },
+  "RESET_DISCOVERY": {
+   "mean_early_penalised_cost": 0.15898348571428572,
+   "mean_late_penalised_cost": 0.1691322857142857,
+   "improvement_early_minus_late": -0.010148800000000001,
+   "ci95_t": [
+    -0.030991430377408015,
+    0.01069383037740801
+   ]
+  },
+  "SHUFFLED_ARGUMENTS": {
+   "mean_early_penalised_cost": 0.16339795,
+   "mean_late_penalised_cost": 0.15703375238095238,
+   "improvement_early_minus_late": 0.006364197619047618,
+   "ci95_t": [
+    -0.011646761158195611,
+    0.024375156396290846
+   ]
+  },
+  "SHUFFLED_TASKS": {
+   "mean_early_penalised_cost": 0.16192321428571427,
+   "mean_late_penalised_cost": 0.15664939523809523,
+   "improvement_early_minus_late": 0.005273819047619052,
+   "ci95_t": [
+    -0.013364723810733841,
+    0.023912361905971943
+   ]
+  },
+  "TASK_SPECIFIC_FIT": {
+   "mean_early_penalised_cost": 0.15932620476190476,
+   "mean_late_penalised_cost": 0.1559204619047619,
+   "improvement_early_minus_late": 0.003405742857142855,
+   "ci95_t": [
+    -0.014655788540868324,
+    0.021467274255154035
+   ]
+  }
+ },
+ "rsi_ladder": [
+  {
+   "level": 1,
+   "name": "ordinary task learning",
+   "answer": "OBSERVED",
+   "basis": "all arms improve held-out success above chance."
+  },
+  {
+   "level": 2,
+   "name": "within-generation optimisation",
+   "answer": "OBSERVED",
+   "basis": "KSR-83/KSR-92 selection and local search components."
+  },
+  {
+   "level": 3,
+   "name": "knowledge inheritance",
+   "answer": "SUPPORTED BUT PRELIMINARY",
+   "basis": "KSR-83 FULL vs NO_INHERITANCE +0.398 (p=3.2e-8); KSR-92 H1 CONFIRMED."
+  },
+  {
+   "level": 4,
+   "name": "cross-generation transfer",
+   "answer": "PARTIALLY SUPPORTED",
+   "basis": "KSR-92 H1 confirmed vs memorisation; H2 vs strong per-task search NULL; KSR-83 H6 far transfer NULL."
+  },
+  {
+   "level": 5,
+   "name": "recursive improvement",
+   "answer": "NOT ESTABLISHED",
+   "basis": "KSR-83 H3/H4 blocked; KSR-92 H8 INFORMATIVE_NULL (p=0.071, Holm=0.71)."
+  },
+  {
+   "level": 6,
+   "name": "second-order meta-improvement",
+   "answer": "NOT ESTABLISHED",
+   "basis": "both records measured the meta headroom gate and failed it."
+  },
+  {
+   "level": 7,
+   "name": "genuine compounding improvement",
+   "answer": "CONTRADICTED / NOT ESTABLISHED",
+   "basis": "KSR-83 late-early -0.225; H7b vs RESET +0.020 (n.s.); KSR-92 H10 null, H11 underpowered."
+  }
+ ],
+ "headline": {
+  "first_order_inheritance": "supported but preliminary on constructed substrates",
+  "second_order_meta_improvement": "NOT ESTABLISHED in either record",
+  "generational_compounding": "NOT ESTABLISHED; KSR-83 slope is negative",
+  "cross_domain_transfer": "NOT ESTABLISHED; null or negative"
+ },
+ "required_next_experiment": {
+  "preregistered_arms": [
+   "RESET",
+   "RANDOM",
+   "FROZEN",
+   "ADAPTIVE",
+   "INHERITANCE",
+   "NO-META",
+   "NO-TRANSFER",
+   "SINGLE-GENERATION",
+   "MULTIGENERATIONAL",
+   "RECURSIVE-META-IMPROVEMENT"
+  ],
+  "must_be_independent": [
+   "task generator written and held by the reviewer",
+   "hidden held-out tasks never exposed to the system",
+   "independent scoring implementation",
+   "matched compute across arms",
+   "preregistered SESOI, alpha and stopping rule",
+   "negative controls and counterfactual arms",
+   "external timestamp of the preregistration before execution"
+  ],
+  "reports": [
+   "task success",
+   "generalisation",
+   "sample efficiency",
+   "compute efficiency",
+   "test efficiency",
+   "retention",
+   "transfer",
+   "regression",
+   "variance",
+   "generational slope",
+   "change in the improvement mechanism itself"
+  ]
+ }
+}

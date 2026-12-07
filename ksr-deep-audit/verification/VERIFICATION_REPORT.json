@@ -1,0 +1,221 @@
+{
+ "schema": "cain42.independent_review.verification_report.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "checks": [
+  {
+   "check": "status_line_present",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "no_external_reviewers_claimed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "not_claimed_independently_reviewed",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "not_claimed_independently_replicated",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-83:path_exists",
+   "ok": true,
+   "detail": "/tmp/cain-review-remote/ksr-deep-audit/evidence/ksr83"
+  },
+  {
+   "check": "KSR-83:preregistration:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-83:dataset:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-83:raw_record:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-83:manifest",
+   "ok": true,
+   "detail": {
+    "ok": true,
+    "n_files": 24,
+    "missing": [],
+    "mismatched": [],
+    "unlisted_files": [
+     "KSR83_OMEGA_SEAL.json",
+     "KSR83_PUBLIC_TAMPER.json",
+     "MANIFEST.sha256",
+     "MERKLE_ROOT.txt",
+     "VERIFICATION_RESULTS.json"
+    ],
+    "merkle_root_recomputed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "merkle_root_claimed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "merkle_root_matches": true
+   }
+  },
+  {
+   "check": "KSR-83:prereg_txt_matches",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-83:seal_has_label_and_limitation",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-83:vendor_verifier_passes",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-92:path_exists",
+   "ok": true,
+   "detail": "/tmp/cain-review-remote/ksr-deep-audit/evidence/ksr92"
+  },
+  {
+   "check": "KSR-92:preregistration:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-92:dataset:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-92:raw_record:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-92:manifest",
+   "ok": true,
+   "detail": {
+    "ok": true,
+    "n_files": 15,
+    "missing": [],
+    "mismatched": [],
+    "unlisted_files": [
+     "KSR92_OMEGA_SEAL.json",
+     "MANIFEST.sha256",
+     "MERKLE_ROOT.txt",
+     "VERIFICATION_RESULTS.json"
+    ],
+    "merkle_root_recomputed": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+    "merkle_root_claimed": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+    "merkle_root_matches": true
+   }
+  },
+  {
+   "check": "KSR-92:prereg_txt_matches",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-92:seal_has_label_and_limitation",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-92:vendor_verifier_passes",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "RSI-EVIDENCE-2026-12-05:path_exists",
+   "ok": true,
+   "detail": "/tmp/cain-review-remote/ksr-deep-audit/evidence/rsi-evidence-2026-12-05"
+  },
+  {
+   "check": "RSI-EVIDENCE-2026-12-05:dataset:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "independent_reanalysis_matches_published",
+   "ok": true,
+   "detail": {
+    "ksr83_mean_ok": true,
+    "ksr83_p_ok": true,
+    "ksr92_mean_ok": true,
+    "ksr92_p_ok": true,
+    "ksr92_decisions_ok": true
+   }
+  },
+  {
+   "check": "tamper_suite_executed",
+   "ok": true,
+   "detail": {
+    "tests": 7,
+    "passed": 6,
+    "tamper_detected": 4,
+    "self_consistent_forgery_accepted": true,
+    "claim_gate_passes": true
+   }
+  }
+ ],
+ "verifier_runs": [
+  {
+   "experiment_id": "KSR-83",
+   "ok": true,
+   "returncode": 0,
+   "tail": [
+    "PASS overall_not_upgraded  [PARTIAL]",
+    "PASS invention_counts_recompute  [FULL admitted=284, seeds=16]",
+    "PASS cost_units_recompute  [2.248e+11]",
+    "PASS failed_attempts_included",
+    "PASS no_api_spend",
+    "PASS status_line",
+    "",
+    "22/22 checks passed"
+   ]
+  },
+  {
+   "experiment_id": "KSR-92",
+   "ok": true,
+   "returncode": 0,
+   "tail": [
+    "PASS orbit_analysis_recomputed [[]]",
+    "PASS identity_verdict_follows",
+    "PASS verdicts_follow_from_tests [[]]",
+    "PASS external_pending",
+    "PASS status_line",
+    "PASS zero_model_calls",
+    "",
+    "15/15 checks passed"
+   ]
+  }
+ ],
+ "milestones": {
+  "ready_for_independent_review": true,
+  "independently_reviewed": false,
+  "independently_replicated": false,
+  "external_reviewers": [],
+  "note": "Ready for review is an infrastructure state. It is not review, approval or replication."
+ },
+ "reanalysis": {
+  "ksr83_mean_ok": true,
+  "ksr83_p_ok": true,
+  "ksr92_mean_ok": true,
+  "ksr92_p_ok": true,
+  "ksr92_decisions_ok": true
+ },
+ "tamper_results": {
+  "tests": 7,
+  "passed": 6,
+  "tamper_detected": 4,
+  "self_consistent_forgery_accepted": true,
+  "claim_gate_passes": true
+ },
+ "all_required_checks_pass": true
+}

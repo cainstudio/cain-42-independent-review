@@ -1,0 +1,29 @@
+{
+ "schema": "cain42.independent_review.evaluator_calibration.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "purpose": "Known-ground-truth calibration fixture, not a CAIN experiment.",
+ "seed": 20261207,
+ "t_distribution_sanity": {
+  "t_0.975_df20": 2.085963447265864,
+  "t_0.975_df15": 2.1314495455597706,
+  "t_0.975_df19": 2.0930240544083016,
+  "p_two_sided_t2.086_df20": 0.04999635445744014
+ },
+ "type_i_error": {
+  "nominal_alpha": 0.05,
+  "single_test_fpr": 0.04875,
+  "family": {
+   "uncorrected_family_wise_error": 0.3075,
+   "holm_family_wise_error": 0.047,
+   "m": 7,
+   "n": 20,
+   "trials": 2000
+  },
+  "optional_stopping_fpr": 0.248,
+  "interpretation": "A single preregistered test holds its nominal rate. An uncorrected family of seven and optional stopping both inflate the false-positive rate. Any CAIN claim that was selected after peeking or without a family-wide correction is downgraded in the claim register."
+ },
+ "power": {
+  "delta_0.5_sd_1_n_20": 0.562,
+  "note": "approximate; paired design with unit SD of differences"
+ }
+}

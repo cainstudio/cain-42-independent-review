@@ -139,3 +139,25 @@ independent replication. No combined badge.
 
 Those require a different legal entity, a different reviewer, or information the vendor has withheld. They are
 reported as open blockers, not papered over.
+
+## F7 — A fully self-consistent forged record is accepted by the record-level verifier
+
+**Observed.** The deep audit (`ksr-deep-audit/adversarial/tamper_suite.py`, test T6) modified the KSR-83 raw
+curves, recomputed every affected statistic, updated the report verdict, rewrote `MANIFEST.sha256` and
+`MERKLE_ROOT.txt`, and the vendor verifier accepted the forged bundle **22/22**.
+
+**Why it happens.** A record-level verifier checks internal consistency. It is not, and cannot be, a proof of
+correspondence to reality. If the same party controls the raw rows, the statistics, the report and the manifest,
+every check can be made to agree.
+
+**Impact.** A verifier pass or an operator seal cannot distinguish a true record from a carefully forged one. This
+is a structural limitation of self-contained evidence, not a defect unique to CAIN.
+
+**Mitigation.** External anchoring before the run: publish the preregistration and raw-record hashes to a public
+timestamp/transparency log, or place the record with an independent custodian. Then a later forgery is detectable
+because the anchor no longer matches.
+
+**Status.** OPEN — structural. Recorded as `R-01` in `ksr-deep-audit/security/FINDINGS_REGISTER.json`.
+
+**What this does not mean.** It does not show that KSR-83 was forged. It shows that a verifier pass alone cannot
+rule that out.

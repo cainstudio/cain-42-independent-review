@@ -1,0 +1,71 @@
+{
+ "schema": "cain42.independent_review.tamper_tests.v1",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "scope": "KSR-83 record-level verifier (same structure as KSR-92)",
+ "results": [
+  {
+   "id": "T1",
+   "name": "clean bundle",
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "pass": true,
+   "detail": "22/22 checks passed"
+  },
+  {
+   "id": "T2",
+   "name": "one byte appended to a listed file",
+   "expected": "REJECT",
+   "observed": "REJECT",
+   "pass": true,
+   "detail": "21/22 checks passed"
+  },
+  {
+   "id": "T3",
+   "name": "delete a listed failure-record file",
+   "expected": "REJECT",
+   "observed": "REJECT",
+   "pass": true,
+   "detail": "21/22 checks passed"
+  },
+  {
+   "id": "T4",
+   "name": "rewrite one manifest hash",
+   "expected": "REJECT",
+   "observed": "REJECT",
+   "pass": true,
+   "detail": "20/22 checks passed"
+  },
+  {
+   "id": "T5",
+   "name": "rewrite the Merkle root",
+   "expected": "REJECT",
+   "observed": "REJECT",
+   "pass": true,
+   "detail": "21/22 checks passed"
+  },
+  {
+   "id": "T6",
+   "name": "fully self-consistent forgery (raw+stats+manifest+root)",
+   "expected": "REJECT",
+   "observed": "ACCEPT",
+   "pass": false,
+   "detail": "22/22 checks passed"
+  },
+  {
+   "id": "T7",
+   "name": "no external review / replication is claimed",
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "pass": true,
+   "detail": "{\"ready_for_independent_review\": true, \"independently_reviewed\": false, \"independently_replicated\": false, \"external_reviewers\": [], \"note\": \"Ready for review is an infrastructure state. It is not review, approval or replication.\"}"
+  }
+ ],
+ "summary": {
+  "tests": 7,
+  "passed": 6,
+  "tamper_detected": 4,
+  "self_consistent_forgery_accepted": true,
+  "claim_gate_passes": true
+ },
+ "interpretation": "T2-T5 show the manifest/root chain catches accidental or partial tampering. T6 shows the fundamental limit: a party that controls the entire record can forge a self-consistent bundle that the record-level verifier accepts. Record integrity is not scientific truth and is not independent replication."
+}

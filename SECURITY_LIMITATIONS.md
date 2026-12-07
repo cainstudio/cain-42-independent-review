@@ -88,7 +88,25 @@ Not shown:
 - That any external party has reviewed or replicated the work.
 - That the full seven-repository run completed if a `results/` directory for it is absent or marked `BLOCKED`.
 
-## 10. Reporting a vulnerability
+## 10. A fully self-consistent forgery is accepted by the record-level verifier
+
+`ksr-deep-audit/adversarial/tamper_suite.py` test `T6` modifies the published KSR-83 raw curves, recomputes the
+statistics, updates the report verdict, rewrites the manifest and the Merkle root, and the vendor verifier accepts
+the result **22/22**. This is not a bug in that verifier; it is the definition of a record-level check.
+
+What it means:
+
+- Hashes and Merkle roots prove internal consistency, not correspondence to reality.
+- A party that controls the entire record can forge a self-consistent record.
+- An operator-controlled seal does not close this gap. A seal proves who signed, not that the signed statement is
+  true.
+- The mitigation is external anchoring: a public timestamp of the raw record, a transparency-log entry, or an
+  independent custodian. A stronger hash cannot fix it.
+
+This finding does not invalidate the evidence that was actually published. It bounds what a verifier pass means.
+It is recorded as `R-01` in `ksr-deep-audit/security/FINDINGS_REGISTER.json` and in `FINDINGS.md`.
+
+## 11. Reporting a vulnerability
 
 Security contact: `security@cainstudio.online`. Do not include secrets, customer data, or raw PII. Do not open a
 public issue for a suspected vulnerability. A security finding is not evidence that a scientific claim is true or

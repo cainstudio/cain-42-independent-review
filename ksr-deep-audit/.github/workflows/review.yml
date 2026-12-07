@@ -1,0 +1,39 @@
+name: independent-review
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run the one-command review
+        run: ./setup.sh
+      - name: Upload machine-readable results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-results-py${{ matrix.python-version }}
+          path: |
+            verification/VERIFICATION_REPORT.json
+            analysis/REANALYSIS_RESULTS.json
+            analysis/PHASE3_FACTORIAL_GAP.json
+            adversarial/TAMPER_TEST_RESULTS.json
+            adversarial/CONTAMINATION_SCAN.json
+            benchmarks/evaluator_calibration/RESULTS.json
+            SCIENTIFIC_EVIDENCE_INDEX.json
+          if-no-files-found: warn

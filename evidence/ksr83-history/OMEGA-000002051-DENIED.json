@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.omega_seal.v1",
+ "name": "OMEGA SEAL",
+ "seal_id": "1b211054d1794c7195830d2de58576a9",
+ "decision_id": "fd_291aa830dd8c4d19963d7178",
+ "seal_number": 2051,
+ "seal_label": "OMEGA-000002051",
+ "tenant": "cain42-publications",
+ "verdict": "DENIED",
+ "blocked": true,
+ "authorizes": false,
+ "authorizes_reason": "verdict 'DENIED'",
+ "stages": [
+  {
+   "stage": "manifest",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "verifier",
+   "verdict": "deny",
+   "enforcing": true
+  },
+  {
+   "stage": "ip_guard",
+   "verdict": "allow",
+   "enforcing": true
+  },
+  {
+   "stage": "evidence",
+   "verdict": "allow",
+   "enforcing": false
+  }
+ ],
+ "action": {
+  "service": "evidence.publish",
+  "path": "publish/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+  "agent_id": "cain42-publisher",
+  "principal_id": "cain42-publisher"
+ },
+ "record_digest": "631c9a40baea0329f9f1126ead24918474b3961fda685551e3c8f1223308241b",
+ "record_key_id": "8fcdf85b4a675f0e",
+ "consensus": null,
+ "issued_at": "2026-12-06T22:56:01Z",
+ "expires_at": "2026-12-06T22:56:31Z",
+ "single_use": true,
+ "key_id": "8fcdf85b4a675f0e",
+ "algorithm": "ed25519",
+ "scope_note": "CAIN-42 said NO (or not yet): this is a signed receipt of that answer and can never be redeemed to act. Signed by the gateway decision key; not a third-party attestation.",
+ "signature_b64": "oEsBYGDZDKvxb97f6F4ihLf02WQllMi89KFIIEtJXSlysOI/Jgc1ZkoGSizcgt9pQY8h4h14vX9Ar0eJIJfrBg=="
+}

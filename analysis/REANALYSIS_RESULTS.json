@@ -1,7 +1,7 @@
 {
  "schema": "cain42.independent_review.reanalysis.v1",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "generated_utc": "2026-12-07T11:24:45Z",
+ "generated_utc": "2026-12-07T11:41:51Z",
  "implementation": "tools/stats.py (stdlib only; no CAIN imports)",
  "method_note": "Paired t tests with t-based 95% CIs, a deterministic bootstrap CI, an exact sign-flip p-value where n<=16, and Holm correction over the preregistered family. This is an independent re-analysis of published raw records, not a re-execution of the withheld engine.",
  "ksr83": {

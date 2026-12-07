@@ -159,13 +159,11 @@ operator-held key.
 **Consequence:** A seal proves that an operator-signed record existed at a point
 in time. It is not an independent endorsement and not a scientific truth claim.
 
-**KSR-83 specifically:** its original seal `OMEGA-000002051` was **DENIED** at
-the `verifier` stage because four presentation files were outside the manifest.
-That denial is archived, not erased. After the 2026-12-07 packaging fix the
-bundle verifies 22/22 and carries `OMEGA-000002072` (**ALLOWED**,
-`authorizes=true`). This is an integrity correction, not an independent
-scientific endorsement; the seal is still operator-issued. The earlier label
-`OMEGA-000002016` was never issued for KSR-83.
+**KSR-83 specifically:** its official seal is `OMEGA-000002051` with verdict
+**DENIED** and `authorizes=false`; the earlier label `OMEGA-000002016` was never
+issued for that bundle. KSR-83 is therefore **not** an allowed/sealed record,
+even though it verifies 22/22 after the packaging fix. Of the two strongest
+records, only KSR-92 has an ALLOWED seal.
 
 **Would remove it:** A third-party timestamp/transparency anchor and independent
 custody.

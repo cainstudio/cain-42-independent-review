@@ -86,11 +86,9 @@ from scientific evidence; see `AUDIT_RESULTS.json.interpretation`.
 
 - `evidence/ksr92-attested/`: **PASS** — manifest, hashes, Merkle root, detached
   Ed25519 signature, `INDEX.json`, and an ALLOWED seal all verify.
-- `evidence/ksr83-attested/`: **PASS** — after the 2026-12-07 packaging fix,
-  the four presentation files are in the manifest, the bundle verifies 22/22,
-  and the current seal is `OMEGA-000002072` **ALLOWED** (`authorizes=true`).
-  The prior `OMEGA-000002051` **DENIED** receipt is archived in
-  `evidence/ksr83-history/OMEGA-000002051-DENIED.json`, not erased.
+- `evidence/ksr83-attested/`: **PARTIAL** — integrity and signature verify, but
+  the official seal is **DENIED** (`authorizes=false`). Integrity is present;
+  authorisation is not. Do not describe KSR-83 as sealed.
 - The historical `evidence/ksr83/` and `evidence/ksr92/` bundles are unchanged.
   The `-attested/` copies add only `INDEX.json` and `SIGNATURES.json` over the
   same manifest files.
@@ -108,6 +106,6 @@ The historical bundles are unchanged. Signatures live in `evidence/ksr83-atteste
 and `evidence/ksr92-attested/`, which add only `INDEX.json` and `SIGNATURES.json`.
 `verify_all.py` prefers those copies when present.
 
-Current result: **KSR-83 PASS** and **KSR-92 PASS** (signature + manifest +
-Merkle + ALLOWED seal). The signature is by the key holder, not an independent
-party. The original KSR-83 denial is preserved in `evidence/ksr83-history/`.
+Current result: **KSR-92 PASS** (signature + manifest + Merkle + ALLOWED seal);
+**KSR-83 PARTIAL** (signature + integrity verify, but the official seal is a
+DENIAL). The signature is by the key holder, not an independent party.

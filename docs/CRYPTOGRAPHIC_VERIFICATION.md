@@ -119,7 +119,7 @@ The seal record itself says this. The two records have different seal outcomes:
 
 | Record | Seal | Verdict | `authorizes` | Meaning |
 |---|---|---|---|---|
-| KSR-83 | `OMEGA-000002072` | ALLOWED | true | Packaging fix on 2026-12-07: the four presentation files are now in the manifest; verifier 22/22. The prior `OMEGA-000002051` **DENIED** receipt is archived, not erased. |
+| KSR-83 | `OMEGA-000002051` | **DENIED** | **false** | The seal service said NO at the `verifier` stage (packaging: unlisted presentation files). The published record is a signed denial, not an authorisation. |
 | KSR-92 | `OMEGA-000002065` | ALLOWED | true | Every stage passed at sealing time. |
 
 For KSR-92:

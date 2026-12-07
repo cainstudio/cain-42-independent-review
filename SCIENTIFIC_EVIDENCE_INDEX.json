@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.scientific_evidence_index.v1",
- "generated_utc": "2026-12-07T11:41:46Z",
+ "generated_utc": "2026-12-07T12:21:05Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "package_commit": "20bcc92098b158c38dff97ed5c16c75a0b66a6b6",
- "upstream_git_commit": "UNAVAILABLE",
+ "package_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
+ "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
  "review_milestones": {
   "ready_for_independent_review": true,
   "independently_reviewed": false,
@@ -17,7 +17,7 @@
    "title": "Certified invention and the measured limits of recursive meta-improvement",
    "path": "evidence/ksr83",
    "upstream_path": "artifacts/ksr83",
-   "upstream_git_commit": "UNAVAILABLE",
+   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
    "preregistration": {
     "path": "evidence/ksr83/KSR83_PREREGISTRATION.json",
     "sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
@@ -40,10 +40,10 @@
     "authored_by": "CAIN-42 team (record-level; no engine import)"
    },
    "manifest": {
-    "manifest_sha256": "2f17bb50a5c5e27d528e2c06c909ac58771ac72143c49e880fa780a803dea278",
-    "n_files": 28,
-    "merkle_root_recomputed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
-    "merkle_root_claimed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+    "manifest_sha256": "7e775aadbe4b38befb0e1533bc8f19770a004a75a1db292a23a41377b2b4609e",
+    "n_files": 24,
+    "merkle_root_recomputed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "merkle_root_claimed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
     "merkle_root_matches": true,
     "unlisted_files": [
      "KSR83_OMEGA_SEAL.json",
@@ -57,17 +57,17 @@
    "seal": {
     "present": true,
     "path": "evidence/ksr83/KSR83_OMEGA_SEAL.json",
-    "sha256": "7dc4cb4e1bdca010e1dc7445a0296849e3c69c09b348ec28b4ec1880292e5bde",
-    "seal_label": "OMEGA-000002072",
-    "seal_number": 2072,
-    "verdict": "ALLOWED",
-    "authorizes": true,
-    "authorizes_basis": "record",
+    "sha256": "1e193ec08db4793dd168fbd898aa9fc87fe2a5429971a41d1f331fb0378a04eb",
+    "seal_label": "OMEGA-000002051",
+    "seal_number": 2051,
+    "verdict": "DENIED",
+    "authorizes": false,
+    "authorizes_basis": "inferred_from_verdict",
     "blocked": null,
     "stages": null,
-    "bundle_merkle_root": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+    "bundle_merkle_root": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
     "issuer": "operator-controlled OMEGA seal service",
-    "means": "Integrity of the record at sealing time (verifier 22/22 + IP guard). Not external review, not scientific truth.",
+    "means": "Integrity of the record at sealing time. Not external review, not scientific truth.",
     "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement. A DENIED verdict is a signed denial, not an approval."
    },
    "engine_source": "WITHHELD (hashes listed in the preregistration)",
@@ -87,7 +87,7 @@
    "title": "Shared mechanism discovery: reuse, transfer and second-order nulls",
    "path": "evidence/ksr92",
    "upstream_path": "artifacts/ksr92",
-   "upstream_git_commit": "UNAVAILABLE",
+   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
    "preregistration": {
     "path": "evidence/ksr92/KSR92_PREREGISTRATION.json",
     "sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0",
@@ -153,7 +153,7 @@
    "title": "Curated KSR-39..KSR-50 evidence package (positive and null results)",
    "path": "evidence/rsi-evidence-2026-12-05",
    "upstream_path": "rsi-evidence/2026-12-05",
-   "upstream_git_commit": "UNAVAILABLE",
+   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
    "preregistration": {
     "note": "per-experiment preregistrations inside the package"
    },
@@ -183,6 +183,59 @@
    "independent_reproduction": "NOT_OBTAINED",
    "claims": [
     "C-11"
+   ]
+  },
+  {
+   "experiment_id": "KSR-22",
+   "title": "Does the improvement procedure itself improve? Independent multigenerational test",
+   "path": "experiments/ksr22",
+   "upstream_path": "experiments/ksr22",
+   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
+   "preregistration": {
+    "path": "experiments/ksr22/PREREGISTRATION.json",
+    "sha256": "9c61f4db3219c25ee55652d44cbe4fefe7050df9042526991814e7d869d86749"
+   },
+   "dataset": {
+    "path": "experiments/ksr22/RESULTS.json",
+    "sha256": "f7d2976620ad6e144b345ac02d7d5588425bae67d5828f3c92a365bf95a6081d",
+    "provenance": "30 seeds x 10 generations x 13 arms; constructed Z/64 permutation closure"
+   },
+   "configuration_fingerprint": "d1fd2bc53966e1e251955af59e03d6a31f433cf72afb010191c14b2861a2dd8f",
+   "raw_record": {
+    "path": "experiments/ksr22/RESULTS.json",
+    "sha256": "f7d2976620ad6e144b345ac02d7d5588425bae67d5828f3c92a365bf95a6081d"
+   },
+   "result_fingerprint": "405fe8ab1ec5007cc1ea024dd0c72a27be0eb2d6da1d78330fa0d7bac5bcc1ec",
+   "verifier": {
+    "path": "experiments/ksr22/verify_ksr22_offline.py",
+    "sha256": "ab6cc57767b7e69f1a24c63880f12c38df3216795a7a95b752ac2994deb5d0e2",
+    "authored_by": "CAIN-42 team (offline; no engine import)"
+   },
+   "manifest": {
+    "manifest_sha256": "3cb3992eaf42e50d228eebf1d52424f331826d1736628ed619da5040103f62ad",
+    "n_files": 10,
+    "merkle_root_recomputed": "c806a3bcc88eb413c4f01a48fd3bebb7da9cda6ead9ecf6fe2659b6f664d80e8",
+    "merkle_root_claimed": "c806a3bcc88eb413c4f01a48fd3bebb7da9cda6ead9ecf6fe2659b6f664d80e8",
+    "merkle_root_matches": true,
+    "unlisted_files": [
+     "INDEX.json",
+     "MANIFEST.sha256",
+     "MERKLE_ROOT.txt",
+     "SIGNATURES.json"
+    ],
+    "all_hashes_match": true
+   },
+   "seal": {
+    "present": false,
+    "note": "unsealed; no OMEGA seal is claimed"
+   },
+   "engine_source": "independent reimplementation; the KSR-21 engine is withheld",
+   "external_review": "NOT_OBTAINED",
+   "independent_reproduction": "NOT_OBTAINED",
+   "result": "NEGATIVE on second-order improvement, failure memory and compounding; inheritance confirmed",
+   "claims": [
+    "C-22-1",
+    "C-22-2"
    ]
   }
  ],

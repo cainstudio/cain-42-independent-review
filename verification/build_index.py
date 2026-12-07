@@ -205,6 +205,40 @@ def main() -> int:
         "claims": ["C-11"],
     })
 
+    # ---- KSR-22 ---------------------------------------------------------
+    b = ROOT / "experiments" / "ksr22"
+    if (b / "MANIFEST.sha256").exists():
+        experiments.append({
+            "experiment_id": "KSR-22",
+            "title": "Does the improvement procedure itself improve? Independent multigenerational test",
+            "path": "experiments/ksr22",
+            "upstream_path": "experiments/ksr22",
+            "upstream_git_commit": upstream_commit,
+            "preregistration": {
+                "path": "experiments/ksr22/PREREGISTRATION.json",
+                "sha256": sha(b / "PREREGISTRATION.json"),
+            },
+            "dataset": {
+                "path": "experiments/ksr22/RESULTS.json",
+                "sha256": sha(b / "RESULTS.json"),
+                "provenance": "30 seeds x 10 generations x 13 arms; constructed Z/64 permutation closure",
+            },
+            "configuration_fingerprint": sha(b / "ksr22.py"),
+            "raw_record": {"path": "experiments/ksr22/RESULTS.json",
+                           "sha256": sha(b / "RESULTS.json")},
+            "result_fingerprint": sha(b / "KSR22_REPORT.md"),
+            "verifier": {"path": "experiments/ksr22/verify_ksr22_offline.py",
+                         "sha256": sha(b / "verify_ksr22_offline.py"),
+                         "authored_by": "CAIN-42 team (offline; no engine import)"},
+            "manifest": manifest_info(b),
+            "seal": {"present": False, "note": "unsealed; no OMEGA seal is claimed"},
+            "engine_source": "independent reimplementation; the KSR-21 engine is withheld",
+            "external_review": "NOT_OBTAINED",
+            "independent_reproduction": "NOT_OBTAINED",
+            "result": "NEGATIVE on second-order improvement, failure memory and compounding; inheritance confirmed",
+            "claims": ["C-22-1", "C-22-2"],
+        })
+
     # ---- related evidence, not vendored --------------------------------
     related = [
         {"experiment_id": "E354", "path": "upstream: E354/",

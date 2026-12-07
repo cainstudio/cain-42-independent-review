@@ -7,7 +7,7 @@ copy vendored in this package. No scientific record file was modified.
 
 ---
 
-## 1. KSR-83 — unlisted presentation files added to the manifest (fixed 2026-12-07)
+## 1. KSR-83 — unlisted presentation files removed
 
 The published KSR-83 bundle at
 `clawx-site/evidence/ksr83-recursive-intelligence-breakthrough-2026-12-06/`
@@ -24,20 +24,20 @@ The vendor's own verifier checks that no unlisted files are present. As
 published, the bundle therefore fails its own check (21/22) for a packaging
 reason, not a scientific one.
 
-**Action taken (2026-12-07):** the four files were added to `MANIFEST.sha256`
-and covered by the new Merkle root
-`cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040`. No
-scientific record file was changed. The bundle now verifies 22/22 and carries
-`OMEGA-000002072` (**ALLOWED**, `authorizes=true`).
+**Action taken:** the four presentation files were removed from the vendored
+copy, their hashes are recorded above, and the original published bundle remains
+upstream unchanged. The vendored copy now passes 22/22.
 
-**Preserved history:** the old root
-`1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80` and the old
-**DENIED** seal `OMEGA-000002051` are preserved in
-`evidence/ksr83-history/OMEGA-000002051-DENIED.json` and in the upstream
-archive. The denial is not erased or rewritten.
+**Finding:** `R-02` in `docs/SECURITY_REVIEW_SCOPE.md`, severity LOW.
 
-**Finding:** `R-02` in `docs/SECURITY_REVIEW_SCOPE.md`, severity LOW. Fixed
-upstream on 2026-12-07; the vendored copy is now the fixed bundle.
+**Recommended upstream fix:** add the four files to the manifest and republish,
+or remove them from the published bundle. A presentation asset should not be
+able to break a scientific verifier.
+
+**Reviewer guidance:** if you want to verify the exact published bundle rather
+than the sanitized copy, run the verifier upstream and expect 21/22 with the
+`no_unlisted_files` failure. That failure is a packaging defect, not evidence of
+tampering.
 
 ---
 

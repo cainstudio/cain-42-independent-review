@@ -19,6 +19,10 @@ scientific result and it is not an external review.
 | Independent re-analysis, KSR-83 contrasts | all means and p-values match | 100% | Arithmetic reproduces |
 | Independent re-analysis, KSR-92 contrasts | all means, p-values and decision classes match | 100% | Arithmetic reproduces |
 | Full chain verification | 32/32 required checks | 100% | Infrastructure; 24 checks at the original run plus 8 seal/claim checks added 2026-12-07 |
+| Review-time attested bundle verifier (`ksr92-attested`, Ed25519 + OMEGA seal) | PASS (exit 0) | 100% | Publication integrity + vendor authenticity (`cain42/evidence/2026-12`), not truth |
+| Review-time attested bundle verifier (`ksr83-attested`, Ed25519 + DENIED seal) | PARTIAL (exit 3) | — | Ed25519 signature valid; official seal `OMEGA-000002051` is DENIED (preserved) |
+| Reviewer verifier tamper suite | 18/18 (16/16 attacks rejected) | 100% | Offline pinned-key Ed25519 + manifest + Merkle + seal attack suite |
+| Dual-TSA external RFC 3161 timestamp anchor (DigiCert + Sectigo) | 11/11 checks | 100% | Review-time external PKI anchor verified offline against OS root CAs (not pre-run) |
 | Clean-environment clone + setup (standalone repo) | exit 0, 24/24 on 2026-12-07 | 100% | Historical run before the seal checks; the current package passes 32/32 locally |
 | Partial tamper detection | 4/4 rejected | 100% | Byte flip, delete, manifest rewrite, Merkle rewrite |
 | Fully self-consistent forgery | accepted | — | **Documented structural limit** |
@@ -122,17 +126,16 @@ See `docs/CRYPTOGRAPHIC_VERIFICATION.md` and
 
 | Record | Seal | Verdict | `authorizes` |
 |---|---|---|---|
-| KSR-83 | `OMEGA-000002072` | **ALLOWED** (after 2026-12-07 packaging fix) | **true** |
+| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
 | KSR-92 | `OMEGA-000002065` | ALLOWED | true |
 
-The prior KSR-83 receipt `OMEGA-000002051` is a signed **DENIED** record; it is
-archived, not erased, in `evidence/ksr83-history/OMEGA-000002051-DENIED.json`.
-The denial was packaging (four presentation files outside the manifest), not a
-scientific reversal. After adding those files the bundle verifies 22/22 and was
-re-sealed as `OMEGA-000002072`. The earlier label `OMEGA-000002016` was never
-issued for KSR-83 (it belongs to KSR-46). `verification/verify_chain.py` records
-and checks the verdict, hashes the seal file, and requires the seal root to
-equal the manifest root.
+The KSR-83 seal is a signed denial, not an approval. The earlier label
+`OMEGA-000002016` was never issued for KSR-83 (it belongs to KSR-46).
+`verification/verify_chain.py` records and checks the verdict, hashes the seal
+file, and requires the seal's bundle root to equal the manifest root. That
+rejects a T6-style forgery which does not also re-sign the seal; an attacker
+holding the operator key can still re-sign. Do not describe KSR-83 as sealed or
+authorised.
 
 ---
 
@@ -159,7 +162,7 @@ stopping rule; a reviewer should demand the raw run log.
 | R-01 self-consistent forgery accepted | HIGH | OPEN structural |
 | R-02 KSR-83 unlisted presentation files | LOW | MITIGATED in this package |
 | R-03 same-team record verifiers | MEDIUM | PARTIALLY MITIGATED |
-| R-04 no external timestamp | HIGH | OPEN |
+| R-04 external timestamp | MEDIUM | PARTIALLY MITIGATED (dual-TSA DigiCert + Sectigo RFC 3161 review-time anchor; pre-run freeze remains unanchored retroactively) |
 | R-05 no external security review | HIGH | OPEN |
 | R-06 engine source withheld | MEDIUM | OPEN (IP) |
 

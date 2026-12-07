@@ -11,13 +11,11 @@ detached-signature gap. It does **not** make the signer independent.
 | Record | Envelope | Signature result | Seal |
 |---|---|---|---|
 | KSR-92 | `evidence/ksr92-attested/` | **PASS** | `OMEGA-000002065` ALLOWED |
-| KSR-83 | `evidence/ksr83-attested/` | **PASS** | `OMEGA-000002072` ALLOWED |
+| KSR-83 | `evidence/ksr83-attested/` | integrity + signature **PASS**; overall **PARTIAL** | `OMEGA-000002051` **DENIED** |
 
-KSR-83 was originally denied at the `verifier` stage because four presentation
-files were outside the manifest. On 2026-12-07 those files were added to the
-manifest, the bundle verifies 22/22, and it was re-sealed as
-`OMEGA-000002072`. The prior `OMEGA-000002051` **DENIED** receipt is preserved
-in `evidence/ksr83-history/OMEGA-000002051-DENIED.json`; it is not erased.
+The KSR-83 result is `PARTIAL` because the official seal is a signed denial
+(`authorizes=false`). Integrity and authenticity are present; authorisation is
+not. Do not describe KSR-83 as sealed.
 
 ## What is in the envelope
 
@@ -55,7 +53,7 @@ python3 -I verifier/cain_verify.py evidence/ksr83-attested \
 Expected:
 
 - KSR-92: `PASS` (exit 0).
-- KSR-83: `PASS` (exit 0), with `omega_seal_authorizing: verdict=ALLOWED`.
+- KSR-83: `PARTIAL` (exit 3), with `omega_seal_authorizing: verdict=DENIED`.
 
 The signed payload and the public key pin are in `INDEX.json` and
 `verifier/pinned_keys.json`. The private key is not in this package.

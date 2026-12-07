@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.audit_results.v1",
- "generated_at": "2026-12-07T11:42:29Z",
+ "generated_at": "2026-12-07T12:21:53Z",
  "seed": "audit-fast",
  "profile": "fast",
- "overall": "PASS",
+ "overall": "PARTIAL",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
  "review_milestones": {
   "ready_for_independent_review": true,
@@ -17,17 +17,19 @@
   "cryptography": "50.0.2"
  },
  "repository": {
-  "git_commit": "20bcc92098b158c38dff97ed5c16c75a0b66a6b6"
+  "git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90"
  },
  "bundles": [
   {
    "bundle": "evidence/ksr83-attested",
-   "status": "PASS",
-   "returncode": 0,
-   "failed_checks": [],
+   "status": "PARTIAL",
+   "returncode": 3,
+   "failed_checks": [
+    "omega_seal_authorizing"
+   ],
    "merkle_scheme": "hex_concat",
-   "omega_seal": "OMEGA-000002072",
-   "omega_verdict": "ALLOWED"
+   "omega_seal": "OMEGA-000002051",
+   "omega_verdict": "DENIED"
   },
   {
    "bundle": "evidence/ksr92-attested",
@@ -42,9 +44,9 @@
  "runs": [
   {
    "name": "tamper_suite",
-   "command": "/usr/bin/python3 /tmp/opencode/rev-remote/verifier/tamper_suite.py",
+   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verifier/tamper_suite.py",
    "returncode": 0,
-   "elapsed_ms": 3150,
+   "elapsed_ms": 2831,
    "stdout_tail": [
     " G      FAIL expected FAIL OK  listed record deletion",
     " H      FAIL expected FAIL OK  duplicate manifest entry",
@@ -63,16 +65,16 @@
   },
   {
    "name": "chain_verification",
-   "command": "/usr/bin/python3 /tmp/opencode/rev-remote/verification/verify_chain.py",
+   "command": "/usr/bin/python3 /root/cain-studio-platform/cain-42-independent-review/verification/verify_chain.py",
    "returncode": 0,
-   "elapsed_ms": 6911,
+   "elapsed_ms": 7195,
    "stdout_tail": [
     "{",
     " \"all_required_checks_pass\": true,",
-    " \"n_checks\": 32,",
+    " \"n_checks\": 37,",
     " \"failures\": []",
     "}",
-    "WROTE /tmp/opencode/rev-remote/verification/VERIFICATION_REPORT.json"
+    "WROTE /root/cain-studio-platform/cain-42-independent-review/verification/VERIFICATION_REPORT.json"
    ],
    "stderr_tail": []
   }

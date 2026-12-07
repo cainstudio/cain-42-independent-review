@@ -47,7 +47,7 @@
    "ok": true,
    "detail": {
     "ok": true,
-    "n_files": 28,
+    "n_files": 24,
     "missing": [],
     "mismatched": [],
     "unlisted_files": [
@@ -58,8 +58,8 @@
      "VERIFICATION_RESULTS.json"
     ],
     "unexpected_files": [],
-    "merkle_root_recomputed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
-    "merkle_root_claimed": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
+    "merkle_root_recomputed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "merkle_root_claimed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
     "merkle_root_matches": true
    }
   },
@@ -78,23 +78,23 @@
    "ok": true,
    "detail": {
     "path": "evidence/ksr83/KSR83_OMEGA_SEAL.json",
-    "found": "7dc4cb4e1bdca010e1dc7445a0296849e3c69c09b348ec28b4ec1880292e5bde"
+    "found": "1e193ec08db4793dd168fbd898aa9fc87fe2a5429971a41d1f331fb0378a04eb"
    }
   },
   {
    "check": "KSR-83:seal_verdict_and_authorization_consistent",
    "ok": true,
    "detail": {
-    "verdict": "ALLOWED",
-    "authorizes": true
+    "verdict": "DENIED",
+    "authorizes": false
    }
   },
   {
    "check": "KSR-83:seal_root_matches_manifest",
    "ok": true,
    "detail": {
-    "manifest": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040",
-    "seal": "cc41d9ade667815be9f0c7e748bcf6ab8054562a56cbc99d8bd82cbd8f36c040"
+    "manifest": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "seal": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80"
    }
   },
   {
@@ -190,6 +190,46 @@
    "check": "RSI-EVIDENCE-2026-12-05:dataset:sha256",
    "ok": true,
    "detail": null
+  },
+  {
+   "check": "KSR-22:path_exists",
+   "ok": true,
+   "detail": "experiments/ksr22"
+  },
+  {
+   "check": "KSR-22:preregistration:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-22:dataset:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-22:raw_record:sha256",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "check": "KSR-22:manifest",
+   "ok": true,
+   "detail": {
+    "ok": true,
+    "n_files": 10,
+    "missing": [],
+    "mismatched": [],
+    "unlisted_files": [
+     "INDEX.json",
+     "MANIFEST.sha256",
+     "MERKLE_ROOT.txt",
+     "SIGNATURES.json"
+    ],
+    "unexpected_files": [],
+    "merkle_root_recomputed": "c806a3bcc88eb413c4f01a48fd3bebb7da9cda6ead9ecf6fe2659b6f664d80e8",
+    "merkle_root_claimed": "c806a3bcc88eb413c4f01a48fd3bebb7da9cda6ead9ecf6fe2659b6f664d80e8",
+    "merkle_root_matches": true
+   }
   },
   {
    "check": "no_unqualified_omega_2016_claim",

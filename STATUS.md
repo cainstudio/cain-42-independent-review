@@ -31,7 +31,11 @@ A fourth state is sometimes useful:
 | KSR-83 manifest, Merkle root, prereg hash, 22 checks | PASS 22/22 | `verification/VERIFICATION_REPORT.json` |
 | KSR-92 manifest, Merkle root, prereg hash, 15 checks | PASS 15/15 | `verification/VERIFICATION_REPORT.json` |
 | Full chain verification (includes seal hash, verdict and seal-root binding) | PASS 32/32 | `verification/VERIFICATION_REPORT.json` |
-| Detached Ed25519 review-time attestation | KSR-83 PASS; KSR-92 PASS | `ATTESTATION.md`, `verifier/` |
+| Review-time attested bundle verifier (`ksr92-attested`, Ed25519 + seal) | PASS (exit 0) | `verifier/AUDIT_RESULTS.json` |
+| Review-time attested bundle verifier (`ksr83-attested`, Ed25519 + DENIED seal) | PARTIAL (exit 3 — DENIED seal preserved) | `verifier/AUDIT_RESULTS.json` |
+| Reviewer verifier tamper suite (16 attacks + 2 controls) | PASS 18/18 (16/16 attacks rejected) | `verifier/TAMPER_TEST_RESULTS.json` |
+| Dual-TSA external RFC 3161 timestamp anchor (DigiCert + Sectigo, OS root CAs) | PASS 11/11 (review-time anchor) | `anchors/verify_rfc3161.py` |
+| Detached Ed25519 review-time attestation | KSR-92 PASS; KSR-83 PARTIAL (seal DENIED) | `ATTESTATION.md`, `verifier/` |
 | Independent recomputation of every KSR-83 contrast | PASS (mean and p within tolerance) | `analysis/REANALYSIS_RESULTS.json` |
 | Independent recomputation of every KSR-92 contrast | PASS (mean, p, decision class) | `analysis/REANALYSIS_RESULTS.json` |
 | Phase 3 factorial coverage | 9 of 10 cells present or approximate; SINGLE-GENERATION missing | `analysis/PHASE3_FACTORIAL_GAP.json` |
@@ -63,16 +67,11 @@ replicated".
 
 | Record | Official seal | Verdict | `authorizes` |
 |---|---|---|---|
-| KSR-83 | `OMEGA-000002072` | **ALLOWED** (after 2026-12-07 packaging fix) | **true** |
+| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
 | KSR-92 | `OMEGA-000002065` | ALLOWED | true |
 
-The earlier KSR-83 receipt `OMEGA-000002051` was **DENIED** at the `verifier`
-stage because four presentation files were outside the manifest. That denial is
-archived, not erased, in `evidence/ksr83-history/OMEGA-000002051-DENIED.json`.
-The current seal is `OMEGA-000002072` after the files were added to the manifest
-and the bundle verified 22/22. This is a packaging correction, not a scientific
-reversal, and the seal remains operator-issued. The earlier `OMEGA-000002016`
-label was never issued for KSR-83.
+KSR-83 is **not** a sealed/authorised record. The earlier `OMEGA-000002016`
+label was never issued for it. A denial is not an approval.
 
 ---
 
@@ -85,7 +84,7 @@ label was never issued for KSR-83.
 | Engine source withheld | IP | Cannot re-execute the invention engine; only record-level analysis. |
 | Task generator internal | Design | Held-out status is asserted, not independently provable. |
 | One host / one programme | Design | Common-mode and selection risks remain. |
-| No external timestamp of preregistrations | Provenance | Ordering of freeze vs run is asserted by the operator. |
+| No pre-run external timestamp of historical preregistrations | Provenance | Ordering of freeze vs run is operator-asserted; review-time package and pinned keys are now externally timestamped via DigiCert + Sectigo RFC 3161 TSAs (`anchors/verify_rfc3161.py`). |
 | No blinded external novelty judge | Evaluation | KSR-83 novelty is exact but internal. |
 | Self-consistent forgery accepted | Cryptographic limit | Seals and manifests prove integrity relative to an anchor, not truth. |
 

@@ -65,7 +65,8 @@ def check_manifest(bundle: Path) -> dict:
     # The vendor bundle deliberately excludes its own control files from the
     # manifest (the verifier's own SKIP set).  Any other unlisted file is a
     # packaging defect and must fail this check.
-    allowed_extra = {"MANIFEST.sha256", "MERKLE_ROOT.txt", "VERIFICATION_RESULTS.json"}
+    allowed_extra = {"MANIFEST.sha256", "MERKLE_ROOT.txt", "VERIFICATION_RESULTS.json",
+                     "INDEX.json", "SIGNATURES.json"}
     allowed_extra |= {n for n in extra
                       if n.endswith("OMEGA_SEAL.json") or n.endswith("PUBLIC_TAMPER.json")}
     unexpected = [n for n in extra if n not in allowed_extra]

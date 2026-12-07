@@ -29,14 +29,22 @@ jobs:
         run: |
           chmod +x setup.sh
           ./setup.sh
-      - name: Verify a vendored bundle explicitly (expected PARTIAL)
+      - name: Verify attested KSR-92 bundle (expected PASS, exit 0)
+        run: |
+          python -I verifier/cain_verify.py evidence/ksr92-attested --keys verifier/pinned_keys.json --require-signature --require-seal --json > ksr92-verify.json
+          cat ksr92-verify.json
+      - name: Verify attested KSR-83 bundle (expected PARTIAL, exit 3 — DENIED seal preserved)
         run: |
           set +e
-          python -I verifier/cain_verify.py evidence/ksr92 --keys verifier/pinned_keys.json --json > ksr92-verify.json
+          python -I verifier/cain_verify.py evidence/ksr83-attested --keys verifier/pinned_keys.json --require-signature --require-seal --json > ksr83-verify.json
           rc=$?
-          cat ksr92-verify.json
-          echo "exit=$rc (3 = PARTIAL: no detached signature published)"
+          cat ksr83-verify.json
+          echo "exit=$rc (3 = PARTIAL: Ed25519 signature valid; official seal OMEGA-000002051 is DENIED)"
           test "$rc" = "3" || exit 1
+      - name: Verify dual-TSA external RFC 3161 timestamp anchor offline
+        run: |
+          python -I anchors/verify_rfc3161.py > rfc3161-verify.json
+          cat rfc3161-verify.json
       - name: Fail if the claim gate claims external review
         run: |
           python - <<'PY'

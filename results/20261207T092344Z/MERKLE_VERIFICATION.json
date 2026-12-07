@@ -1,0 +1,518 @@
+{
+ "generated_at": "2026-12-07T09:23:53Z",
+ "records": [
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "amr-anchored-mission-receipt-2026-11-28",
+   "merkle_root": "9b34e87130958c58f3b749ddd21390b3e9f0430529e39dc29d11f5e8e7e8c55b",
+   "seal": "OMEGA-000000730",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "ccm-concurrent-claim-memory-2026-11-29",
+   "merkle_root": "aaac3b6e7b9b6249e7ea19bd8994f538df8fff25cba3c1c156fca0e88658da2e",
+   "seal": "OMEGA-000000868",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "clr-continual-governed-memory-2026-11-29",
+   "merkle_root": "c4d881ff2d2824f7f21934e33bff28af140e4e0eac8360bc4569f8ba304dd71e",
+   "seal": "OMEGA-000000871",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "cust-customer-harness-2026-11-29",
+   "merkle_root": "3c220cf90639e397c20353c964b6278dedc8d46b9683d8fb58df266dba4703d8",
+   "seal": "OMEGA-000000859",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e380m-shared-memory-2026-11-26",
+   "merkle_root": "5fa921b639b602fc7db444b490a923cf4b6d6242ceb60d889ed23625db9064f7",
+   "seal": "OMEGA-000000431",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e381m-shared-memory-missions-2026-11-26",
+   "merkle_root": "7719d8171ed7777c11d597552088e4b8395bf92cbe293705ab23e3cf6f6dc118",
+   "seal": "OMEGA-000000432",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382-memory-equivocation-2026-11-26",
+   "merkle_root": "08c0c117e29786a1bd9a443ed64b3278cf5e42870d5c400150390d0c0d85c9a4",
+   "seal": "OMEGA-000000435",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382f-federated-memory-2026-11-26",
+   "merkle_root": "f6ab17da4e21e5e10a0eec36bc4bdef7ebe6662add89a4f62a6768be9689a102",
+   "seal": "OMEGA-000000436",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382m-writer-quorum-2026-11-26",
+   "merkle_root": "5456ff55dd04d390a95ab413a16b4b23442ec71898ac2d8326f58d07a0da09a1",
+   "seal": "OMEGA-000000433",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+   "merkle_root": "df24a56c18a5a341e3f6c4b451e2c97e35bd3f6993a5e3e45fb7474ccb0cdd52",
+   "seal": "OMEGA-000000438",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e383m-durable-memory-2026-11-26",
+   "merkle_root": "3f8c34a7063eafc88c03a736798651cb891f5133bd1fc0d5c06f2ed938c7bcbf",
+   "seal": "OMEGA-000000434",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e384f-durable-federated-memory-2026-11-26",
+   "merkle_root": "73e4909c80de541b9fac9b3f2f97cd5b870ede2b4d2f3d54d6a6a382ef8ca78a",
+   "seal": "OMEGA-000000442",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e384m-effect-intent-2026-11-26",
+   "merkle_root": "936dab02626f54d45a1966b8e751d6c619a70fce391db82e27c2c6e58b1c714f",
+   "seal": "OMEGA-000000439",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e385-anchor-lag-window-2026-11-26",
+   "merkle_root": "c4357114e240e7bbba495029748a40ffe73d7de257e719d2b1dacb019deb6bc8",
+   "seal": "OMEGA-000000445",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e386f-cross-domain-conflict-2026-11-26",
+   "merkle_root": "dba3578a84aa0fab243580223fc0e63ad78c48194ef270437448758e4f45c6e4",
+   "seal": "OMEGA-000000448",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e387-anchor-quorum-2026-11-26",
+   "merkle_root": "497887461cdb41d43630eea2d84890101e6f345e24de5c7931c55d1b319e1aad",
+   "seal": "OMEGA-000000451",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+   "merkle_root": "54437d6bf6f1c73b65bc1db4f4688424310fabcd519558987a6474dc26b05e93",
+   "seal": "OMEGA-000000455",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e388-quorum-frontier-2026-11-26",
+   "merkle_root": "e0337740883a9b2fe7e4ee125a24bbe2a6383d4ecb1b4ad4b29b0d7e1a486501",
+   "seal": "OMEGA-000000456",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e389-correlated-failures-2026-11-26",
+   "merkle_root": "e80cda2d606dc1f9c474ab68a04ced98cb9e04be4be6ffd019564bbc7dc8442f",
+   "seal": "OMEGA-000000463",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+   "merkle_root": "7dd4f5f3ff9b3ae3271edd4b9788882e4ec133c980af33dda7136af0a24ae929",
+   "seal": "OMEGA-000000437",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e392a-disagreement-audit-2026-11-26",
+   "merkle_root": "afcf39bcc6873e6c4c2dbf86de6adcd89a1d2f61f168ed09e8772763e7b72422",
+   "seal": "OMEGA-000000440",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e392m-two-host-memory-2026-11-26",
+   "merkle_root": "8b59b481051325725a1527c662e5ee968aad5469aca2494ad80d531ed1a728d0",
+   "seal": "OMEGA-000000443",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+   "merkle_root": "50dcf710fa7d0477737fac028f8f0246a82c71a8a67e7851e0f76335167f44e2",
+   "seal": "OMEGA-000000450",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+   "merkle_root": "a7c7169c51f52073aaeb42d351cd041b70a5e8a35842b63ec793f89b26cbba6d",
+   "seal": "OMEGA-000000449",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e394m-compaction-2026-11-26",
+   "merkle_root": "1b8b2eeae73c8d9eab33a97ce2b1bf8dab1c1e352f401d0722265f47a18134d9",
+   "seal": "OMEGA-000000447",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e395m-selective-disclosure-2026-11-26",
+   "merkle_root": "e1587d4238f882b67f242d5711fd4f2b8e9077c503900cc07400aab8b2073939",
+   "seal": "OMEGA-000000453",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e396r-replicated-apply-2026-11-26",
+   "merkle_root": "8a9e81cf7954043e7e58653e9b17b9fec24d8e7f92faadd175fc3664af55e959",
+   "seal": "OMEGA-000000454",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e397m-client-enforced-scope-2026-11-26",
+   "merkle_root": "be1235930059f9fec09945a0866308af17bd8c72ac692d03aaa43262e88da7b0",
+   "seal": "OMEGA-000000459",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e397r-per-replica-proofs-2026-11-26",
+   "merkle_root": "4a2c24cf526611eada7b32fe1a1a616cb870ff8d83d7c0f7e7a11a30be4f9e1f",
+   "seal": "OMEGA-000000458",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e398m-revocation-freshness-2026-11-26",
+   "merkle_root": "464da062e9b9201dc4e8a467e3dcdd6d23806382cbfbc4c086a6152604b625c9",
+   "seal": "OMEGA-000000462",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e398q-qualifier-integrity-2026-11-26",
+   "merkle_root": "30832b733b6f7424c333ebc930dd1ce7cdd037b6ec229e0025e80d493f7e0a69",
+   "seal": "OMEGA-000000475",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e399r-cross-host-proof-2026-11-26",
+   "merkle_root": "ccf0388fa5d9484dcfa84e37e4cfb0a555d43e883a45659dcc608f949d040412",
+   "seal": "OMEGA-000000464",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e400c-public-credibility-2026-11-26",
+   "merkle_root": "67d2b272ec6ac8512bb46769d5fba46082b3ee47952247a10ab5376a68950533",
+   "seal": "OMEGA-000000467",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e400r-chained-epochs-2026-11-26",
+   "merkle_root": "b7f61ae134ba91b53f1271071ce0faa69a430f4121220f957a2bed8e000ccded",
+   "seal": "OMEGA-000000466",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e401-epoch-key-continuity-2026-11-26",
+   "merkle_root": "44881ddcaa2b676c8ca551e42f55b12a544c1d98185cec6d095b71f4b6e29d4d",
+   "seal": "OMEGA-000000469",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e401m-grant-attenuation-2026-11-26",
+   "merkle_root": "598d02f67cde0c362ae3f0623a4b58de9350e3ad8d606990dffd419cc3b3c21c",
+   "seal": "OMEGA-000000473",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e402c-identity-regeneration-2026-11-26",
+   "merkle_root": "137942a34582ffaa18c20a94a25d491f6ec24269b495032934d414406cbbf85c",
+   "seal": "OMEGA-000000474",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e402r-cross-host-epochs-2026-11-26",
+   "merkle_root": "1d65aada7ec86ab2767a1e8d765f6d8fb0562c003a4aeb290b6cc2b4a8867c8d",
+   "seal": "OMEGA-000000472",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e403m-governed-memory-rsi-2026-11-27",
+   "merkle_root": "7924dc72d6e0bfc94d67abe739f3699353b668eca801dde2f2be3aec582a0282",
+   "seal": "OMEGA-000000553",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+   "merkle_root": "ca9297476318656b0c04afa3a68de1c12626a24ab4385bfc6ec67bbc27620a37",
+   "seal": "OMEGA-000000555",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405m-drift-breaks-champion-2026-11-27",
+   "merkle_root": "462aad994c76f267c7cb24df78a52c03615d9023c0da89be031f7ce7e367b8c0",
+   "seal": "OMEGA-000000563",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405x-controlled-drift-2026-11-27",
+   "merkle_root": "4bce92c5bbef71e263fbe6e7835e71f13969574705c5691d627c69201209133d",
+   "seal": "OMEGA-000000566",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405z-frozen-exploration-2026-11-27",
+   "merkle_root": "21bd2ff17f92cd7138cb97e135331d9c346c5f5a34bee263955b648431ef0cab",
+   "seal": "OMEGA-000000570",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e408r-shared-memory-rsi-2026-11-27",
+   "merkle_root": "cef2d260871d39f03f7d95c15615aaedb9fb624fb2a1f78f58dbb399e5cddd81",
+   "seal": "OMEGA-000000554",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e410m-shared-memory-rsi-2026-11-27",
+   "merkle_root": "432ab0a5770669e9388a53739ff909f82da986623cf8477904d52f66a65e7f6b",
+   "seal": "OMEGA-000000558",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+   "merkle_root": "9db20759f24e2bae36d25c0d9a7a10cd674ed07f0b9d55501075cae9a3cc2451",
+   "seal": "OMEGA-000000564",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e412m-verified-memory-2026-11-27",
+   "merkle_root": "f7646f20858e0e8485985673a0978b12fc6ad67aa7c15e25cf98130539c1b9d0",
+   "seal": "OMEGA-000000560",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e413m-verified-memory-2026-11-27",
+   "merkle_root": "c18c545c2bf434daf70a82d6c349a3d33503c3d2aefe16e2b290530d2f2268f1",
+   "seal": "OMEGA-000000571",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e414q-byzantine-tolerance-2026-11-27",
+   "merkle_root": "27a1c218af99467874891e502f7fc431610289bacf1b7d497bd83fdf47c5a205",
+   "seal": "OMEGA-000000565",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+   "merkle_root": "1f93eb05be5fa76230284a4f5ffb9013d08226438655b4d9799e5408dcb1b147",
+   "seal": "OMEGA-000000562",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+   "merkle_root": "5ad97bf6436b32cd54797e7bf48ee1c3a47b58a11e37234747e8e0b963b71605",
+   "seal": "OMEGA-000000559",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e418m-partition-recovery-2026-11-27",
+   "merkle_root": "b6dda320438dc65e03fea260ac9e85a01293018015c17a515eaafe56e4a71777",
+   "seal": "OMEGA-000000567",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "fmr-federated-memory-2026-11-27",
+   "merkle_root": "1f3738807f5bd8391c4fbab02465ce5afeff0a4ceb5d0259f2339a46a84fa6ab",
+   "seal": "OMEGA-000000709",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "gmr-governed-mission-receipt-2026-11-28",
+   "merkle_root": "9bece4e7ec6ac861f7b8c56103a4aba89cbf7727967237902697be3f2c13edbe",
+   "seal": "OMEGA-000000725",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "mlr-two-party-ledger-2026-11-28",
+   "merkle_root": "f987d0a5a70580c34b7dbaf14d793229ada06c9a1740359b897015a313ad0e91",
+   "seal": "OMEGA-000000768",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "mvc-customer-verifier-2026-11-28",
+   "merkle_root": "1d1f5edb365a9cd96061410d9b2ed18fc121f5460c1debe38019e2d2b4073e8e",
+   "seal": "OMEGA-000000772",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "omr-operational-mission-receipt-2026-11-28",
+   "merkle_root": "ff31547657ea480136a7374aaac53c55732441f8091869c5000964c7d2a419cf",
+   "seal": "OMEGA-000000766",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-governed-workload-2026-11-29",
+   "merkle_root": "b13e066e0d865bb85fc4aaba3e30f5de4e842b0a4db8a95aa1baa8207fc36347",
+   "seal": "OMEGA-000000855",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-memory-multi-agent-2026-11-29",
+   "merkle_root": "4a48132a2734cf05cb64e9caba07ee180c3fdf7f27df5f6bcde257649a0a4f2f",
+   "seal": "OMEGA-000000865",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-precision-repair-2026-11-29",
+   "merkle_root": "118723394534bf08e6fb8d9e2d219a20663d076855cf5b536fecb3c3b2c69ce7",
+   "seal": "OMEGA-000000863",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
+   "merkle_root": "d192a380b19cc97ee8591cc9af8b60aed69f54cde899961a484d756f5fbef23c",
+   "seal": "OMEGA-000000854",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "rmj-revocation-monotone-2026-11-28",
+   "merkle_root": "6b3910bfecf760b076eb8f7df584b2d80cc4ac6eedcfe6883e9519c509f2a47f",
+   "seal": "OMEGA-000000771",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "rwm-real-workload-2026-11-29",
+   "merkle_root": "8ec2f53241fe303c8d7eed07237ed9ccd10deb9124906267714a66f31ca9def2",
+   "seal": "OMEGA-000000862",
+   "matches": true,
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "tsm-tombstone-merge-2026-11-28",
+   "merkle_root": "160949d66f1321e644a6e5dc36752421a8556560f4b6d597bfda71fe9e85c52e",
+   "seal": "OMEGA-000000764",
+   "matches": true,
+   "status": "PASS"
+  }
+ ],
+ "status": "PASS"
+}

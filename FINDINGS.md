@@ -1,0 +1,101 @@
+# Audit findings and remediation
+
+These are findings from the 2026-12-07 execution against public `github.com/cainstudio` repositories. They are
+infrastructure findings. None of them is a scientific result.
+
+## F1 — The quick profile reported 31 "unexplained failures" that were not evidence failures
+
+**Observed.** Running the shipped `verify_all.py` in its default 60-second profile against six repositories
+concurrently produced exit code 1 and 31 unexplained failures (7 + 3 + 8 + 13 across four repositories).
+
+**Root cause.** Two distinct environmental causes, both mislabelled `FAIL`:
+
+- `ModuleNotFoundError: numpy` (7 bundles) and `sympy` (1 bundle);
+- verifier timeouts after the sampler shrank the per-verifier deadline to 5–32 seconds because six repositories
+  were competing for the same CPU.
+
+**Control.** Re-running only the affected bundles in full profile with `numpy` and `sympy` installed passed
+**23/23** exit-0 control runs. No hash mismatch was found in any of them.
+
+**Fix.** The new status taxonomy classifies a missing optional dependency and a timeout as `BLOCKED`, never `FAIL`
+and never `PASS`. A blocked check is not a pass.
+
+## F2 — The documented dependency claim was false
+
+**Observed.** Every repository README said `pip install cryptography` is the only dependency. Eight bundles require
+`numpy` or `sympy`.
+
+**Fix.** Added `requirements-audit.txt` with pinned versions and documented that a missing optional dependency is
+`BLOCKED`.
+
+## F3 — `VERIFY_TIMING.json` was identical across repositories
+
+**Observed.** All six evidence repositories shipped the same `VERIFY_TIMING.json` with 698 entries and a total
+estimate of 5,605 seconds, although the repositories contain between 52 and 344 bundles. The sampler used estimates
+for bundles that were not present.
+
+**Impact.** Misleading sampling and misleading time budgets; it does not forge evidence.
+
+**Fix.** The runner records actual wall-clock time per repository and treats the timing file as advisory. A
+repository-specific timing file should be regenerated from a full run rather than copied.
+
+## F4 — Local `INDEX.json` covers only a subset of bundles
+
+**Observed.** In `cain-42-early-rsi-e129-e300`, only 102 of 147 bundles had a local seal mapping, so
+`merkle_root_matches_seal` was `null` for the rest. This is not a mismatch; the global seal index lives in
+`cain-42-verifier-kits`. The tool did not say so clearly.
+
+**Fix.** The report distinguishes `merkle_checked` from `merkle_root_matches_seal` and documents that a missing
+local mapping is "not checked here", not "failed".
+
+## F5 — Reference results were written but never compared at run time
+
+**Observed.** `verify_all.py` wrote `VERIFY_RESULTS.json` but did not compare it with `REFERENCE_RESULTS.json`.
+
+**Fix.** Added an explicit comparison. Disagreements are reported in `REFERENCE_RESULTS_COMPARISON.json`; neither
+file is edited. Exit code `3` means "reference disagreement only".
+
+## F6 — No adversarial tamper suite shipped with the evidence repos
+
+**Observed.** The verifiers detected the mutations tested manually (byte flip, Merkle root change, seal verdict
+change), but there was no reproducible A–O suite a reviewer could run.
+
+**Fix.** Added `tools/tamper_suite.py`, which runs 15 attacks on temporary copies and asserts rejection. On
+2026-12-07 it rejected **15/15** and confirmed the source tree was unchanged.
+
+## F7 — Key trust was pinned only inside the vendor's own repositories
+
+**Observed.** The OMEGA decision key is served from `cainstudio.online` and pinned in `cain-42-verifier-kits`.
+The fingerprint recomputes correctly and matches the issuer endpoint, but both are controlled by the same
+organisation.
+
+**Fix (partial).** Added machine-readable key trust metadata with fingerprints, roles, validity, rotation, and a
+revocation list; added a verifier that refuses a trust file located inside the bundle under test. This does **not**
+create independent trust. Independent attestation remains `BLOCKED`.
+
+## F8 — Seal verification was not re-run as a set
+
+**Observed.** The seal verifier existed, but the audit had not proven the whole published set.
+
+**Result.** In this audit, **710/710** seals verified against the pinned key (all authentic; authorizing seals are
+correctly reported as outside their 30-second window, i.e. no longer redeemable). That is an authenticity result,
+not a scientific one.
+
+## F9 — Status lines could be read as a single PASS
+
+**Observed.** A reader could see "verification passed" and infer scientific validity.
+
+**Fix.** Separate verdicts for cryptographic integrity, experimental reproducibility, scientific validity, and
+independent replication. No combined badge.
+
+## What was not fixed
+
+- Independent key attestation.
+- Engine source availability.
+- External scientific replication.
+- External security audit.
+- The KSR-83 vs E383 cross-domain conflict.
+- Vendor control of hosting and signing.
+
+Those require a different legal entity, a different reviewer, or information the vendor has withheld. They are
+reported as open blockers, not papered over.

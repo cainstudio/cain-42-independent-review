@@ -1,0 +1,6 @@
+# Pinned dependencies for the independent review kit.
+# These are the versions used in the 2026-12-07 audit run.
+# A reviewer on a different platform may relax the pins, but must record actual versions.
+cryptography==51.0.1
+numpy==2.5.5
+sympy==1.14.0

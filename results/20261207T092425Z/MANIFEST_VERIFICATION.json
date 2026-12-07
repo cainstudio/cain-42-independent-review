@@ -1,0 +1,582 @@
+{
+ "generated_at": "2026-12-07T09:25:02Z",
+ "records": [
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "amr-anchored-mission-receipt-2026-11-28",
+   "manifest": "AMR_MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "ccm-concurrent-claim-memory-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 69,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "clr-continual-governed-memory-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "cust-customer-harness-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 5,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e380m-shared-memory-2026-11-26",
+   "manifest": "E380-M_MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e381m-shared-memory-missions-2026-11-26",
+   "manifest": "E381M_MANIFEST.json",
+   "files_hashed": 12,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382-memory-equivocation-2026-11-26",
+   "manifest": "E382_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382f-federated-memory-2026-11-26",
+   "manifest": "E382F_MANIFEST.json",
+   "files_hashed": 12,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e382m-writer-quorum-2026-11-26",
+   "manifest": "E382M_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+   "manifest": "SHA256SUMS",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e383m-durable-memory-2026-11-26",
+   "manifest": "E383-M_MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e384f-durable-federated-memory-2026-11-26",
+   "manifest": "E384F_MANIFEST.json",
+   "files_hashed": 12,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e384m-effect-intent-2026-11-26",
+   "manifest": "E384-M_MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e385-anchor-lag-window-2026-11-26",
+   "manifest": "E385_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e386f-cross-domain-conflict-2026-11-26",
+   "manifest": "E386F_MANIFEST.json",
+   "files_hashed": 12,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e387-anchor-quorum-2026-11-26",
+   "manifest": "E387_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e387f-fallible-conflict-auditor-2026-11-26",
+   "manifest": "E387F_MANIFEST.json",
+   "files_hashed": 12,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e388-quorum-frontier-2026-11-26",
+   "manifest": "E388_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e389-correlated-failures-2026-11-26",
+   "manifest": "E389_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+   "manifest": "E391M_MANIFEST.json",
+   "files_hashed": 17,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e392a-disagreement-audit-2026-11-26",
+   "manifest": "E392A_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e392m-two-host-memory-2026-11-26",
+   "manifest": "E392M_MANIFEST.json",
+   "files_hashed": 19,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+   "manifest": "E393M_MANIFEST.json",
+   "files_hashed": 21,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e393s-shared-memory-doctrine-2026-11-26",
+   "manifest": "E393S_MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e394m-compaction-2026-11-26",
+   "manifest": "E394-M_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e395m-selective-disclosure-2026-11-26",
+   "manifest": "E395-M_MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e396r-replicated-apply-2026-11-26",
+   "manifest": "E396R_MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e397m-client-enforced-scope-2026-11-26",
+   "manifest": "E397-M_MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e397r-per-replica-proofs-2026-11-26",
+   "manifest": "E397R_MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e398m-revocation-freshness-2026-11-26",
+   "manifest": "E398-M_MANIFEST.json",
+   "files_hashed": 18,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e398q-qualifier-integrity-2026-11-26",
+   "manifest": "E398Q_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e399r-cross-host-proof-2026-11-26",
+   "manifest": "E399R_MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e400c-public-credibility-2026-11-26",
+   "manifest": null,
+   "files_hashed": 0,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e400r-chained-epochs-2026-11-26",
+   "manifest": "E400R_MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e401-epoch-key-continuity-2026-11-26",
+   "manifest": "E401_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e401m-grant-attenuation-2026-11-26",
+   "manifest": "E401-M_MANIFEST.json",
+   "files_hashed": 18,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e402c-identity-regeneration-2026-11-26",
+   "manifest": null,
+   "files_hashed": 0,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e402r-cross-host-epochs-2026-11-26",
+   "manifest": "E402R_MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e403m-governed-memory-rsi-2026-11-27",
+   "manifest": "E403M_MANIFEST.json",
+   "files_hashed": 14,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+   "manifest": "E404M_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405m-drift-breaks-champion-2026-11-27",
+   "manifest": "E405M_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405x-controlled-drift-2026-11-27",
+   "manifest": "E405X_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e405z-frozen-exploration-2026-11-27",
+   "manifest": "E405Z_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e408r-shared-memory-rsi-2026-11-27",
+   "manifest": "E408-R_MANIFEST.json",
+   "files_hashed": 24,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e410m-shared-memory-rsi-2026-11-27",
+   "manifest": "E410-M_MANIFEST.json",
+   "files_hashed": 25,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+   "manifest": "E411-M_MANIFEST.json",
+   "files_hashed": 20,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e412m-verified-memory-2026-11-27",
+   "manifest": "E412-M_MANIFEST.json",
+   "files_hashed": 32,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e413m-verified-memory-2026-11-27",
+   "manifest": "E413-M_MANIFEST.json",
+   "files_hashed": 30,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e414q-byzantine-tolerance-2026-11-27",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 16,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e416r-code-rsi-crosshost-2026-11-27",
+   "manifest": "E416-R_MANIFEST.json",
+   "files_hashed": 17,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e417m-cross-host-memory-rsi-2026-11-27",
+   "manifest": "E417M_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "e418m-partition-recovery-2026-11-27",
+   "manifest": "E418M_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "fmr-federated-memory-2026-11-27",
+   "manifest": "FMR_MANIFEST.json",
+   "files_hashed": 12,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "gmr-governed-mission-receipt-2026-11-28",
+   "manifest": "GMR_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "mlr-two-party-ledger-2026-11-28",
+   "manifest": "MLR_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "mvc-customer-verifier-2026-11-28",
+   "manifest": "MVC_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "omr-operational-mission-receipt-2026-11-28",
+   "manifest": "OMR_MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-governed-workload-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 8,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-memory-multi-agent-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 6,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-precision-repair-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 7,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "rmj-revocation-monotone-2026-11-28",
+   "manifest": "RMJ_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "rwm-real-workload-2026-11-29",
+   "manifest": "MANIFEST.json",
+   "files_hashed": 15,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  },
+  {
+   "repo": "cain-42-governed-shared-memory",
+   "bundle": "tsm-tombstone-merge-2026-11-28",
+   "manifest": "TSM_MANIFEST.json",
+   "files_hashed": 13,
+   "hash_mismatch": [],
+   "missing": [],
+   "status": "PASS"
+  }
+ ],
+ "status": "PASS"
+}

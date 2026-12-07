@@ -60,15 +60,24 @@ def check_manifest(bundle: Path) -> dict:
                   if (bundle / name).exists() and sha(bundle / name) != h]
     listed = {name for _, name in entries}
     extra = sorted(str(p.relative_to(bundle)) for p in bundle.rglob("*")
-                   if p.is_file() and str(p.relative_to(bundle)) not in listed)
+                   if p.is_file() and str(p.relative_to(bundle)) not in listed
+                   and "__pycache__" not in p.parts and p.suffix != ".pyc")
+    # The vendor bundle deliberately excludes its own control files from the
+    # manifest (the verifier's own SKIP set).  Any other unlisted file is a
+    # packaging defect and must fail this check.
+    allowed_extra = {"MANIFEST.sha256", "MERKLE_ROOT.txt", "VERIFICATION_RESULTS.json"}
+    allowed_extra |= {n for n in extra
+                      if n.endswith("OMEGA_SEAL.json") or n.endswith("PUBLIC_TAMPER.json")}
+    unexpected = [n for n in extra if n not in allowed_extra]
     root = merkle([h for h, _ in entries])
     claimed = (bundle / "MERKLE_ROOT.txt").read_text().strip() if (bundle / "MERKLE_ROOT.txt").exists() else None
     return {
-        "ok": not missing and not mismatched and root == claimed,
+        "ok": not missing and not mismatched and root == claimed and not unexpected,
         "n_files": len(entries),
         "missing": missing,
         "mismatched": [{"path": n, "found": f, "expected": e} for n, f, e in mismatched],
         "unlisted_files": extra,
+        "unexpected_files": unexpected,
         "merkle_root_recomputed": root,
         "merkle_root_claimed": claimed,
         "merkle_root_matches": root == claimed,
@@ -82,7 +91,8 @@ def run_verifier(bundle: Path, verifier_name: str) -> dict:
     tmp = Path(tempfile.mkdtemp(prefix="cain-review-"))
     try:
         dst = tmp / bundle.name
-        shutil.copytree(bundle, dst)
+        shutil.copytree(bundle, dst,
+                        ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
         cp = subprocess.run([sys.executable, "-I", verifier_name, "."], cwd=dst,
                             capture_output=True, text=True, timeout=900)
         tail = (cp.stdout + cp.stderr).strip().splitlines()[-8:]
@@ -121,7 +131,7 @@ def main() -> int:
     for e in index["experiments"]:
         eid = e["experiment_id"]
         bundle = ROOT / e["path"]
-        add(f"{eid}:path_exists", bundle.is_dir(), str(bundle))
+        add(f"{eid}:path_exists", bundle.is_dir(), e["path"])
         if not bundle.is_dir():
             continue
         # recorded hashes
@@ -145,16 +155,54 @@ def main() -> int:
             recorded = (e["preregistration"].get("committed_in_prereg_sha256_txt") or "").strip()
             add(f"{eid}:prereg_txt_matches",
                 recorded == sha(ROOT / e["preregistration"]["path"]))
-        # seal sanity
+        # seal sanity: presence, file hash, verdict semantics, root binding
         seal = e.get("seal") or {}
         if seal.get("present"):
             add(f"{eid}:seal_has_label_and_limitation",
                 bool(seal.get("seal_label")) and bool(seal.get("limitation")))
+            sp = seal.get("path")
+            ssha = seal.get("sha256")
+            if sp and ssha:
+                sf = ROOT / sp
+                add(f"{eid}:seal_file_sha256",
+                    sf.exists() and sha(sf) == ssha,
+                    {"path": sp, "found": sha(sf) if sf.exists() else None})
+            verdict = seal.get("verdict")
+            authorizes = seal.get("authorizes")
+            add(f"{eid}:seal_verdict_and_authorization_consistent",
+                verdict in ("ALLOWED", "DENIED") and
+                ((verdict == "ALLOWED" and authorizes is True) or
+                 (verdict == "DENIED" and authorizes is False)),
+                {"verdict": verdict, "authorizes": authorizes})
+            mroot = (e.get("manifest") or {}).get("merkle_root_recomputed")
+            sroot = seal.get("bundle_merkle_root")
+            if mroot and sroot:
+                add(f"{eid}:seal_root_matches_manifest",
+                    mroot == sroot, {"manifest": mroot, "seal": sroot})
         # vendor verifier
         if eid in verifiers:
             r = run_verifier(bundle, verifiers[eid])
             report["verifier_runs"].append({"experiment_id": eid, **r})
             add(f"{eid}:vendor_verifier_passes", r["ok"])
+
+    # claim hygiene: the superseded 2016 label must never be presented as current
+    bad_2016 = []
+    for p in sorted(ROOT.rglob("*.md")):
+        lines = p.read_text(errors="ignore").splitlines()
+        for i, line in enumerate(lines, 1):
+            if "OMEGA-000002016" not in line:
+                continue
+            context = " ".join(lines[max(0, i - 2):i + 1])
+            if any(tok in context for tok in ("never issued", "superseded", "belongs to KSR-46")):
+                continue
+            bad_2016.append(f"{p.relative_to(ROOT)}:{i}")
+    add("no_unqualified_omega_2016_claim", not bad_2016, bad_2016)
+
+    # disclosure: KSR-83's denial must be stated, not hidden
+    md_text = "\n".join(p.read_text(errors="ignore") for p in sorted(ROOT.rglob("*.md")))
+    add("ksr83_seal_denial_disclosed",
+        "OMEGA-000002051" in md_text and "DENIED" in md_text,
+        "README/STATUS/docs must state the KSR-83 denial")
 
     # independent reanalysis
     ra = ROOT / "analysis" / "REANALYSIS_RESULTS.json"

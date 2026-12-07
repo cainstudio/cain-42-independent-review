@@ -1,5 +1,10 @@
 # Audit acceptance criteria
 
+> **Scope note (2026-12-07):** This is a vendor-run pre-submission audit. It is
+> not an independent third-party audit, and no unaffiliated reviewer has signed
+> it. Criteria that require an external party are marked `FAIL`/`BLOCKED`, not
+> papered over.
+
 This is the literal acceptance table. A criterion is `PASS` only if it was actually executed and met. `PARTIAL`,
 `FAIL`, and `BLOCKED` are used where they apply. There is no overall green badge.
 

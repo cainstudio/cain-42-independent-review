@@ -46,7 +46,8 @@ def manifest_info(bundle: Path) -> dict:
         entries.append({"path": name, "sha256": h, "bytes": (bundle / name).stat().st_size})
     listed = {e["path"] for e in entries}
     extra = sorted(str(p.relative_to(bundle)) for p in bundle.rglob("*")
-                   if p.is_file() and str(p.relative_to(bundle)) not in listed)
+                   if p.is_file() and str(p.relative_to(bundle)) not in listed
+                   and "__pycache__" not in p.parts and p.suffix != ".pyc")
     root = merkle([e["sha256"] for e in entries])
     claimed = (bundle / "MERKLE_ROOT.txt").read_text().strip()
     return {
@@ -67,13 +68,20 @@ def seal_info(bundle: Path, name: str) -> dict:
     d = json.loads(p.read_text())
     return {
         "present": True,
+        "path": str(p.relative_to(ROOT)),
+        "sha256": sha(p),
         "seal_label": d.get("seal_label"),
         "seal_number": d.get("seal_number"),
         "verdict": d.get("verdict"),
+        "authorizes": d.get("authorizes") if "authorizes" in d
+        else (d.get("verdict") == "ALLOWED"),
+        "authorizes_basis": "record" if "authorizes" in d else "inferred_from_verdict",
+        "blocked": d.get("blocked"),
+        "stages": d.get("stages"),
         "bundle_merkle_root": d.get("bundle_merkle_root"),
         "issuer": "operator-controlled OMEGA seal service",
         "means": d.get("means") or "Integrity of the record at sealing time. Not external review, not scientific truth.",
-        "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement.",
+        "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement. A DENIED verdict is a signed denial, not an approval.",
     }
 
 

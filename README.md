@@ -131,9 +131,15 @@ procedure.
 | `keys/` | Pinned trust metadata and revocation list |
 | `results/` | Actual generated audit output |
 | `AUDIT_ACCEPTANCE.md` | Literal pass/partial/fail/blocked table for the audit criteria |
+| `THIRD_PARTY_AUDIT_REPORT.md` | **Vendor-run pre-submission infrastructure audit — not an independent third-party audit** |
+| `FINDINGS.md` | Findings and remediation from that vendor-run audit |
 | `ksr-deep-audit/` | Companion deep re-analysis of KSR-83/KSR-92, calibration, and the self-consistent-forgery limit |
 
 ## Honest bottom line
 
 The infrastructure is ready for hostile examination. The science is not established. If a reviewer finds a
 failure, publish it here as readily as a pass. A failed check is more useful than a flattering one.
+
+Current vendor-run infrastructure verdict: **`BLOCKED`** — 766 PASS, 5 known FAIL, 3 BLOCKED, 0 unexplained.
+Scientific validity: **`NOT ESTABLISHED`**. Independent review: **0 attestations**. See
+`AUDIT_ACCEPTANCE.md` and `THIRD_PARTY_AUDIT_REPORT.md`.

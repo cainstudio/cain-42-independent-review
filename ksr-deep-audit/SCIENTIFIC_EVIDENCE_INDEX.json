@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.scientific_evidence_index.v1",
- "generated_utc": "2026-12-07T10:08:50Z",
+ "generated_utc": "2026-12-07T11:09:41Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "package_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
- "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
+ "package_commit": "c4ff6f9b4497b44ceec1e7fd58256a323131ef02",
+ "upstream_git_commit": "c4ff6f9b4497b44ceec1e7fd58256a323131ef02",
  "review_milestones": {
   "ready_for_independent_review": true,
   "independently_reviewed": false,
@@ -17,7 +17,7 @@
    "title": "Certified invention and the measured limits of recursive meta-improvement",
    "path": "evidence/ksr83",
    "upstream_path": "artifacts/ksr83",
-   "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
+   "upstream_git_commit": "c4ff6f9b4497b44ceec1e7fd58256a323131ef02",
    "preregistration": {
     "path": "evidence/ksr83/KSR83_PREREGISTRATION.json",
     "sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
@@ -56,13 +56,19 @@
    },
    "seal": {
     "present": true,
+    "path": "evidence/ksr83/KSR83_OMEGA_SEAL.json",
+    "sha256": "1e193ec08db4793dd168fbd898aa9fc87fe2a5429971a41d1f331fb0378a04eb",
     "seal_label": "OMEGA-000002051",
     "seal_number": 2051,
     "verdict": "DENIED",
+    "authorizes": false,
+    "authorizes_basis": "inferred_from_verdict",
+    "blocked": null,
+    "stages": null,
     "bundle_merkle_root": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
     "issuer": "operator-controlled OMEGA seal service",
     "means": "Integrity of the record at sealing time. Not external review, not scientific truth.",
-    "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement."
+    "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement. A DENIED verdict is a signed denial, not an approval."
    },
    "engine_source": "WITHHELD (hashes listed in the preregistration)",
    "external_review": "NOT_OBTAINED",
@@ -81,7 +87,7 @@
    "title": "Shared mechanism discovery: reuse, transfer and second-order nulls",
    "path": "evidence/ksr92",
    "upstream_path": "artifacts/ksr92",
-   "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
+   "upstream_git_commit": "c4ff6f9b4497b44ceec1e7fd58256a323131ef02",
    "preregistration": {
     "path": "evidence/ksr92/KSR92_PREREGISTRATION.json",
     "sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0",
@@ -119,13 +125,19 @@
    },
    "seal": {
     "present": true,
+    "path": "evidence/ksr92/KSR92_OMEGA_SEAL.json",
+    "sha256": "8dc818a825778bfe88c5e0ed76eb16c3440f07f02fb5fa2133829b2a057e7fa5",
     "seal_label": "OMEGA-000002065",
     "seal_number": 2065,
     "verdict": "ALLOWED",
+    "authorizes": true,
+    "authorizes_basis": "inferred_from_verdict",
+    "blocked": null,
+    "stages": null,
     "bundle_merkle_root": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
     "issuer": "operator-controlled OMEGA seal service",
     "means": "Integrity of the record at sealing time (verifier 15/15 + IP guard). Not external review, not scientific truth.",
-    "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement."
+    "limitation": "A seal proves that an operator-signed record existed at a point in time; it is not an independent scientific endorsement. A DENIED verdict is a signed denial, not an approval."
    },
    "engine_source": "WITHHELD (hashes listed in the preregistration)",
    "external_review": "NOT_OBTAINED",
@@ -141,7 +153,7 @@
    "title": "Curated KSR-39..KSR-50 evidence package (positive and null results)",
    "path": "evidence/rsi-evidence-2026-12-05",
    "upstream_path": "rsi-evidence/2026-12-05",
-   "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
+   "upstream_git_commit": "c4ff6f9b4497b44ceec1e7fd58256a323131ef02",
    "preregistration": {
     "note": "per-experiment preregistrations inside the package"
    },

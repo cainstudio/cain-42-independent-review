@@ -115,14 +115,24 @@ It is **not**:
 - a substitute for replication;
 - a proof that the operator did not fabricate the record.
 
-The seal record itself says this. For KSR-92:
+The seal record itself says this. The two records have different seal outcomes:
+
+| Record | Seal | Verdict | `authorizes` | Meaning |
+|---|---|---|---|---|
+| KSR-83 | `OMEGA-000002051` | **DENIED** | **false** | The seal service said NO at the `verifier` stage (packaging: unlisted presentation files). The published record is a signed denial, not an authorisation. |
+| KSR-92 | `OMEGA-000002065` | ALLOWED | true | Every stage passed at sealing time. |
+
+For KSR-92:
 
 > "Integrity of the record at sealing time (verifier 15/15 + IP guard). Not
 > external review, not scientific truth."
 
-For KSR-83, the seal record was corrected: an earlier label was superseded by the
-official seal, and the record says so. This is a good sign for provenance
-discipline, but it is still operator-issued.
+For KSR-83, an earlier version hard-coded `OMEGA-000002016`, a label that was
+never issued for this bundle (it belongs to KSR-46); the record now says so.
+That correction is honest and is disclosed in the record, but it does **not**
+turn the denial into an approval. The vendored bundle verifies 22/22 because the
+unlisted presentation files were removed; that is a packaging fix, not a
+re-seal. **Do not describe KSR-83 as sealed, allowed or authorised.**
 
 ---
 
@@ -146,6 +156,13 @@ verdict, rewrites the manifest and Merkle root, and the vendor verifier accepts
 the result. This is not a bug in the verifier; it is the definition of a
 record-level check. A hash chain can prove internal consistency, not external
 correspondence.
+
+The package's own `verification/verify_chain.py` adds two bindings the vendor
+verifier does not: it records the seal file's SHA-256, and it requires the
+seal's `bundle_merkle_root` to equal the manifest root. A T6-style forgery that
+rebuilds the manifest but cannot re-sign the seal is therefore rejected by
+`verify_chain.py`. An attacker who holds the operator signing key can still
+re-sign; that is why the limit is structural, not solved.
 
 **Implication:** a seal or a verifier pass is evidence of integrity relative to
 an anchor, not evidence of truth. The mitigation is external anchoring:

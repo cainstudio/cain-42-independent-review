@@ -30,6 +30,7 @@ A fourth state is sometimes useful:
 |---|---|---|
 | KSR-83 manifest, Merkle root, prereg hash, 22 checks | PASS 22/22 | `verification/VERIFICATION_REPORT.json` |
 | KSR-92 manifest, Merkle root, prereg hash, 15 checks | PASS 15/15 | `verification/VERIFICATION_REPORT.json` |
+| Full chain verification (includes seal hash, verdict and seal-root binding) | PASS 32/32 | `verification/VERIFICATION_REPORT.json` |
 | Independent recomputation of every KSR-83 contrast | PASS (mean and p within tolerance) | `analysis/REANALYSIS_RESULTS.json` |
 | Independent recomputation of every KSR-92 contrast | PASS (mean, p, decision class) | `analysis/REANALYSIS_RESULTS.json` |
 | Phase 3 factorial coverage | 9 of 10 cells present or approximate; SINGLE-GENERATION missing | `analysis/PHASE3_FACTORIAL_GAP.json` |
@@ -56,6 +57,16 @@ These are the only allowed headline declarations for this package:
 Do not collapse these into one "PASS". Do not convert "ready for review" into
 "reviewed". Do not convert "record-level reproduced" into "independently
 replicated".
+
+### Seal status (not a pass/fail badge)
+
+| Record | Official seal | Verdict | `authorizes` |
+|---|---|---|---|
+| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
+| KSR-92 | `OMEGA-000002065` | ALLOWED | true |
+
+KSR-83 is **not** a sealed/authorised record. The earlier `OMEGA-000002016`
+label was never issued for it. A denial is not an approval.
 
 ---
 

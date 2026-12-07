@@ -18,8 +18,8 @@ scientific result and it is not an external review.
 | Vendor record-level verifier, KSR-92 | 15/15 checks | 100% | Record integrity, not truth |
 | Independent re-analysis, KSR-83 contrasts | all means and p-values match | 100% | Arithmetic reproduces |
 | Independent re-analysis, KSR-92 contrasts | all means, p-values and decision classes match | 100% | Arithmetic reproduces |
-| Full chain verification | 24/24 required checks | 100% | Infrastructure |
-| Clean-environment clone + setup (standalone repo) | exit 0, 24/24 | 100% | Fresh `git clone --depth 1`, no cached files |
+| Full chain verification | 32/32 required checks | 100% | Infrastructure; 24 checks at the original run plus 8 seal/claim checks added 2026-12-07 |
+| Clean-environment clone + setup (standalone repo) | exit 0, 24/24 on 2026-12-07 | 100% | Historical run before the seal checks; the current package passes 32/32 locally |
 | Partial tamper detection | 4/4 rejected | 100% | Byte flip, delete, manifest rewrite, Merkle rewrite |
 | Fully self-consistent forgery | accepted | — | **Documented structural limit** |
 | Contamination heuristic | 7/7 checks | 100% | Heuristic only; not a proof |
@@ -117,6 +117,21 @@ T6 is the important finding: a party controlling the whole record can forge a
 record that the record-level verifier accepts. External anchoring is required.
 See `docs/CRYPTOGRAPHIC_VERIFICATION.md` and
 `security/FINDINGS_REGISTER.json` (R-01).
+
+### 5.1 Seal status
+
+| Record | Seal | Verdict | `authorizes` |
+|---|---|---|---|
+| KSR-83 | `OMEGA-000002051` | **DENIED** (verifier stage; packaging) | **false** |
+| KSR-92 | `OMEGA-000002065` | ALLOWED | true |
+
+The KSR-83 seal is a signed denial, not an approval. The earlier label
+`OMEGA-000002016` was never issued for KSR-83 (it belongs to KSR-46).
+`verification/verify_chain.py` records and checks the verdict, hashes the seal
+file, and requires the seal's bundle root to equal the manifest root. That
+rejects a T6-style forgery which does not also re-sign the seal; an attacker
+holding the operator key can still re-sign. Do not describe KSR-83 as sealed or
+authorised.
 
 ---
 

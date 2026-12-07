@@ -1,4 +1,11 @@
-# CAIN-42 third-party audit report
+# CAIN-42 pre-submission infrastructure audit (vendor-run, not third-party)
+
+> **Correction (2026-12-07):** This document is a **vendor-run pre-submission
+> infrastructure audit**, not an independent third-party audit. It was produced
+> by CAIN-42's own tooling in the vendor environment with vendor-pinned keys. No
+> unaffiliated reviewer performed, reviewed or signed it. The filename
+> `THIRD_PARTY_AUDIT_REPORT.md` is retained for link stability. The independent
+> milestone is still **NOT REVIEWED: 0 external attestations**.
 
 **Status line:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
 

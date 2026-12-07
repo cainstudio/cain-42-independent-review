@@ -25,7 +25,7 @@
   {
    "check": "KSR-83:path_exists",
    "ok": true,
-   "detail": "/tmp/cain-review-remote/ksr-deep-audit/evidence/ksr83"
+   "detail": "evidence/ksr83"
   },
   {
    "check": "KSR-83:preregistration:sha256",
@@ -57,6 +57,7 @@
      "MERKLE_ROOT.txt",
      "VERIFICATION_RESULTS.json"
     ],
+    "unexpected_files": [],
     "merkle_root_recomputed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
     "merkle_root_claimed": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
     "merkle_root_matches": true
@@ -73,6 +74,30 @@
    "detail": null
   },
   {
+   "check": "KSR-83:seal_file_sha256",
+   "ok": true,
+   "detail": {
+    "path": "evidence/ksr83/KSR83_OMEGA_SEAL.json",
+    "found": "1e193ec08db4793dd168fbd898aa9fc87fe2a5429971a41d1f331fb0378a04eb"
+   }
+  },
+  {
+   "check": "KSR-83:seal_verdict_and_authorization_consistent",
+   "ok": true,
+   "detail": {
+    "verdict": "DENIED",
+    "authorizes": false
+   }
+  },
+  {
+   "check": "KSR-83:seal_root_matches_manifest",
+   "ok": true,
+   "detail": {
+    "manifest": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80",
+    "seal": "1a9feef9c4888f00d6b1a1ac6c1427cb357784b16e723fdfd032ae2362d5ab80"
+   }
+  },
+  {
    "check": "KSR-83:vendor_verifier_passes",
    "ok": true,
    "detail": null
@@ -80,7 +105,7 @@
   {
    "check": "KSR-92:path_exists",
    "ok": true,
-   "detail": "/tmp/cain-review-remote/ksr-deep-audit/evidence/ksr92"
+   "detail": "evidence/ksr92"
   },
   {
    "check": "KSR-92:preregistration:sha256",
@@ -111,6 +136,7 @@
      "MERKLE_ROOT.txt",
      "VERIFICATION_RESULTS.json"
     ],
+    "unexpected_files": [],
     "merkle_root_recomputed": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
     "merkle_root_claimed": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
     "merkle_root_matches": true
@@ -127,6 +153,30 @@
    "detail": null
   },
   {
+   "check": "KSR-92:seal_file_sha256",
+   "ok": true,
+   "detail": {
+    "path": "evidence/ksr92/KSR92_OMEGA_SEAL.json",
+    "found": "8dc818a825778bfe88c5e0ed76eb16c3440f07f02fb5fa2133829b2a057e7fa5"
+   }
+  },
+  {
+   "check": "KSR-92:seal_verdict_and_authorization_consistent",
+   "ok": true,
+   "detail": {
+    "verdict": "ALLOWED",
+    "authorizes": true
+   }
+  },
+  {
+   "check": "KSR-92:seal_root_matches_manifest",
+   "ok": true,
+   "detail": {
+    "manifest": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa",
+    "seal": "dfc7ff708cbb7c65efcbd3172d713f484df5a070508a5edcf09b8f71aa815eaa"
+   }
+  },
+  {
    "check": "KSR-92:vendor_verifier_passes",
    "ok": true,
    "detail": null
@@ -134,12 +184,22 @@
   {
    "check": "RSI-EVIDENCE-2026-12-05:path_exists",
    "ok": true,
-   "detail": "/tmp/cain-review-remote/ksr-deep-audit/evidence/rsi-evidence-2026-12-05"
+   "detail": "evidence/rsi-evidence-2026-12-05"
   },
   {
    "check": "RSI-EVIDENCE-2026-12-05:dataset:sha256",
    "ok": true,
    "detail": null
+  },
+  {
+   "check": "no_unqualified_omega_2016_claim",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "check": "ksr83_seal_denial_disclosed",
+   "ok": true,
+   "detail": "README/STATUS/docs must state the KSR-83 denial"
   },
   {
    "check": "independent_reanalysis_matches_published",

@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.scientific_evidence_index.v1",
- "generated_utc": "2026-12-07T12:21:05Z",
+ "generated_utc": "2026-12-07T13:00:58Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "package_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
- "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
+ "package_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
+ "upstream_git_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
  "review_milestones": {
   "ready_for_independent_review": true,
   "independently_reviewed": false,
@@ -17,7 +17,7 @@
    "title": "Certified invention and the measured limits of recursive meta-improvement",
    "path": "evidence/ksr83",
    "upstream_path": "artifacts/ksr83",
-   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
+   "upstream_git_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
    "preregistration": {
     "path": "evidence/ksr83/KSR83_PREREGISTRATION.json",
     "sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
@@ -87,7 +87,7 @@
    "title": "Shared mechanism discovery: reuse, transfer and second-order nulls",
    "path": "evidence/ksr92",
    "upstream_path": "artifacts/ksr92",
-   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
+   "upstream_git_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
    "preregistration": {
     "path": "evidence/ksr92/KSR92_PREREGISTRATION.json",
     "sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0",
@@ -153,7 +153,7 @@
    "title": "Curated KSR-39..KSR-50 evidence package (positive and null results)",
    "path": "evidence/rsi-evidence-2026-12-05",
    "upstream_path": "rsi-evidence/2026-12-05",
-   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
+   "upstream_git_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
    "preregistration": {
     "note": "per-experiment preregistrations inside the package"
    },
@@ -190,7 +190,7 @@
    "title": "Does the improvement procedure itself improve? Independent multigenerational test",
    "path": "experiments/ksr22",
    "upstream_path": "experiments/ksr22",
-   "upstream_git_commit": "6130eef7e26a7c55ba5ead9995b2f5e630466e90",
+   "upstream_git_commit": "50146079868b63628a0e4fd061b3ae99374babf2",
    "preregistration": {
     "path": "experiments/ksr22/PREREGISTRATION.json",
     "sha256": "9c61f4db3219c25ee55652d44cbe4fefe7050df9042526991814e7d869d86749"

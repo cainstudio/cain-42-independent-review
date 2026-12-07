@@ -1,9 +1,9 @@
 {
  "schema": "cain42.independent_review.scientific_evidence_index.v1",
- "generated_utc": "2026-12-07T10:05:21Z",
+ "generated_utc": "2026-12-07T10:08:50Z",
  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
- "package_commit": "03c9341d012097146e03a4a71b4ad05d0b0c30e1",
- "upstream_git_commit": "03c9341d012097146e03a4a71b4ad05d0b0c30e1",
+ "package_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
+ "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
  "review_milestones": {
   "ready_for_independent_review": true,
   "independently_reviewed": false,
@@ -17,7 +17,7 @@
    "title": "Certified invention and the measured limits of recursive meta-improvement",
    "path": "evidence/ksr83",
    "upstream_path": "artifacts/ksr83",
-   "upstream_git_commit": "03c9341d012097146e03a4a71b4ad05d0b0c30e1",
+   "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
    "preregistration": {
     "path": "evidence/ksr83/KSR83_PREREGISTRATION.json",
     "sha256": "b2ccb0947786b2fb44d052fb7cc66f92612ae9ec0e67cc2d903e4a48981775e6",
@@ -81,7 +81,7 @@
    "title": "Shared mechanism discovery: reuse, transfer and second-order nulls",
    "path": "evidence/ksr92",
    "upstream_path": "artifacts/ksr92",
-   "upstream_git_commit": "03c9341d012097146e03a4a71b4ad05d0b0c30e1",
+   "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
    "preregistration": {
     "path": "evidence/ksr92/KSR92_PREREGISTRATION.json",
     "sha256": "1ab7cba021a58df07c8db1047c219e03965b226c2e75bc5bcca39aba848b1ca0",
@@ -141,7 +141,7 @@
    "title": "Curated KSR-39..KSR-50 evidence package (positive and null results)",
    "path": "evidence/rsi-evidence-2026-12-05",
    "upstream_path": "rsi-evidence/2026-12-05",
-   "upstream_git_commit": "03c9341d012097146e03a4a71b4ad05d0b0c30e1",
+   "upstream_git_commit": "a74972eb561f2e46f634e52ae757f09fde66bbef",
    "preregistration": {
     "note": "per-experiment preregistrations inside the package"
    },

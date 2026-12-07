@@ -181,7 +181,13 @@ def main(argv=None):
             print(f"[verify] {repo}", flush=True)
             vr = verify_repo(clones[repo], repo, a.budget, a.seed, a.profile)
             summ = vr.get("summary") or {}
-            vr["status"] = ("FAIL" if summ.get("fail") else ("BLOCKED" if summ.get("blocked") or summ.get("partial") else "PASS"))
+            ref = vr.get("reference_comparison") or {}
+            if summ.get("fail") or ref.get("status") == "FAIL":
+                vr["status"] = "FAIL"
+            elif summ.get("blocked") or summ.get("partial") or ref.get("status") == "PARTIAL":
+                vr["status"] = "BLOCKED"
+            else:
+                vr["status"] = "PASS"
             repo_reports.append(vr)
 
         key = key_report(os.path.join(ROOT, "keys", "key-trust.json"))
@@ -228,6 +234,8 @@ def main(argv=None):
                             "verifier_sha256": sha(os.path.join(HERE, "verify_all_v2.py")),
                             "seed": a.seed, "budget_seconds": a.budget, "profile": a.profile},
             "verdict": ("FAIL" if unexplained else ("BLOCKED" if key["status"] != "PASS" or tamper.get("status") != "PASS"
+                                                   or any(r.get("status") != "PASS" for r in repo_reports)
+                                                   or any(x.get("unreferenced_count") for x in ref_v)
                                                    else ("PARTIAL" if summary_counts["BLOCKED"] or summary_counts["PARTIAL"] else "PASS"))),
             "note": "A PASS here is infrastructure integrity only. It is not scientific correctness and not independent replication.",
         }
@@ -241,8 +249,9 @@ def main(argv=None):
         json.dump({"generated_at": now(), "records": sig_v,
                    "status": "FAIL" if any(x["status"] == "FAIL" for x in sig_v) else "PASS"},
                   open(os.path.join(outdir, "SIGNATURE_VERIFICATION.json"), "w"), indent=1)
-        json.dump({"generated_at": now(), "reports": ref_v,
-                   "status": "FAIL" if any(x.get("disagreements") for x in ref_v) else "PASS"},
+        ref_status = ("FAIL" if any(x.get("disagreements") for x in ref_v) else
+                      ("PARTIAL" if any(x.get("unreferenced_count") for x in ref_v) else "PASS"))
+        json.dump({"generated_at": now(), "reports": ref_v, "status": ref_status},
                   open(os.path.join(outdir, "REFERENCE_RESULTS_COMPARISON.json"), "w"), indent=1)
         json.dump({"generated_at": now(), **key}, open(os.path.join(outdir, "KEY_TRUST_REPORT.json"), "w"), indent=1)
         json.dump({"generated_at": now(), **tamper}, open(os.path.join(outdir, "TAMPER_TEST_RESULTS.json"), "w"), indent=1)

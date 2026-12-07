@@ -275,12 +275,22 @@ def reference_compare(results):
                 "actual_verifier_ok": r["verifier_ok"],
                 "note": "reference recorded a different pass/fail outcome",
             })
+    unreferenced = [r["bundle"] for r in results if r["bundle"] not in ref_rows]
+    if disagreements:
+        status = FAIL
+    elif unreferenced:
+        status = PARTIAL
+    else:
+        status = PASS
     return {
-        "status": PASS if not disagreements else FAIL,
+        "status": status,
         "reference_summary": ref.get("summary", {}),
         "reference_bundles": len(ref_rows),
         "compared_bundles": sum(1 for r in results if r["bundle"] in ref_rows),
+        "unreferenced_bundles": unreferenced,
+        "unreferenced_count": len(unreferenced),
         "disagreements": disagreements,
+        "note": "A current bundle absent from REFERENCE_RESULTS.json is reported PARTIAL, not PASS. The reference file is never edited; supersede it with a dated correction.",
     }
 
 

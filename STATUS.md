@@ -6,6 +6,10 @@
 
 ---
 
+## Reported re-run, 11 December 2026
+
+KSR-81R was re-run on a separate device and reported as REPRODUCED (40/40 seeds, 14/14 primary claims). The signed report is pending, so the milestones below are unchanged. [Details](https://clawx.click/ksr81r-rerun.html)
+
 ## Milestone table
 
 | Milestone | Required evidence | Current | Notes |
